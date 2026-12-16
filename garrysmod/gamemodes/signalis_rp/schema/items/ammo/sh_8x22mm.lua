@@ -1,0 +1,17 @@
+ITEM.name = "8x22mm"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/8mm/8mm_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/8mm/8mm_bullet.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/8mm/8mm_box.mdl"
+ITEM.ammo = "8x22mm"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "small"
+ITEM.ammoAmount = 30
+ITEM.description = "Loose Wuqiong 9-Kompakt 8x22mm cartridges."
+ITEM.price = 35
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

@@ -1,0 +1,17 @@
+ITEM.name = "12x41mmSR"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/ammo357magnum/ammo357magnum_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/ammo357magnum/ammo357magnum_bullet.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/ammo357magnum/ammo357magnum_box.mdl"
+ITEM.ammo = "12x41mmsr"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 8
+ITEM.description = "Loose semi-rimmed 12x41mmSR revolver cartridges."
+ITEM.price = 55
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

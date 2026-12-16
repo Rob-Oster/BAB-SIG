@@ -1,0 +1,10 @@
+SPELL.name = "Adaptive Mend"
+SPELL.description = "Focus spell. Touch a living creature to restore 1d8 + spellcasting modifier Hit Points. Double the Hit Points gained if you are Empyrean with bioresonance tier 6 or higher, or if you are targeting an Organic as Flesh (or Empyrean), or an Inorganic as Machine (or Empyrean)."
+SPELL.rank = 1
+SPELL.tradition = "bioresonance"
+SPELL.cost = "focus"
+SPELL.range = 0
+SPELL.traits = {"focus", "bioresonance", "healing", "manipulate"}
+SPELL.healing = "1d8"
+SPELL.focus = true
+SPELL.adaptiveMend = true

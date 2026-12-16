@@ -1,0 +1,9 @@
+SPELL.name = "Chipspeaker"
+SPELL.description = "Focus spell. Target an object or Inorganic creature within range; on a failed Will save it is clumsy 1 for 1 round, or you gain a +2 circumstance bonus to the next Computers/Crafting check on it."
+SPELL.rank = 1
+SPELL.tradition = "bioresonance"
+SPELL.cost = "focus"
+SPELL.range = 30
+SPELL.traits = {"focus", "bioresonance", "mental", "machine"}
+SPELL.focus = true
+SPELL.requiresSubclass = "machine"

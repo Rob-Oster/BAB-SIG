@@ -1,0 +1,16 @@
+ITEM.name = "7.62x51mm, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/ammopmo/762by51/762enpa.mdl"
+ITEM.ammo = "762x51mm"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "medium"
+ITEM.ammoAmount = 100
+ITEM.description = "A sealed box of 7.62x51mm."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

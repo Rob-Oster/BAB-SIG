@@ -1,0 +1,16 @@
+ITEM.name = "12x41mmSR, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/ammo357magnum/ammo357magnum_box.mdl"
+ITEM.ammo = "12x41mmsr"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 200
+ITEM.description = "A sealed carton of 12x41mmSR."
+ITEM.price = 55
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

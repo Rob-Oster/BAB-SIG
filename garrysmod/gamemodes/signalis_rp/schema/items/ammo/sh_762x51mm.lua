@@ -1,0 +1,17 @@
+ITEM.name = "7.62x51mm"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/ammopmo/762by51/762enpa.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_bullet.mdl"
+ITEM.stackModel = "models/ammopmo/762by51/762enpa.mdl"
+ITEM.ammo = "762x51mm"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "medium"
+ITEM.ammoAmount = 20
+ITEM.description = "Loose full-power 7.62x51mm cartridges."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

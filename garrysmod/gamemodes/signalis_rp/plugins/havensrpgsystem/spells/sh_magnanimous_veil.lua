@@ -1,0 +1,9 @@
+SPELL.name = "Magnanimous Veil"
+SPELL.description = "You and allies in a 30-foot emanation gain concealment against non-bioresonant creatures and a +T status bonus to saves against mental effects for 1 minute, where T is your bioresonance tier."
+SPELL.rank = 3
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 0
+SPELL.traits = {"bioresonance", "aura", "illusion", "empyrean"}
+SPELL.area = "15-foot emanation"
+SPELL.requiresSubclass = "empyrean"

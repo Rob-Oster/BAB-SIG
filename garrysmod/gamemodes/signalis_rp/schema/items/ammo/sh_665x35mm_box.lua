@@ -1,0 +1,16 @@
+ITEM.name = "6.65x35mm, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/rifle cartridges box/rifle cartridges box.mdl"
+ITEM.ammo = "665x35mm"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "small"
+ITEM.ammoAmount = 150
+ITEM.description = "A sealed box of 6.65x35mm."
+ITEM.price = 48
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

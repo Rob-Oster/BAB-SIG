@@ -1,0 +1,17 @@
+ITEM.name = "10x20mm"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/10mm/10mm_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/10mm/10mm_bullet.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/10mm/10mm_box.mdl"
+ITEM.ammo = "10x20mm"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "medium"
+ITEM.ammoAmount = 20
+ITEM.description = "Loose National Army 10x20mm pistol rounds."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

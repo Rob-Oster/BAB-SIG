@@ -1,0 +1,17 @@
+ITEM.name = "Energy Cell"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/misc/signalis_misc_batterypack/signalis_misc_batterypack.mdl"
+ITEM.singleModel = "models/misc/signalis_misc_batterypack/signalis_misc_batterypack.mdl"
+ITEM.stackModel = "models/misc/signalis_misc_batterypack/signalis_misc_batterypack.mdl"
+ITEM.ammo = "ammostun"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "mediumcannon"
+ITEM.ammoAmount = 2
+ITEM.description = "Energy cell. Ammo for the stun baton."
+ITEM.price = 10
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

@@ -1,0 +1,10 @@
+FEAT.name = "Student's Constitution"
+FEAT.description = "Immune to fatigued from lack of rest. Need only 4 hours of sleep for a full night's rest. Hunger and thirst deplete 25% slower."
+FEAT.kind = "class"
+FEAT.class = "civilian"
+FEAT.level = 12
+FEAT.traits = {"class", "civilian"}
+FEAT.prereqs = {"double_shift"}
+FEAT.actionCost = 0
+FEAT.hungerMult = 0.75
+FEAT.thirstMult = 0.75

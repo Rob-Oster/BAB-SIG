@@ -1,0 +1,16 @@
+ITEM.name = "8x22mm, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/8mm/8mm_box.mdl"
+ITEM.ammo = "8x22mm"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "small"
+ITEM.ammoAmount = 150
+ITEM.description = "A sealed box of 8x22mm."
+ITEM.price = 35
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

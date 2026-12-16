@@ -1,0 +1,1 @@
+[{"radioColor":{"r":164,"b":91,"a":255,"g":224},"activeFreqColor":{"r":245,"b":245,"a":255,"g":245},"walkieTalkieColor":{"r":91,"b":224,"a":255,"g":182},"longRangeColor":{"r":255,"b":82,"a":255,"g":139},"pitbColor":{"r":200,"b":230,"a":255,"g":200},"radioFreqColor":{"r":175,"b":175,"a":255,"g":175},"languagesChatColorWhisper":{"r":220,"b":115,"a":255,"g":220}}]

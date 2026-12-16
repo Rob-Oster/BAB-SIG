@@ -1,0 +1,9 @@
+SPELL.name = "Stringshield"
+SPELL.description = "Target gains a +1 status bonus to AC and resistance 2 to mental damage for 1 minute."
+SPELL.rank = 1
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"bioresonance", "protection"}
+SPELL.acBonus = 1
+SPELL.mentalResistance = 2

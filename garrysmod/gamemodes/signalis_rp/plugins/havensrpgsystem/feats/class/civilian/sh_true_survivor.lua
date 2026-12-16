@@ -1,0 +1,10 @@
+FEAT.name = "True Survivor"
+FEAT.description = "Hunger and thirst deplete at half rate. You become immune to fatigued, drained, doomed, sickened, and stupified. Each time you rest, you and every ally who rested with you each remove one negative condition of your choice."
+FEAT.kind = "class"
+FEAT.class = "civilian"
+FEAT.level = 20
+FEAT.traits = {"class", "civilian"}
+FEAT.prereqs = {"indispensable"}
+FEAT.actionCost = 0
+FEAT.hungerMult = 0.5
+FEAT.thirstMult = 0.5

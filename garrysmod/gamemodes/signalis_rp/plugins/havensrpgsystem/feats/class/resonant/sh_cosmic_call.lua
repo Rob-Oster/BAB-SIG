@@ -1,0 +1,9 @@
+FEAT.name = "Cosmic Call"
+FEAT.description = "The universe answers you. Once per day, spend 3 actions to cast any bioresonance spell of rank 9 or lower without expending a slot; you become drained 2 afterward until you rest. You also gain 1 additional Focus Point."
+FEAT.kind = "class"
+FEAT.class = "resonant"
+FEAT.level = 20
+FEAT.traits = {"class", "resonant"}
+FEAT.prereqs = {"resonant_ascension"}
+FEAT.actionCost = 3
+FEAT.focusPoints = 1

@@ -1,0 +1,14 @@
+ITEM.name = "AVA Backpack"
+ITEM.description = "AVA suit backpack. Apart of the AVA suit set."
+ITEM.category = "Clothing"
+ITEM.model = "models/eternalis/items/equipment/ava_backpack.mdl"
+ITEM.outfitCategory = "back"
+
+ITEM.weight = 2
+
+ITEM.width = 2
+ITEM.height = 2
+
+function ITEM:CanEquipOutfit(client)
+    local character = client:GetCharacter()
+end

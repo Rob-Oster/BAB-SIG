@@ -1,0 +1,4702 @@
+[
+ {
+  "file": "sh_brass_recipe.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_brass_recipe.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 20,\n}",
+  "skills": {
+   "blacksmithing": 20
+  },
+  "mapped": {
+   "blacksmithing": 20
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_iron_recipe.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_iron_recipe.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_assemble_44x537_heat.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_44x537_heat.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"demolitions\"] = 30,\n\t[\"metalworking\"] = 10,\n}",
+  "skills": {
+   "demolitions": 30,
+   "metalworking": 10
+  },
+  "mapped": {
+   "demolitions": 30,
+   "metalworking": 10
+  },
+  "primary": "demolitions",
+  "primary_lv": 30,
+  "sfCraftRank": 3,
+  "sfCraftDC": 25,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"demolitions\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftRequirements = {\n\t[\"metalworking\"] = 1,\n}\nRECIPE.sfCraftDC = 25"
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_ap.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_ap.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 35,\n}",
+  "skills": {
+   "reloading": 35
+  },
+  "mapped": {
+   "ammunition_manufacturing": 35
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 35,
+  "sfCraftRank": 3,
+  "sfCraftDC": 28,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 28"
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_ap_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_ap_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 38,\n}",
+  "skills": {
+   "reloading": 38
+  },
+  "mapped": {
+   "ammunition_manufacturing": 38
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 38,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_apc.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_apc.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 35,\n}",
+  "skills": {
+   "reloading": 35
+  },
+  "mapped": {
+   "ammunition_manufacturing": 35
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 35,
+  "sfCraftRank": 3,
+  "sfCraftDC": 28,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 28"
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_apc_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_apc_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 38,\n}",
+  "skills": {
+   "reloading": 38
+  },
+  "mapped": {
+   "ammunition_manufacturing": 38
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 38,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_apcr.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_apcr.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 36,\n}",
+  "skills": {
+   "reloading": 36
+  },
+  "mapped": {
+   "ammunition_manufacturing": 36
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 36,
+  "sfCraftRank": 3,
+  "sfCraftDC": 28,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 28"
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_apcr_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_apcr_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 38,\n}",
+  "skills": {
+   "reloading": 38
+  },
+  "mapped": {
+   "ammunition_manufacturing": 38
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 38,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_he.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_he.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 33,\n}",
+  "skills": {
+   "reloading": 33
+  },
+  "mapped": {
+   "ammunition_manufacturing": 33
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 33,
+  "sfCraftRank": 3,
+  "sfCraftDC": 27,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 27"
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_he_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_he_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 37,\n}",
+  "skills": {
+   "reloading": 37
+  },
+  "mapped": {
+   "ammunition_manufacturing": 37
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 37,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_smoke.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_smoke.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 31,\n}",
+  "skills": {
+   "reloading": 31
+  },
+  "mapped": {
+   "ammunition_manufacturing": 31
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 31,
+  "sfCraftRank": 3,
+  "sfCraftDC": 26,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 26"
+ },
+ {
+  "file": "sh_recipe_assemble_50mm_smoke_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_50mm_smoke_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 36,\n}",
+  "skills": {
+   "reloading": 36
+  },
+  "mapped": {
+   "ammunition_manufacturing": 36
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 36,
+  "sfCraftRank": 3,
+  "sfCraftDC": 28,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 28\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_assemble_cardboard_box_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_cardboard_box_large.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_assemble_cardboard_box_medium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_cardboard_box_medium.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_assemble_cardboard_box_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_cardboard_box_small.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_assemble_flak_he_shell.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_flak_he_shell.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"demolitions\"] = 20,\n\t[\"metalworking\"] = 7,\n}",
+  "skills": {
+   "demolitions": 20,
+   "metalworking": 7
+  },
+  "mapped": {
+   "demolitions": 20,
+   "metalworking": 7
+  },
+  "primary": "demolitions",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"demolitions\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_assemble_flare.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_flare.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"demolitions\"] = 5,\n}",
+  "skills": {
+   "demolitions": 5
+  },
+  "mapped": {
+   "demolitions": 5
+  },
+  "primary": "demolitions",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"demolitions\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_assemble_folder.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_folder.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_assemble_folder_confidential.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_folder_confidential.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_assemble_folder_replika.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_folder_replika.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_assemble_hand_grenade.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_hand_grenade.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"demolitions\"] = 10,\n}",
+  "skills": {
+   "demolitions": 10
+  },
+  "mapped": {
+   "demolitions": 10
+  },
+  "primary": "demolitions",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"demolitions\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_assemble_thermite_flare.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_assemble_thermite_flare.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"demolitions\"] = 5,\n}",
+  "skills": {
+   "demolitions": 5
+  },
+  "mapped": {
+   "demolitions": 5
+  },
+  "primary": "demolitions",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"demolitions\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_boil_carrot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_boil_carrot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_boil_pasta.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_boil_pasta.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_boil_potato.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_boil_potato.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_boil_water.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_boil_water.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_break_large_stone.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_break_large_stone.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"mining\"] = 15,\n}",
+  "skills": {
+   "mining": 15
+  },
+  "mapped": {
+   "stoneworking": 15
+  },
+  "primary": "stoneworking",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"stoneworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_break_rawstone.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_break_rawstone.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"mining\"] = 25,\n}",
+  "skills": {
+   "mining": 25
+  },
+  "mapped": {
+   "stoneworking": 25
+  },
+  "primary": "stoneworking",
+  "primary_lv": 25,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"stoneworking\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23"
+ },
+ {
+  "file": "sh_recipe_break_stone.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_break_stone.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"mining\"] = 5,\n}",
+  "skills": {
+   "mining": 5
+  },
+  "mapped": {
+   "stoneworking": 5
+  },
+  "primary": "stoneworking",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"stoneworking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_breakdown_cardboard_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_breakdown_cardboard_large.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_breakdown_cardboard_medium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_breakdown_cardboard_medium.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_breakdown_cardboard_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_breakdown_cardboard_small.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_brew_coffee.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_brew_coffee.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_brew_tea.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_brew_tea.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_crate_plastic.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_crate_plastic.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 3,\n}",
+  "skills": {
+   "sculpting": 3
+  },
+  "mapped": {
+   "sculpting": 3
+  },
+  "primary": "sculpting",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_emp_braun.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_braun.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "construction": 7
+  },
+  "mapped": {
+   "construction": 7
+  },
+  "primary": "construction",
+  "primary_lv": 7,
+  "sfCraftRank": 0,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"construction\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_build_emp_darling.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_darling.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "construction": 7
+  },
+  "mapped": {
+   "construction": 7
+  },
+  "primary": "construction",
+  "primary_lv": 7,
+  "sfCraftRank": 0,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"construction\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_build_emp_lanza50.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_lanza50.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 5,\n\t[\"mechanics\"] = 10,\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "metalworking": 5,
+   "mechanics": 10,
+   "construction": 7
+  },
+  "mapped": {
+   "metalworking": 5,
+   "mechanics": 10,
+   "construction": 7
+  },
+  "primary": "mechanics",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 0,
+   "construction": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"mechanics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_build_emp_mace.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_mace.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 5,\n\t[\"mechanics\"] = 10,\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "metalworking": 5,
+   "mechanics": 10,
+   "construction": 7
+  },
+  "mapped": {
+   "metalworking": 5,
+   "mechanics": 10,
+   "construction": 7
+  },
+  "primary": "mechanics",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 0,
+   "construction": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"mechanics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_build_emp_match.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_match.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "construction": 7
+  },
+  "mapped": {
+   "construction": 7
+  },
+  "primary": "construction",
+  "primary_lv": 7,
+  "sfCraftRank": 0,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"construction\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_build_emp_match_bipod.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_match_bipod.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "construction": 7
+  },
+  "mapped": {
+   "construction": 7
+  },
+  "primary": "construction",
+  "primary_lv": 7,
+  "sfCraftRank": 0,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"construction\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_build_emp_wick.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_emp_wick.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"construction\"] = 7,\n}",
+  "skills": {
+   "construction": 7
+  },
+  "mapped": {
+   "construction": 7
+  },
+  "primary": "construction",
+  "primary_lv": 7,
+  "sfCraftRank": 0,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"construction\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_build_equipment_locker.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_equipment_locker.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 10,\n}",
+  "skills": {
+   "metalworking": 10
+  },
+  "mapped": {
+   "metalworking": 10
+  },
+  "primary": "metalworking",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_build_filing_cabinet_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_filing_cabinet_large.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 3,\n\t[\"construction\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 3,
+   "construction": 2
+  },
+  "mapped": {
+   "blacksmithing": 3,
+   "construction": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "construction": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_filing_cabinet_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_filing_cabinet_small.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2
+  },
+  "mapped": {
+   "blacksmithing": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_footlocker.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_footlocker.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2
+  },
+  "mapped": {
+   "blacksmithing": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_medical_rolling_cabinet.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_medical_rolling_cabinet.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n\t[\"construction\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2,
+   "construction": 2
+  },
+  "mapped": {
+   "blacksmithing": 2,
+   "construction": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "construction": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_medical_wall_cabinet.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_medical_wall_cabinet.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2
+  },
+  "mapped": {
+   "blacksmithing": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_refrigerator_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_refrigerator_large.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 3,\n\t[\"electronics\"] = 3,\n}",
+  "skills": {
+   "blacksmithing": 3,
+   "electronics": 3
+  },
+  "mapped": {
+   "blacksmithing": 3,
+   "electronics": 3
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "electronics": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_refrigerator_large_freezer.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_refrigerator_large_freezer.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 3,\n\t[\"electronics\"] = 3,\n}",
+  "skills": {
+   "blacksmithing": 3,
+   "electronics": 3
+  },
+  "mapped": {
+   "blacksmithing": 3,
+   "electronics": 3
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "electronics": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_refrigerator_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_refrigerator_small.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n\t[\"electronics\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2,
+   "electronics": 2
+  },
+  "mapped": {
+   "blacksmithing": 2,
+   "electronics": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "electronics": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_shelf_plastic.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shelf_plastic.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 4,\n}",
+  "skills": {
+   "sculpting": 4
+  },
+  "mapped": {
+   "sculpting": 4
+  },
+  "primary": "sculpting",
+  "primary_lv": 4,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_shipping_crate_1x2.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shipping_crate_1x2.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2
+  },
+  "mapped": {
+   "blacksmithing": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_shipping_crate_1x3.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shipping_crate_1x3.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 2,\n}",
+  "skills": {
+   "blacksmithing": 2
+  },
+  "mapped": {
+   "blacksmithing": 2
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_shipping_crate_1x4.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shipping_crate_1x4.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 3,\n}",
+  "skills": {
+   "blacksmithing": 3
+  },
+  "mapped": {
+   "blacksmithing": 3
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_shipping_crate_2x2.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shipping_crate_2x2.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 3,\n}",
+  "skills": {
+   "blacksmithing": 3
+  },
+  "mapped": {
+   "blacksmithing": 3
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_shipping_crate_2x3.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shipping_crate_2x3.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 3,\n}",
+  "skills": {
+   "blacksmithing": 3
+  },
+  "mapped": {
+   "blacksmithing": 3
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_shipping_crate_2x4.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_shipping_crate_2x4.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 4,\n}",
+  "skills": {
+   "blacksmithing": 4
+  },
+  "mapped": {
+   "blacksmithing": 4
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 4,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_station_campfire.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_campfire.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"construction\"] = 1,\n}",
+  "skills": {
+   "construction": 1
+  },
+  "mapped": {
+   "construction": 1
+  },
+  "primary": "construction",
+  "primary_lv": 1,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"construction\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_station_electronics_workbench.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_electronics_workbench.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n\t[\"construction\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10,
+   "construction": 10
+  },
+  "mapped": {
+   "blacksmithing": 10,
+   "construction": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "construction": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"construction\"] = 1,\n}\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_build_station_fire_barrel.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_fire_barrel.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 2,\n}",
+  "skills": {
+   "metalworking": 2
+  },
+  "mapped": {
+   "metalworking": 2
+  },
+  "primary": "metalworking",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_build_station_hot_plate.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_hot_plate.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 1,\n\t[\"electronics\"] = 3,\n}",
+  "skills": {
+   "metalworking": 1,
+   "electronics": 3
+  },
+  "mapped": {
+   "metalworking": 1,
+   "electronics": 3
+  },
+  "primary": "electronics",
+  "primary_lv": 3,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_station_hydraulic_press.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_hydraulic_press.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 5,\n\t[\"blacksmithing\"] = 10,\n\t[\"electronics\"] = 5,\n}",
+  "skills": {
+   "metalworking": 5,
+   "blacksmithing": 10,
+   "electronics": 5
+  },
+  "mapped": {
+   "metalworking": 5,
+   "blacksmithing": 10,
+   "electronics": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 0,
+   "electronics": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_build_station_microwave.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_microwave.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 8,\n\t[\"electronics\"] = 12,\n}",
+  "skills": {
+   "metalworking": 8,
+   "electronics": 12
+  },
+  "mapped": {
+   "metalworking": 8,
+   "electronics": 12
+  },
+  "primary": "electronics",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"metalworking\"] = 1,\n}\nRECIPE.sfCraftDC = 16"
+ },
+ {
+  "file": "sh_recipe_build_station_mnhr_ammo_bearer.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_mnhr_ammo_bearer.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 8,\n\t[\"mechanics\"] = 15,\n}",
+  "skills": {
+   "metalworking": 8,
+   "mechanics": 15
+  },
+  "mapped": {
+   "metalworking": 8,
+   "mechanics": 15
+  },
+  "primary": "mechanics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"mechanics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"metalworking\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_build_station_mnhr_cargo_attachment.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_mnhr_cargo_attachment.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 8,\n\t[\"mechanics\"] = 15,\n}",
+  "skills": {
+   "metalworking": 8,
+   "mechanics": 15
+  },
+  "mapped": {
+   "metalworking": 8,
+   "mechanics": 15
+  },
+  "primary": "mechanics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"mechanics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"metalworking\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_build_station_mnhr_rack.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_mnhr_rack.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 4,\n\t[\"construction\"] = 3,\n}",
+  "skills": {
+   "blacksmithing": 4,
+   "construction": 3
+  },
+  "mapped": {
+   "blacksmithing": 4,
+   "construction": 3
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 4,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "construction": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_build_station_mnhr_stationary_tank.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_mnhr_stationary_tank.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 10,\n\t[\"mechanics\"] = 12,\n}",
+  "skills": {
+   "metalworking": 10,
+   "mechanics": 12
+  },
+  "mapped": {
+   "metalworking": 10,
+   "mechanics": 12
+  },
+  "primary": "mechanics",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"mechanics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"metalworking\"] = 1,\n}\nRECIPE.sfCraftDC = 16"
+ },
+ {
+  "file": "sh_recipe_build_station_mnhr_tank_attachment.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_mnhr_tank_attachment.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 8,\n\t[\"mechanics\"] = 15,\n}",
+  "skills": {
+   "metalworking": 8,
+   "mechanics": 15
+  },
+  "mapped": {
+   "metalworking": 8,
+   "mechanics": 15
+  },
+  "primary": "mechanics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"mechanics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"metalworking\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_build_station_oven.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_oven.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 15,\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "metalworking": 15,
+   "electronics": 15
+  },
+  "mapped": {
+   "metalworking": 15,
+   "electronics": 15
+  },
+  "primary": "metalworking",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "electronics": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"electronics\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_build_station_wood_stove.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_station_wood_stove.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 6,\n}",
+  "skills": {
+   "metalworking": 6
+  },
+  "mapped": {
+   "metalworking": 6
+  },
+  "primary": "metalworking",
+  "primary_lv": 6,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_build_wall_concrete_razorwire.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_build_wall_concrete_razorwire.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_carve_pencil.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_carve_pencil.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 2,\n}",
+  "skills": {
+   "sculpting": 2
+  },
+  "mapped": {
+   "sculpting": 2
+  },
+  "primary": "sculpting",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_cast_concrete_blocks.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_cast_concrete_blocks.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_cast_loose_bearings.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_cast_loose_bearings.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_convert_baggie_to_water.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_convert_baggie_to_water.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_convert_water_to_baggie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_convert_water_to_baggie.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_craft_deckofcards.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_craft_deckofcards.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_creamy_pumpkin_soup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_creamy_pumpkin_soup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_cut_sheetmetal_to_scrap.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_cut_sheetmetal_to_scrap.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_cut_stripmagnesium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_cut_stripmagnesium.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 1,\n}",
+  "skills": {
+   "metalworking": 1
+  },
+  "mapped": {
+   "metalworking": 1
+  },
+  "primary": "metalworking",
+  "primary_lv": 1,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_draw_electrical_cable.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_draw_electrical_cable.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 8,\n}",
+  "skills": {
+   "blacksmithing": 8
+  },
+  "mapped": {
+   "blacksmithing": 8
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 8,
+  "sfCraftRank": 1,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_fabricate_adv_eleccomp.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_adv_eleccomp.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 32,\n}",
+  "skills": {
+   "electronics": 32
+  },
+  "mapped": {
+   "electronics": 32
+  },
+  "primary": "electronics",
+  "primary_lv": 32,
+  "sfCraftRank": 3,
+  "sfCraftDC": 26,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 26"
+ },
+ {
+  "file": "sh_recipe_fabricate_adv_eleccomp_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_adv_eleccomp_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 38,\n}",
+  "skills": {
+   "electronics": 38
+  },
+  "mapped": {
+   "electronics": 38
+  },
+  "primary": "electronics",
+  "primary_lv": 38,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_breadboard.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_breadboard.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 10,\n}",
+  "skills": {
+   "electronics": 10
+  },
+  "mapped": {
+   "electronics": 10
+  },
+  "primary": "electronics",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_fabricate_breadboard_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_breadboard_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 18,\n}",
+  "skills": {
+   "electronics": 18
+  },
+  "mapped": {
+   "electronics": 18
+  },
+  "primary": "electronics",
+  "primary_lv": 18,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 19\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_deadlock.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_deadlock.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 10,\n}",
+  "skills": {
+   "electronics": 10
+  },
+  "mapped": {
+   "electronics": 10
+  },
+  "primary": "electronics",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_digilock.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_digilock.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 25,\n}",
+  "skills": {
+   "electronics": 25
+  },
+  "mapped": {
+   "electronics": 25
+  },
+  "primary": "electronics",
+  "primary_lv": 25,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_document_box.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_document_box.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_draw_reel_of_wire.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_draw_reel_of_wire.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_duplexradio.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_duplexradio.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_duplexwalkie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_duplexwalkie.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_eleccomp.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_eleccomp.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 20,\n}",
+  "skills": {
+   "electronics": 20
+  },
+  "mapped": {
+   "electronics": 20
+  },
+  "primary": "electronics",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_fabricate_eleccomp_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_eleccomp_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 28,\n}",
+  "skills": {
+   "electronics": 28
+  },
+  "mapped": {
+   "electronics": 28
+  },
+  "primary": "electronics",
+  "primary_lv": 28,
+  "sfCraftRank": 3,
+  "sfCraftDC": 24,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 24\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_flask.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_flask.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_glass_from_silica.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_glass_from_silica.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_handheld_radio.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_handheld_radio.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_hybridradio.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_hybridradio.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_hybridwalkie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_hybridwalkie.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_lightbulb.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_lightbulb.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 5,\n\t[\"sculpting\"] = 10,\n}",
+  "skills": {
+   "electronics": 5,
+   "sculpting": 10
+  },
+  "mapped": {
+   "electronics": 5,
+   "sculpting": 10
+  },
+  "primary": "sculpting",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "electronics": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_fabricate_lightbulb_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_lightbulb_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 12,\n\t[\"sculpting\"] = 15,\n}",
+  "skills": {
+   "electronics": 12,
+   "sculpting": 15
+  },
+  "mapped": {
+   "electronics": 12,
+   "sculpting": 15
+  },
+  "primary": "sculpting",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {
+   "electronics": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"electronics\"] = 1,\n}\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_longrange.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_longrange.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 20,\n}",
+  "skills": {
+   "electronics": 20
+  },
+  "mapped": {
+   "electronics": 20
+  },
+  "primary": "electronics",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_mechanized_armor_plating.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_mechanized_armor_plating.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 20,\n}",
+  "skills": {
+   "metalworking": 20
+  },
+  "mapped": {
+   "metalworking": 20
+  },
+  "primary": "metalworking",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_microcontroller.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_microcontroller.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 26,\n}",
+  "skills": {
+   "electronics": 26
+  },
+  "mapped": {
+   "electronics": 26
+  },
+  "primary": "electronics",
+  "primary_lv": 26,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23"
+ },
+ {
+  "file": "sh_recipe_fabricate_microcontroller_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_microcontroller_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 34,\n}",
+  "skills": {
+   "electronics": 34
+  },
+  "mapped": {
+   "electronics": 34
+  },
+  "primary": "electronics",
+  "primary_lv": 34,
+  "sfCraftRank": 3,
+  "sfCraftDC": 27,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 27\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_module_flashlight.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_module_flashlight.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_packofnuts.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_packofnuts.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 12,\n}",
+  "skills": {
+   "metalworking": 12
+  },
+  "mapped": {
+   "metalworking": 12
+  },
+  "primary": "metalworking",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16"
+ },
+ {
+  "file": "sh_recipe_fabricate_pcb.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_pcb.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 8,\n}",
+  "skills": {
+   "electronics": 8
+  },
+  "mapped": {
+   "electronics": 8
+  },
+  "primary": "electronics",
+  "primary_lv": 8,
+  "sfCraftRank": 1,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_fabricate_pcb_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_pcb_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_pen.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_pen.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_ready_pcb.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_ready_pcb.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 18,\n}",
+  "skills": {
+   "electronics": 18
+  },
+  "mapped": {
+   "electronics": 18
+  },
+  "primary": "electronics",
+  "primary_lv": 18,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 19"
+ },
+ {
+  "file": "sh_recipe_fabricate_ready_pcb_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_ready_pcb_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 26,\n}",
+  "skills": {
+   "electronics": 26
+  },
+  "mapped": {
+   "electronics": 26
+  },
+  "primary": "electronics",
+  "primary_lv": 26,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_safeswitch.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_safeswitch.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 5,\n}",
+  "skills": {
+   "electronics": 5
+  },
+  "mapped": {
+   "electronics": 5
+  },
+  "primary": "electronics",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_fabricate_safeswitch_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_safeswitch_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 12,\n}",
+  "skills": {
+   "electronics": 12
+  },
+  "mapped": {
+   "electronics": 12
+  },
+  "primary": "electronics",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_screws.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_screws.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_sensor.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_sensor.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 22,\n}",
+  "skills": {
+   "electronics": 22
+  },
+  "mapped": {
+   "electronics": 22
+  },
+  "primary": "electronics",
+  "primary_lv": 22,
+  "sfCraftRank": 2,
+  "sfCraftDC": 21,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 21"
+ },
+ {
+  "file": "sh_recipe_fabricate_sensor_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_sensor_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 30,\n}",
+  "skills": {
+   "electronics": 30
+  },
+  "mapped": {
+   "electronics": 30
+  },
+  "primary": "electronics",
+  "primary_lv": 30,
+  "sfCraftRank": 3,
+  "sfCraftDC": 25,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 25\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_sheetmetal.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_sheetmetal.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 16,\n}",
+  "skills": {
+   "metalworking": 16
+  },
+  "mapped": {
+   "metalworking": 16
+  },
+  "primary": "metalworking",
+  "primary_lv": 16,
+  "sfCraftRank": 2,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_fabricate_tailoring_kit.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_tailoring_kit.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 6,\n}",
+  "skills": {
+   "tailoring": 6
+  },
+  "mapped": {
+   "tailoring": 6
+  },
+  "primary": "tailoring",
+  "primary_lv": 6,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_fabricate_tank_trap_kit_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_tank_trap_kit_small.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_fabricate_terminalset.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_terminalset.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 5,\n}",
+  "skills": {
+   "electronics": 5
+  },
+  "mapped": {
+   "electronics": 5
+  },
+  "primary": "electronics",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_fabricate_terminalset_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_terminalset_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 12,\n}",
+  "skills": {
+   "electronics": 12
+  },
+  "mapped": {
+   "electronics": 12
+  },
+  "primary": "electronics",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_fabricate_walkietalkie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_walkietalkie.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_fabricate_zip_ties.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_zip_ties.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 10,\n}",
+  "skills": {
+   "sculpting": 10
+  },
+  "mapped": {
+   "sculpting": 10
+  },
+  "primary": "sculpting",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_fabricate_zip_ties_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_fabricate_zip_ties_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 15,\n}",
+  "skills": {
+   "sculpting": 15
+  },
+  "mapped": {
+   "sculpting": 15
+  },
+  "primary": "sculpting",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_forge_scrapmetal.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_forge_scrapmetal.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10
+  },
+  "mapped": {
+   "blacksmithing": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_forge_stovepot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_forge_stovepot.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 12,\n}",
+  "skills": {
+   "blacksmithing": 12
+  },
+  "mapped": {
+   "blacksmithing": 12
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_forge_stripmagnesium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_forge_stripmagnesium.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_forge_thermite_flare_casing.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_forge_thermite_flare_casing.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 22,\n}",
+  "skills": {
+   "blacksmithing": 22
+  },
+  "mapped": {
+   "blacksmithing": 22
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 22,
+  "sfCraftRank": 2,
+  "sfCraftDC": 21,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 21"
+ },
+ {
+  "file": "sh_recipe_form_bullet_casing_cannon.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_form_bullet_casing_cannon.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 38,\n}",
+  "skills": {
+   "metalworking": 38
+  },
+  "mapped": {
+   "metalworking": 38
+  },
+  "primary": "metalworking",
+  "primary_lv": 38,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29"
+ },
+ {
+  "file": "sh_recipe_form_bullet_casing_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_form_bullet_casing_large.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 25,\n}",
+  "skills": {
+   "metalworking": 25
+  },
+  "mapped": {
+   "metalworking": 25
+  },
+  "primary": "metalworking",
+  "primary_lv": 25,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23"
+ },
+ {
+  "file": "sh_recipe_form_bullet_casing_medium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_form_bullet_casing_medium.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 15,\n}",
+  "skills": {
+   "metalworking": 15
+  },
+  "mapped": {
+   "metalworking": 15
+  },
+  "primary": "metalworking",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_form_bullet_casing_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_form_bullet_casing_small.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 10,\n}",
+  "skills": {
+   "metalworking": 10
+  },
+  "mapped": {
+   "metalworking": 10
+  },
+  "primary": "metalworking",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_form_hull_shotshell.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_form_hull_shotshell.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 15,\n}",
+  "skills": {
+   "sculpting": 15
+  },
+  "mapped": {
+   "sculpting": 15
+  },
+  "primary": "sculpting",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_glassblow_advanced_weapon_optic.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_glassblow_advanced_weapon_optic.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 25,\n}",
+  "skills": {
+   "sculpting": 25
+  },
+  "mapped": {
+   "glassworking": 25
+  },
+  "primary": "glassworking",
+  "primary_lv": 25,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"glassworking\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_glassblow_lens.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_glassblow_lens.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 20,\n}",
+  "skills": {
+   "sculpting": 20
+  },
+  "mapped": {
+   "glassworking": 20
+  },
+  "primary": "glassworking",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"glassworking\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_grind_coffee.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_grind_coffee.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_load_carton_10x20.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_10x20.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 2,\n}",
+  "skills": {
+   "reloading": 2
+  },
+  "mapped": {
+   "ammunition_manufacturing": 2
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 2,
+  "sfCraftRank": 0,
+  "sfCraftDC": 11,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 11"
+ },
+ {
+  "file": "sh_recipe_load_carton_10x20_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_10x20_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 14,\n}",
+  "skills": {
+   "reloading": 14
+  },
+  "mapped": {
+   "ammunition_manufacturing": 14
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 14,
+  "sfCraftRank": 1,
+  "sfCraftDC": 17,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 17\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_12x41sr.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_12x41sr.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 14,\n}",
+  "skills": {
+   "reloading": 14
+  },
+  "mapped": {
+   "ammunition_manufacturing": 14
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 14,
+  "sfCraftRank": 1,
+  "sfCraftDC": 17,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 17"
+ },
+ {
+  "file": "sh_recipe_load_carton_12x41sr_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_12x41sr_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 26,\n}",
+  "skills": {
+   "reloading": 26
+  },
+  "mapped": {
+   "ammunition_manufacturing": 26
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 26,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_16x80_heiap.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_16x80_heiap.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 28,\n}",
+  "skills": {
+   "reloading": 28
+  },
+  "mapped": {
+   "ammunition_manufacturing": 28
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 28,
+  "sfCraftRank": 3,
+  "sfCraftDC": 24,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 24"
+ },
+ {
+  "file": "sh_recipe_load_carton_16x80_heiap_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_16x80_heiap_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 35,\n}",
+  "skills": {
+   "reloading": 35
+  },
+  "mapped": {
+   "ammunition_manufacturing": 35
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 35,
+  "sfCraftRank": 3,
+  "sfCraftDC": 28,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 28\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_16x80_nitro.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_16x80_nitro.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 26,\n}",
+  "skills": {
+   "reloading": 26
+  },
+  "mapped": {
+   "ammunition_manufacturing": 26
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 26,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23"
+ },
+ {
+  "file": "sh_recipe_load_carton_16x80_nitro_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_16x80_nitro_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 34,\n}",
+  "skills": {
+   "reloading": 34
+  },
+  "mapped": {
+   "ammunition_manufacturing": 34
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 34,
+  "sfCraftRank": 3,
+  "sfCraftDC": 27,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 27\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_16x80_slug.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_16x80_slug.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 22,\n}",
+  "skills": {
+   "reloading": 22
+  },
+  "mapped": {
+   "ammunition_manufacturing": 22
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 22,
+  "sfCraftRank": 2,
+  "sfCraftDC": 21,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 21"
+ },
+ {
+  "file": "sh_recipe_load_carton_16x80_slug_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_16x80_slug_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 32,\n}",
+  "skills": {
+   "reloading": 32
+  },
+  "mapped": {
+   "ammunition_manufacturing": 32
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 32,
+  "sfCraftRank": 3,
+  "sfCraftDC": 26,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 26\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_665x35.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_665x35.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 5,\n}",
+  "skills": {
+   "reloading": 5
+  },
+  "mapped": {
+   "ammunition_manufacturing": 5
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_load_carton_665x35_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_665x35_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 17,\n}",
+  "skills": {
+   "reloading": 17
+  },
+  "mapped": {
+   "ammunition_manufacturing": 17
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 17,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 19\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_762x51.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_762x51.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 11,\n}",
+  "skills": {
+   "reloading": 11
+  },
+  "mapped": {
+   "ammunition_manufacturing": 11
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 11,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16"
+ },
+ {
+  "file": "sh_recipe_load_carton_762x51_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_762x51_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 23,\n}",
+  "skills": {
+   "reloading": 23
+  },
+  "mapped": {
+   "ammunition_manufacturing": 23
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 23,
+  "sfCraftRank": 2,
+  "sfCraftDC": 22,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 22\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_8x22.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_8x22.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 8,\n}",
+  "skills": {
+   "reloading": 8
+  },
+  "mapped": {
+   "ammunition_manufacturing": 8
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 8,
+  "sfCraftRank": 1,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_load_carton_8x22_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_8x22_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 20,\n}",
+  "skills": {
+   "reloading": 20
+  },
+  "mapped": {
+   "ammunition_manufacturing": 20
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_buckshot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_buckshot.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 16,\n}",
+  "skills": {
+   "reloading": 16
+  },
+  "mapped": {
+   "ammunition_manufacturing": 16
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 16,
+  "sfCraftRank": 2,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_load_carton_buckshot_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_buckshot_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 28,\n}",
+  "skills": {
+   "reloading": 28
+  },
+  "mapped": {
+   "ammunition_manufacturing": 28
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 28,
+  "sfCraftRank": 3,
+  "sfCraftDC": 24,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 24\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_flare.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_flare.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 29,\n}",
+  "skills": {
+   "reloading": 29
+  },
+  "mapped": {
+   "ammunition_manufacturing": 29
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 29,
+  "sfCraftRank": 3,
+  "sfCraftDC": 25,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 25"
+ },
+ {
+  "file": "sh_recipe_load_carton_flare_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_flare_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 36,\n}",
+  "skills": {
+   "reloading": 36
+  },
+  "mapped": {
+   "ammunition_manufacturing": 36
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 36,
+  "sfCraftRank": 3,
+  "sfCraftDC": 28,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 28\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_flechette.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_flechette.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 18,\n}",
+  "skills": {
+   "reloading": 18
+  },
+  "mapped": {
+   "ammunition_manufacturing": 18
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 18,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 19"
+ },
+ {
+  "file": "sh_recipe_load_carton_flechette_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_flechette_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"reloading\"] = 29,\n}",
+  "skills": {
+   "reloading": 29
+  },
+  "mapped": {
+   "ammunition_manufacturing": 29
+  },
+  "primary": "ammunition_manufacturing",
+  "primary_lv": 29,
+  "sfCraftRank": 3,
+  "sfCraftDC": 25,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"ammunition_manufacturing\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 25\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_laser.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_laser.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n\t[\"chemistry\"] = 10,\n}",
+  "skills": {
+   "electronics": 15,
+   "chemistry": 10
+  },
+  "mapped": {
+   "electronics": 15,
+   "chemistry": 10
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "chemistry": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"chemistry\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_load_carton_laser_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_laser_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 22,\n\t[\"chemistry\"] = 15,\n}",
+  "skills": {
+   "electronics": 22,
+   "chemistry": 15
+  },
+  "mapped": {
+   "electronics": 22,
+   "chemistry": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 22,
+  "sfCraftRank": 2,
+  "sfCraftDC": 21,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {
+   "chemistry": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"chemistry\"] = 1,\n}\nRECIPE.sfCraftDC = 21\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_carton_stun.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_stun.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n\t[\"chemistry\"] = 10,\n}",
+  "skills": {
+   "electronics": 15,
+   "chemistry": 10
+  },
+  "mapped": {
+   "electronics": 15,
+   "chemistry": 10
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "chemistry": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"chemistry\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_load_carton_stun_bulk.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_carton_stun_bulk.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 22,\n\t[\"chemistry\"] = 15,\n}",
+  "skills": {
+   "electronics": 22,
+   "chemistry": 15
+  },
+  "mapped": {
+   "electronics": 22,
+   "chemistry": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 22,
+  "sfCraftRank": 2,
+  "sfCraftDC": 21,
+  "productType": "bulkcommodity",
+  "sfSmelting": false,
+  "extras": {
+   "chemistry": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"chemistry\"] = 1,\n}\nRECIPE.sfCraftDC = 21\nRECIPE.productType = \"bulkcommodity\""
+ },
+ {
+  "file": "sh_recipe_load_repair_spray.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_repair_spray.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_load_repair_spray_plus.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_load_repair_spray_plus.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_make_coffee_filter.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_make_coffee_filter.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_mashed_potatoes.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_mashed_potatoes.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_mill_sulfur_powder.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_mill_sulfur_powder.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 6,\n}",
+  "skills": {
+   "chemistry": 6
+  },
+  "mapped": {
+   "chemistry": 6
+  },
+  "primary": "chemistry",
+  "primary_lv": 6,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_press_bullet_primers.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_press_bullet_primers.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 5,\n\t[\"demolitions\"] = 10,\n}",
+  "skills": {
+   "metalworking": 5,
+   "demolitions": 10
+  },
+  "mapped": {
+   "metalworking": 5,
+   "demolitions": 10
+  },
+  "primary": "demolitions",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "metalworking": 0
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"demolitions\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_press_cardboard_to_paper.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_press_cardboard_to_paper.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_press_wood_to_cardboard.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_press_wood_to_cardboard.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_purify_water.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_purify_water.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_pyrolize_wood_charcoal.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_pyrolize_wood_charcoal.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 5,\n}",
+  "skills": {
+   "chemistry": 5
+  },
+  "mapped": {
+   "chemistry": 5
+  },
+  "primary": "chemistry",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_salvage_bullet_casing_cannon.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_bullet_casing_cannon.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10
+  },
+  "mapped": {
+   "blacksmithing": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_salvage_bullet_casing_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_bullet_casing_large.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10
+  },
+  "mapped": {
+   "blacksmithing": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_salvage_bullet_casing_medium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_bullet_casing_medium.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10
+  },
+  "mapped": {
+   "blacksmithing": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_salvage_bullet_casing_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_bullet_casing_small.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10
+  },
+  "mapped": {
+   "blacksmithing": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_salvage_cablecoil_to_row.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_cablecoil_to_row.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_salvage_cablereel_to_row.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_cablereel_to_row.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_salvage_charcoal_to_carbon.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_charcoal_to_carbon.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_salvage_coal_to_carbon.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_coal_to_carbon.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_salvage_hull_shotshell.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_hull_shotshell.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 10,\n}",
+  "skills": {
+   "blacksmithing": 10
+  },
+  "mapped": {
+   "blacksmithing": 10
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_salvage_raw_silica.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_salvage_raw_silica.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"mining\"] = 8,\n}",
+  "skills": {
+   "mining": 8
+  },
+  "mapped": {
+   "stoneworking": 8
+  },
+  "primary": "stoneworking",
+  "primary_lv": 8,
+  "sfCraftRank": 1,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"stoneworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_scrap_duplexradio.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_duplexradio.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_scrap_duplexwalkie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_duplexwalkie.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_scrap_flask.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_flask.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_scrap_flour_bag.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_flour_bag.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_scrap_garbage_bags.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_garbage_bags.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 20,\n}",
+  "skills": {
+   "sculpting": 20
+  },
+  "mapped": {
+   "sculpting": 20
+  },
+  "primary": "sculpting",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_scrap_handheld_radio.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_handheld_radio.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_scrap_hybridradio.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_hybridradio.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_scrap_hybridwalkie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_hybridwalkie.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_scrap_longrange.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_longrange.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 20,\n}",
+  "skills": {
+   "electronics": 20
+  },
+  "mapped": {
+   "electronics": 20
+  },
+  "primary": "electronics",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_scrap_module_flashlight.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_module_flashlight.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_scrap_rice_bag.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_rice_bag.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_scrap_salt_bag.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_salt_bag.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_scrap_walkietalkie.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_scrap_walkietalkie.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"electronics\"] = 15,\n}",
+  "skills": {
+   "electronics": 15
+  },
+  "mapped": {
+   "electronics": 15
+  },
+  "primary": "electronics",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"electronics\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_season_coffee_cream_cup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_coffee_cream_cup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_coffee_cream_pot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_coffee_cream_pot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_coffee_cream_sugar_cup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_coffee_cream_sugar_cup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_coffee_cream_sugar_pot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_coffee_cream_sugar_pot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_coffee_sugar_cup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_coffee_sugar_cup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_coffee_sugar_pot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_coffee_sugar_pot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_tea_cream_cup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_tea_cream_cup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_tea_cream_pot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_tea_cream_pot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_tea_cream_sugar_cup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_tea_cream_sugar_cup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_tea_cream_sugar_pot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_tea_cream_sugar_pot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_tea_sugar_cup.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_tea_sugar_cup.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_season_tea_sugar_pot.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_season_tea_sugar_pot.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": "cooking",
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 12,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"cooking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 12"
+ },
+ {
+  "file": "sh_recipe_serve_pasta.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_serve_pasta.lua",
+  "old_block": null,
+  "skills": {},
+  "mapped": {},
+  "primary": null,
+  "primary_lv": 0,
+  "sfCraftRank": 0,
+  "sfCraftDC": 0,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": null
+ },
+ {
+  "file": "sh_recipe_sew_assaultpack.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_assaultpack.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 20,\n}",
+  "skills": {
+   "tailoring": 20
+  },
+  "mapped": {
+   "tailoring": 20
+  },
+  "primary": "tailoring",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_crocodile_toy.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_crocodile_toy.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 14,\n}",
+  "skills": {
+   "tailoring": 14
+  },
+  "mapped": {
+   "tailoring": 14
+  },
+  "primary": "tailoring",
+  "primary_lv": 14,
+  "sfCraftRank": 1,
+  "sfCraftDC": 17,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 17\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_daypack.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_daypack.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 16,\n}",
+  "skills": {
+   "tailoring": 16
+  },
+  "mapped": {
+   "tailoring": 16
+  },
+  "primary": "tailoring",
+  "primary_lv": 16,
+  "sfCraftRank": 2,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_devious_seal_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_devious_seal_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 24,\n}",
+  "skills": {
+   "tailoring": 24
+  },
+  "mapped": {
+   "tailoring": 24
+  },
+  "primary": "tailoring",
+  "primary_lv": 24,
+  "sfCraftRank": 2,
+  "sfCraftDC": 22,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 22\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_document_folder.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_document_folder.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 12,\n}",
+  "skills": {
+   "tailoring": 12
+  },
+  "mapped": {
+   "tailoring": 12
+  },
+  "primary": "tailoring",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_eulr_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_eulr_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 16,\n}",
+  "skills": {
+   "tailoring": 16
+  },
+  "mapped": {
+   "tailoring": 16
+  },
+  "primary": "tailoring",
+  "primary_lv": 16,
+  "sfCraftRank": 2,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_field_grade_tourniquet.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_field_grade_tourniquet.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 15,\n\t[\"firstaid\"] = 10,\n}",
+  "skills": {
+   "tailoring": 15,
+   "firstaid": 10
+  },
+  "mapped": {
+   "tailoring": 15,
+   "paramedicine": 10
+  },
+  "primary": "tailoring",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {
+   "paramedicine": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftRequirements = {\n\t[\"paramedicine\"] = 1,\n}\nRECIPE.sfCraftDC = 18\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_misprinted_seal_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_misprinted_seal_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 28,\n}",
+  "skills": {
+   "tailoring": 28
+  },
+  "mapped": {
+   "tailoring": 28
+  },
+  "primary": "tailoring",
+  "primary_lv": 28,
+  "sfCraftRank": 3,
+  "sfCraftDC": 24,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 24\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_officerhat.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_officerhat.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 12,\n}",
+  "skills": {
+   "tailoring": 12
+  },
+  "mapped": {
+   "tailoring": 12
+  },
+  "primary": "tailoring",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_photorealistic_seal_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_photorealistic_seal_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 38,\n}",
+  "skills": {
+   "tailoring": 38
+  },
+  "mapped": {
+   "tailoring": 38
+  },
+  "primary": "tailoring",
+  "primary_lv": 38,
+  "sfCraftRank": 3,
+  "sfCraftDC": 29,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 29\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_pilotka.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_pilotka.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 10,\n}",
+  "skills": {
+   "tailoring": 10
+  },
+  "mapped": {
+   "tailoring": 10
+  },
+  "primary": "tailoring",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_rucksack.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_rucksack.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 24,\n}",
+  "skills": {
+   "tailoring": 24
+  },
+  "mapped": {
+   "tailoring": 24
+  },
+  "primary": "tailoring",
+  "primary_lv": 24,
+  "sfCraftRank": 2,
+  "sfCraftDC": 22,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 22\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_satchel.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_satchel.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 12,\n}",
+  "skills": {
+   "tailoring": 12
+  },
+  "mapped": {
+   "tailoring": 12
+  },
+  "primary": "tailoring",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_seal_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_seal_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 18,\n}",
+  "skills": {
+   "tailoring": 18
+  },
+  "mapped": {
+   "tailoring": 18
+  },
+  "primary": "tailoring",
+  "primary_lv": 18,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 19\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_shark_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_shark_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 12,\n}",
+  "skills": {
+   "tailoring": 12
+  },
+  "mapped": {
+   "tailoring": 12
+  },
+  "primary": "tailoring",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_stonch_plush.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_stonch_plush.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 10,\n}",
+  "skills": {
+   "tailoring": 10
+  },
+  "mapped": {
+   "tailoring": 10
+  },
+  "primary": "tailoring",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_sew_waistbag.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_sew_waistbag.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"tailoring\"] = 8,\n}",
+  "skills": {
+   "tailoring": 8
+  },
+  "mapped": {
+   "tailoring": 8
+  },
+  "primary": "tailoring",
+  "primary_lv": 8,
+  "sfCraftRank": 1,
+  "sfCraftDC": 14,
+  "productType": "artisan",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"tailoring\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 14\nRECIPE.productType = \"artisan\""
+ },
+ {
+  "file": "sh_recipe_shape_mug.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_shape_mug.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 10,\n}",
+  "skills": {
+   "sculpting": 10
+  },
+  "mapped": {
+   "sculpting": 10
+  },
+  "primary": "sculpting",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_shape_water_filter.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_shape_water_filter.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"sculpting\"] = 13,\n}",
+  "skills": {
+   "sculpting": 13
+  },
+  "mapped": {
+   "sculpting": 13
+  },
+  "primary": "sculpting",
+  "primary_lv": 13,
+  "sfCraftRank": 1,
+  "sfCraftDC": 17,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"sculpting\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 17"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_bauxite.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_bauxite.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_galena.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_galena.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_malachite.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_malachite.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_olivine.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_olivine.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_rutile.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_rutile.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_scheelite.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_scheelite.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_smelt_raw_sphalerite.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_smelt_raw_sphalerite.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 5,\n}",
+  "skills": {
+   "blacksmithing": 5
+  },
+  "mapped": {
+   "blacksmithing": 5
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13\nRECIPE.sfSmelting = true"
+ },
+ {
+  "file": "sh_recipe_swage_loose_bullet_cannon.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_swage_loose_bullet_cannon.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 20,\n}",
+  "skills": {
+   "metalworking": 20
+  },
+  "mapped": {
+   "metalworking": 20
+  },
+  "primary": "metalworking",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_swage_loose_bullet_large.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_swage_loose_bullet_large.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 15,\n}",
+  "skills": {
+   "metalworking": 15
+  },
+  "mapped": {
+   "metalworking": 15
+  },
+  "primary": "metalworking",
+  "primary_lv": 15,
+  "sfCraftRank": 1,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_swage_loose_bullet_medium.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_swage_loose_bullet_medium.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 10,\n}",
+  "skills": {
+   "metalworking": 10
+  },
+  "mapped": {
+   "metalworking": 10
+  },
+  "primary": "metalworking",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_swage_loose_bullet_small.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_swage_loose_bullet_small.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"metalworking\"] = 5,\n}",
+  "skills": {
+   "metalworking": 5
+  },
+  "mapped": {
+   "metalworking": 5
+  },
+  "primary": "metalworking",
+  "primary_lv": 5,
+  "sfCraftRank": 0,
+  "sfCraftDC": 13,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"metalworking\"\nRECIPE.sfCraftRank = 0\nRECIPE.sfCraftDC = 13"
+ },
+ {
+  "file": "sh_recipe_synth_black_powder.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_black_powder.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 10,\n}",
+  "skills": {
+   "chemistry": 10
+  },
+  "mapped": {
+   "chemistry": 10
+  },
+  "primary": "chemistry",
+  "primary_lv": 10,
+  "sfCraftRank": 1,
+  "sfCraftDC": 15,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 15"
+ },
+ {
+  "file": "sh_recipe_synth_epinephrine.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_epinephrine.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 18,\n\t[\"medical\"] = 10,\n}",
+  "skills": {
+   "chemistry": 18,
+   "medical": 10
+  },
+  "mapped": {
+   "chemistry": 18,
+   "paramedicine": 10
+  },
+  "primary": "chemistry",
+  "primary_lv": 18,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "paramedicine": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"paramedicine\"] = 1,\n}\nRECIPE.sfCraftDC = 19"
+ },
+ {
+  "file": "sh_recipe_synth_ketamine.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_ketamine.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 16,\n\t[\"medical\"] = 8,\n}",
+  "skills": {
+   "chemistry": 16,
+   "medical": 8
+  },
+  "mapped": {
+   "chemistry": 16,
+   "paramedicine": 8
+  },
+  "primary": "chemistry",
+  "primary_lv": 16,
+  "sfCraftRank": 2,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "paramedicine": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"paramedicine\"] = 1,\n}\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_synth_ketamine_hydrochloride.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_ketamine_hydrochloride.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 20,\n\t[\"medical\"] = 10,\n}",
+  "skills": {
+   "chemistry": 20,
+   "medical": 10
+  },
+  "mapped": {
+   "chemistry": 20,
+   "paramedicine": 10
+  },
+  "primary": "chemistry",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "paramedicine": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"paramedicine\"] = 1,\n}\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_synth_lsd.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_lsd.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 28,\n}",
+  "skills": {
+   "chemistry": 28
+  },
+  "mapped": {
+   "chemistry": 28
+  },
+  "primary": "chemistry",
+  "primary_lv": 28,
+  "sfCraftRank": 3,
+  "sfCraftDC": 24,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 24"
+ },
+ {
+  "file": "sh_recipe_synth_morphine_sulfate.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_morphine_sulfate.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 20,\n\t[\"medical\"] = 12,\n}",
+  "skills": {
+   "chemistry": 20,
+   "medical": 12
+  },
+  "mapped": {
+   "chemistry": 20,
+   "paramedicine": 12
+  },
+  "primary": "chemistry",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "paramedicine": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"paramedicine\"] = 1,\n}\nRECIPE.sfCraftDC = 20"
+ },
+ {
+  "file": "sh_recipe_synth_nitrocellulose.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_nitrocellulose.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 18,\n}",
+  "skills": {
+   "chemistry": 18
+  },
+  "mapped": {
+   "chemistry": 18
+  },
+  "primary": "chemistry",
+  "primary_lv": 18,
+  "sfCraftRank": 2,
+  "sfCraftDC": 19,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 19"
+ },
+ {
+  "file": "sh_recipe_synth_propofol.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_propofol.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 22,\n\t[\"medical\"] = 14,\n}",
+  "skills": {
+   "chemistry": 22,
+   "medical": 14
+  },
+  "mapped": {
+   "chemistry": 22,
+   "paramedicine": 14
+  },
+  "primary": "chemistry",
+  "primary_lv": 22,
+  "sfCraftRank": 2,
+  "sfCraftDC": 21,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {
+   "paramedicine": 1
+  },
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftRequirements = {\n\t[\"paramedicine\"] = 1,\n}\nRECIPE.sfCraftDC = 21"
+ },
+ {
+  "file": "sh_recipe_synth_saline.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_saline.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 8,\n}",
+  "skills": {
+   "chemistry": 8
+  },
+  "mapped": {
+   "chemistry": 8
+  },
+  "primary": "chemistry",
+  "primary_lv": 8,
+  "sfCraftRank": 1,
+  "sfCraftDC": 14,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 14"
+ },
+ {
+  "file": "sh_recipe_synth_smokeless_powder.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_smokeless_powder.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 16,\n}",
+  "skills": {
+   "chemistry": 16
+  },
+  "mapped": {
+   "chemistry": 16
+  },
+  "primary": "chemistry",
+  "primary_lv": 16,
+  "sfCraftRank": 2,
+  "sfCraftDC": 18,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 18"
+ },
+ {
+  "file": "sh_recipe_synth_thermite.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_thermite.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 12,\n}",
+  "skills": {
+   "chemistry": 12
+  },
+  "mapped": {
+   "chemistry": 12
+  },
+  "primary": "chemistry",
+  "primary_lv": 12,
+  "sfCraftRank": 1,
+  "sfCraftDC": 16,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 1\nRECIPE.sfCraftDC = 16"
+ },
+ {
+  "file": "sh_recipe_synth_trinitrotoluene.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_recipe_synth_trinitrotoluene.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"chemistry\"] = 25,\n}",
+  "skills": {
+   "chemistry": 25
+  },
+  "mapped": {
+   "chemistry": 25
+  },
+  "primary": "chemistry",
+  "primary_lv": 25,
+  "sfCraftRank": 3,
+  "sfCraftDC": 23,
+  "productType": "commodity",
+  "sfSmelting": false,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"chemistry\"\nRECIPE.sfCraftRank = 3\nRECIPE.sfCraftDC = 23"
+ },
+ {
+  "file": "sh_steel_recipe.lua",
+  "path": "gamemodes/signalis_rp/plugins/ixcraft/recipes/sh_steel_recipe.lua",
+  "old_block": "RECIPE.skillRequirements = {\n\t[\"blacksmithing\"] = 20,\n}",
+  "skills": {
+   "blacksmithing": 20
+  },
+  "mapped": {
+   "blacksmithing": 20
+  },
+  "primary": "blacksmithing",
+  "primary_lv": 20,
+  "sfCraftRank": 2,
+  "sfCraftDC": 20,
+  "productType": "commodity",
+  "sfSmelting": true,
+  "extras": {},
+  "new_block": "RECIPE.sfCraftSpecialty = \"blacksmithing\"\nRECIPE.sfCraftRank = 2\nRECIPE.sfCraftDC = 20\nRECIPE.sfSmelting = true"
+ }
+]

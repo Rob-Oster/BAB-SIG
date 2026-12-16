@@ -1,0 +1,12 @@
+SPELL.name = "Empyrean Gate"
+SPELL.description = "You open yourself fully and pour some sort of hell through your synapses and into the mind of another whose presence you are aware of within 60 feet. One creature takes Td8 mental damage, where T is your bioresonance tier (Will save, basic). On a failure it is also stunned 1. You become stupefied 1 until you Refocus."
+SPELL.rank = 5
+SPELL.tradition = "bioresonance"
+SPELL.cost = "3"
+SPELL.range = 60
+SPELL.traits = {"bioresonance", "mental", "empyrean"}
+SPELL.damage = "1d8"
+SPELL.damageType = "mental"
+SPELL.damageDiceFromBioTier = true
+SPELL.save = "will"
+SPELL.requiresSubclass = "empyrean"

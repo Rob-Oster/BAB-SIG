@@ -1,0 +1,17 @@
+ITEM.name = "26.5x100mm HE"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/flakshell/flakshell_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/flakshell/flakshell_bullet.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/flakshell/flakshell_box.mdl"
+ITEM.ammo = "265x100mmhe"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "lightcannon"
+ITEM.ammoAmount = 4
+ITEM.description = "Loose 26.5x100mm high-explosive shells."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

@@ -1,0 +1,16 @@
+ITEM.name = "16x80mm HEIAP, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_box.mdl"
+ITEM.ammo = "16x80mmheiap"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 200
+ITEM.description = "A sealed carton of 16x80mm HEIAP."
+ITEM.price = 95
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

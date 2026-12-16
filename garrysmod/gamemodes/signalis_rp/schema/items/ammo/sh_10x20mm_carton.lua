@@ -1,0 +1,16 @@
+ITEM.name = "10x20mm, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/10mm/10mm_box.mdl"
+ITEM.ammo = "10x20mm"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "medium"
+ITEM.ammoAmount = 500
+ITEM.description = "A sealed carton of 10x20mm."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

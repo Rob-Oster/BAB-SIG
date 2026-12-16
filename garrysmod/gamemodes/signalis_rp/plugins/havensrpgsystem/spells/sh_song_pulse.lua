@@ -1,0 +1,9 @@
+SPELL.name = "Song Pulse"
+SPELL.description = "Deal 1d4 mental damage (more at higher ranks) to a creature within range; on a critical hit, the target is dazzled for 1 round."
+SPELL.rank = 0
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"cantrip", "bioresonance", "mental", "attack"}
+SPELL.damage = "1d4"
+SPELL.damageType = "mental"

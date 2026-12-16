@@ -1,0 +1,10 @@
+SPELL.name = "Miasmic Sound"
+SPELL.description = "Cantrip. One creature within range must attempt a Fortitude save or become sickened 1 (sickened 2 on a critical failure)."
+SPELL.rank = 0
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"cantrip", "bioresonance", "auditory", "influence"}
+SPELL.save = "fort"
+SPELL.cantrip = true
+SPELL.requiresSubclass = "influence"

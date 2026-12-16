@@ -1,0 +1,17 @@
+ITEM.name = "18.5x70mm Slug"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/12g/12g_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/12g/12g_shell.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/12g/12g_box.mdl"
+ITEM.ammo = "185x70mmslug"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 8
+ITEM.description = "Loose 18.5x70mm slugs."
+ITEM.price = 40
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

@@ -1,0 +1,9 @@
+SPELL.name = "Authority"
+SPELL.description = "Authority branded into the Song. One creature that can hear you attempts a Will save; on failure it must Drop Prone or Drop an item (your choice). On critical failure it is controlled for 1 round to take that action only."
+SPELL.rank = 3
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"bioresonance", "auditory", "incapacitation", "mental", "linguistic", "influence"}
+SPELL.requiresSubclass = "influence"
+SPELL.save = "will"

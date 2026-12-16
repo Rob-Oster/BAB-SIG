@@ -1,0 +1,11 @@
+SPELL.name = "Mindstorm"
+SPELL.description = "A 20-foot burst deals 6d6 mental damage (Will save, basic). Creatures that fail are also stupefied 1 for 1 round."
+SPELL.rank = 4
+SPELL.tradition = "bioresonance"
+SPELL.cost = "3"
+SPELL.range = 40
+SPELL.traits = {"bioresonance", "mental", "area", "influence"}
+SPELL.damage = "6d6"
+SPELL.damageType = "mental"
+SPELL.save = "will"
+SPELL.requiresSubclass = "influence"

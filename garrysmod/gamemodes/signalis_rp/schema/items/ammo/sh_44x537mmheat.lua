@@ -1,0 +1,17 @@
+ITEM.name = "44x537mm HEAT"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/weapons/arc9/uplp_unofficial/panzerfaust_warhead_proj.mdl"
+ITEM.singleModel = "models/weapons/arc9/uplp_unofficial/panzerfaust_warhead_proj.mdl"
+ITEM.stackModel = "models/weapons/arc9/uplp_unofficial/panzerfaust_warhead_proj.mdl"
+ITEM.ammo = "44x537mmheat"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "largecannon"
+ITEM.ammoAmount = 1
+ITEM.description = "Loose 44x537mm HEAT rounds."
+ITEM.price = 120
+ITEM.flag = "V"
+ITEM.width = 3
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

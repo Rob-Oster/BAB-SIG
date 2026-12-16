@@ -1,0 +1,9 @@
+BACKGROUND.name = "Custom Background"
+BACKGROUND.boosts = {}
+BACKGROUND.skills = {}
+BACKGROUND.isCustom = true
+BACKGROUND.description = "Write your own background. Please note that creating something that is a joke may get you warned or banned."
+-- Optional origin gates (omit or leave empty = any ancestry / heritage):
+-- BACKGROUND.allowedAncestries = {"gestalt", "replika"}
+-- BACKGROUND.allowedHeritages = {"national", "eulr"}
+-- BACKGROUND.requiresBioresonance = true  -- bioresonance tier > 0

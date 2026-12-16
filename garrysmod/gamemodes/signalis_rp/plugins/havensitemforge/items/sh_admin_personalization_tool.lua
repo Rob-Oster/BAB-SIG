@@ -1,0 +1,9 @@
+ITEM.name = "Admin Personalization Tool"
+ITEM.description = "While this is in your main inventory, you can personalize any item instance."
+ITEM.model = "models/props_lab/clipboard.mdl"
+ITEM.category = "Admin"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0.1
+ITEM.noBusiness = true
+ITEM.bDropOnDeath = false

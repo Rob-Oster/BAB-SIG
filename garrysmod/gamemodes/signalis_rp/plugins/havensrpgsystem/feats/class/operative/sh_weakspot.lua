@@ -1,0 +1,9 @@
+FEAT.name = "Weakspot"
+FEAT.description = "Against marked or flat-footed targets, your precision damage increases by one die. Critical hits apply wounded 1 if the valid target is below half HP."
+FEAT.kind = "class"
+FEAT.level = 8
+FEAT.class = "operative"
+FEAT.traits = {"class", "operative"}
+FEAT.prereqs = {"paint_them"}
+FEAT.precisionDiceBonus = 1
+FEAT.critWoundedBelowHalf = true

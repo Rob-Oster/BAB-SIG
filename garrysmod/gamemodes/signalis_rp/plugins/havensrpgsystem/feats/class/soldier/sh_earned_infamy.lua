@@ -1,0 +1,10 @@
+FEAT.name = "Earned Infamy"
+FEAT.description = "You gain a +1 circumstance bonus to AC, resistance 5 to physical damage, resistance 5 to precision damage, and enemies that begin their turn within 15 feet of you must succeed at a Will save against your class DC or become frightened 1."
+FEAT.kind = "class"
+FEAT.class = "soldier"
+FEAT.level = 18
+FEAT.traits = {"class", "soldier", "aura", "fear"}
+FEAT.prereqs = {"earned_fame"}
+FEAT.actionCost = 0
+FEAT.acBonus = 1
+FEAT.acBonusType = "circumstance"

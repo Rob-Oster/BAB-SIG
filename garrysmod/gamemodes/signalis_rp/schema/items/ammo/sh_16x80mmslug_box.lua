@@ -1,0 +1,16 @@
+ITEM.name = "16x80mm Slug, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_box.mdl"
+ITEM.ammo = "16x80mmslug"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 40
+ITEM.description = "A sealed box of 16x80mm Slug."
+ITEM.price = 72
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

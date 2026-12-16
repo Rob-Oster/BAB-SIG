@@ -1,0 +1,9 @@
+FEAT.name = "Clean Infil"
+FEAT.description = "You treat critical failures on Stealth and Thievery as failures, and you gain a +2 status bonus to initiative when combat begins while you are hidden or undetected."
+FEAT.kind = "class"
+FEAT.level = 12
+FEAT.class = "operative"
+FEAT.traits = {"class", "operative"}
+FEAT.stealthCritFailToFail = true
+FEAT.thieveryCritFailToFail = true
+FEAT.hiddenInitiativeBonus = 2

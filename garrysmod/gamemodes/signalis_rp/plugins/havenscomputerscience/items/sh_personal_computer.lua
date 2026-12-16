@@ -1,0 +1,10 @@
+ITEM.name = "Personal Computer"
+ITEM.description = "A compact diskette-capable computer unit. Needs a monitor and keyboard before it becomes a usable desktop."
+ITEM.model = Model("models/office/sig_diskette_reader/sig_diskette_reader.mdl")
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 2.2
+ITEM.category = "Technical"
+ITEM.canrename = true
+ITEM.organizationenabled = true
+ITEM.csComponent = "personal_computer"

@@ -1,0 +1,10 @@
+ITEM.name = "Keyboard"
+ITEM.description = "A full-stroke workstation keyboard. Pair with a personal computer and monitor to assemble a desktop."
+ITEM.model = Model("models/office/sig_keyboard/keyboard.mdl")
+ITEM.width = 2
+ITEM.height = 1
+ITEM.weight = 0.8
+ITEM.category = "Technical"
+ITEM.canrename = true
+ITEM.organizationenabled = true
+ITEM.csComponent = "keyboard"

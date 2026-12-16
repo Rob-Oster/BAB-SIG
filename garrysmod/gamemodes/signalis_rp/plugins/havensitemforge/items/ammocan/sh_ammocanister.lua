@@ -1,0 +1,14 @@
+ITEM.name = "Ammo Canister"
+ITEM.description = "A reusable canister for compact bulk ammunition storage.\nAmmo: %s\nStored: %s/%s"
+ITEM.model = "models/items/arc9/ammo_middle_box.mdl"
+ITEM.category = "Storage"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 6
+ITEM.base = "base_ammocan"
+ITEM.ammoCapacity = 2000
+ITEM.keepempty = true
+ITEM.bulletWeightMultiplier = 1
+ITEM.unbreakable = true
+ITEM.canrename = true
+ITEM.organizationenabled = true

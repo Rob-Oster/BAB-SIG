@@ -1,0 +1,16 @@
+ITEM.name = "26.5x100mm HE, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/flakshell/flakshell_box.mdl"
+ITEM.ammo = "265x100mmhe"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "lightcannon"
+ITEM.ammoAmount = 20
+ITEM.description = "A sealed box of 26.5x100mm HE."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

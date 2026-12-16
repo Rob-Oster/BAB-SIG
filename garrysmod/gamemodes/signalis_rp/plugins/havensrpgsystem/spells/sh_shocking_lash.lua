@@ -1,0 +1,9 @@
+SPELL.name = "Shocking Lash"
+SPELL.description = "Deal 1d6 electricity damage to a target you can see; Inorganics and machines take a -1 status penalty to their next action on a failed Fortitude save."
+SPELL.rank = 0
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"cantrip", "bioresonance", "electricity", "attack"}
+SPELL.damage = "1d6"
+SPELL.damageType = "electricity"

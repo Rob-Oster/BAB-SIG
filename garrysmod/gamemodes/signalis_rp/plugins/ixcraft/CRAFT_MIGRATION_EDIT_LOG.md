@@ -1,0 +1,262 @@
+# Craft recipe migration edit log
+
+Generated: 2026-11-07T16:33:35
+
+## Changed (206)
+
+- `sh_brass_recipe.lua`
+- `sh_iron_recipe.lua`
+- `sh_recipe_assemble_44x537_heat.lua`
+- `sh_recipe_assemble_50mm_ap.lua`
+- `sh_recipe_assemble_50mm_ap_bulk.lua`
+- `sh_recipe_assemble_50mm_apc.lua`
+- `sh_recipe_assemble_50mm_apc_bulk.lua`
+- `sh_recipe_assemble_50mm_apcr.lua`
+- `sh_recipe_assemble_50mm_apcr_bulk.lua`
+- `sh_recipe_assemble_50mm_he.lua`
+- `sh_recipe_assemble_50mm_he_bulk.lua`
+- `sh_recipe_assemble_50mm_smoke.lua`
+- `sh_recipe_assemble_50mm_smoke_bulk.lua`
+- `sh_recipe_assemble_flak_he_shell.lua`
+- `sh_recipe_assemble_flare.lua`
+- `sh_recipe_assemble_hand_grenade.lua`
+- `sh_recipe_assemble_thermite_flare.lua`
+- `sh_recipe_break_large_stone.lua`
+- `sh_recipe_break_rawstone.lua`
+- `sh_recipe_break_stone.lua`
+- `sh_recipe_brew_coffee.lua`
+- `sh_recipe_brew_tea.lua`
+- `sh_recipe_build_crate_plastic.lua`
+- `sh_recipe_build_emp_braun.lua`
+- `sh_recipe_build_emp_darling.lua`
+- `sh_recipe_build_emp_lanza50.lua`
+- `sh_recipe_build_emp_mace.lua`
+- `sh_recipe_build_emp_match.lua`
+- `sh_recipe_build_emp_match_bipod.lua`
+- `sh_recipe_build_emp_wick.lua`
+- `sh_recipe_build_equipment_locker.lua`
+- `sh_recipe_build_filing_cabinet_large.lua`
+- `sh_recipe_build_filing_cabinet_small.lua`
+- `sh_recipe_build_footlocker.lua`
+- `sh_recipe_build_medical_rolling_cabinet.lua`
+- `sh_recipe_build_medical_wall_cabinet.lua`
+- `sh_recipe_build_refrigerator_large.lua`
+- `sh_recipe_build_refrigerator_large_freezer.lua`
+- `sh_recipe_build_refrigerator_small.lua`
+- `sh_recipe_build_shelf_plastic.lua`
+- `sh_recipe_build_shipping_crate_1x2.lua`
+- `sh_recipe_build_shipping_crate_1x3.lua`
+- `sh_recipe_build_shipping_crate_1x4.lua`
+- `sh_recipe_build_shipping_crate_2x2.lua`
+- `sh_recipe_build_shipping_crate_2x3.lua`
+- `sh_recipe_build_shipping_crate_2x4.lua`
+- `sh_recipe_build_station_campfire.lua`
+- `sh_recipe_build_station_electronics_workbench.lua`
+- `sh_recipe_build_station_fire_barrel.lua`
+- `sh_recipe_build_station_hot_plate.lua`
+- `sh_recipe_build_station_hydraulic_press.lua`
+- `sh_recipe_build_station_microwave.lua`
+- `sh_recipe_build_station_mnhr_ammo_bearer.lua`
+- `sh_recipe_build_station_mnhr_cargo_attachment.lua`
+- `sh_recipe_build_station_mnhr_rack.lua`
+- `sh_recipe_build_station_mnhr_stationary_tank.lua`
+- `sh_recipe_build_station_mnhr_tank_attachment.lua`
+- `sh_recipe_build_station_oven.lua`
+- `sh_recipe_build_station_wood_stove.lua`
+- `sh_recipe_carve_pencil.lua`
+- `sh_recipe_cast_loose_bearings.lua`
+- `sh_recipe_cut_stripmagnesium.lua`
+- `sh_recipe_draw_electrical_cable.lua`
+- `sh_recipe_fabricate_adv_eleccomp.lua`
+- `sh_recipe_fabricate_adv_eleccomp_bulk.lua`
+- `sh_recipe_fabricate_breadboard.lua`
+- `sh_recipe_fabricate_breadboard_bulk.lua`
+- `sh_recipe_fabricate_deadlock.lua`
+- `sh_recipe_fabricate_digilock.lua`
+- `sh_recipe_fabricate_duplexradio.lua`
+- `sh_recipe_fabricate_duplexwalkie.lua`
+- `sh_recipe_fabricate_eleccomp.lua`
+- `sh_recipe_fabricate_eleccomp_bulk.lua`
+- `sh_recipe_fabricate_handheld_radio.lua`
+- `sh_recipe_fabricate_hybridradio.lua`
+- `sh_recipe_fabricate_hybridwalkie.lua`
+- `sh_recipe_fabricate_lightbulb.lua`
+- `sh_recipe_fabricate_lightbulb_bulk.lua`
+- `sh_recipe_fabricate_longrange.lua`
+- `sh_recipe_fabricate_mechanized_armor_plating.lua`
+- `sh_recipe_fabricate_microcontroller.lua`
+- `sh_recipe_fabricate_microcontroller_bulk.lua`
+- `sh_recipe_fabricate_packofnuts.lua`
+- `sh_recipe_fabricate_pcb.lua`
+- `sh_recipe_fabricate_pcb_bulk.lua`
+- `sh_recipe_fabricate_ready_pcb.lua`
+- `sh_recipe_fabricate_ready_pcb_bulk.lua`
+- `sh_recipe_fabricate_safeswitch.lua`
+- `sh_recipe_fabricate_safeswitch_bulk.lua`
+- `sh_recipe_fabricate_sensor.lua`
+- `sh_recipe_fabricate_sensor_bulk.lua`
+- `sh_recipe_fabricate_sheetmetal.lua`
+- `sh_recipe_fabricate_tailoring_kit.lua`
+- `sh_recipe_fabricate_terminalset.lua`
+- `sh_recipe_fabricate_terminalset_bulk.lua`
+- `sh_recipe_fabricate_walkietalkie.lua`
+- `sh_recipe_fabricate_zip_ties.lua`
+- `sh_recipe_fabricate_zip_ties_bulk.lua`
+- `sh_recipe_forge_scrapmetal.lua`
+- `sh_recipe_forge_stovepot.lua`
+- `sh_recipe_forge_thermite_flare_casing.lua`
+- `sh_recipe_form_bullet_casing_cannon.lua`
+- `sh_recipe_form_bullet_casing_large.lua`
+- `sh_recipe_form_bullet_casing_medium.lua`
+- `sh_recipe_form_bullet_casing_small.lua`
+- `sh_recipe_form_hull_shotshell.lua`
+- `sh_recipe_glassblow_advanced_weapon_optic.lua`
+- `sh_recipe_glassblow_lens.lua`
+- `sh_recipe_load_carton_10x20.lua`
+- `sh_recipe_load_carton_10x20_bulk.lua`
+- `sh_recipe_load_carton_12x41sr.lua`
+- `sh_recipe_load_carton_12x41sr_bulk.lua`
+- `sh_recipe_load_carton_16x80_heiap.lua`
+- `sh_recipe_load_carton_16x80_heiap_bulk.lua`
+- `sh_recipe_load_carton_16x80_nitro.lua`
+- `sh_recipe_load_carton_16x80_nitro_bulk.lua`
+- `sh_recipe_load_carton_16x80_slug.lua`
+- `sh_recipe_load_carton_16x80_slug_bulk.lua`
+- `sh_recipe_load_carton_665x35.lua`
+- `sh_recipe_load_carton_665x35_bulk.lua`
+- `sh_recipe_load_carton_762x51.lua`
+- `sh_recipe_load_carton_762x51_bulk.lua`
+- `sh_recipe_load_carton_8x22.lua`
+- `sh_recipe_load_carton_8x22_bulk.lua`
+- `sh_recipe_load_carton_buckshot.lua`
+- `sh_recipe_load_carton_buckshot_bulk.lua`
+- `sh_recipe_load_carton_flare.lua`
+- `sh_recipe_load_carton_flare_bulk.lua`
+- `sh_recipe_load_carton_flechette.lua`
+- `sh_recipe_load_carton_flechette_bulk.lua`
+- `sh_recipe_load_carton_laser.lua`
+- `sh_recipe_load_carton_laser_bulk.lua`
+- `sh_recipe_load_carton_stun.lua`
+- `sh_recipe_load_carton_stun_bulk.lua`
+- `sh_recipe_mill_sulfur_powder.lua`
+- `sh_recipe_press_bullet_primers.lua`
+- `sh_recipe_pyrolize_wood_charcoal.lua`
+- `sh_recipe_salvage_bullet_casing_cannon.lua`
+- `sh_recipe_salvage_bullet_casing_large.lua`
+- `sh_recipe_salvage_bullet_casing_medium.lua`
+- `sh_recipe_salvage_bullet_casing_small.lua`
+- `sh_recipe_salvage_hull_shotshell.lua`
+- `sh_recipe_salvage_raw_silica.lua`
+- `sh_recipe_scrap_duplexradio.lua`
+- `sh_recipe_scrap_duplexwalkie.lua`
+- `sh_recipe_scrap_garbage_bags.lua`
+- `sh_recipe_scrap_handheld_radio.lua`
+- `sh_recipe_scrap_hybridradio.lua`
+- `sh_recipe_scrap_hybridwalkie.lua`
+- `sh_recipe_scrap_longrange.lua`
+- `sh_recipe_scrap_walkietalkie.lua`
+- `sh_recipe_season_coffee_cream_cup.lua`
+- `sh_recipe_season_coffee_cream_pot.lua`
+- `sh_recipe_season_coffee_cream_sugar_cup.lua`
+- `sh_recipe_season_coffee_cream_sugar_pot.lua`
+- `sh_recipe_season_coffee_sugar_cup.lua`
+- `sh_recipe_season_coffee_sugar_pot.lua`
+- `sh_recipe_season_tea_cream_cup.lua`
+- `sh_recipe_season_tea_cream_pot.lua`
+- `sh_recipe_season_tea_cream_sugar_cup.lua`
+- `sh_recipe_season_tea_cream_sugar_pot.lua`
+- `sh_recipe_season_tea_sugar_cup.lua`
+- `sh_recipe_season_tea_sugar_pot.lua`
+- `sh_recipe_sew_assaultpack.lua`
+- `sh_recipe_sew_crocodile_toy.lua`
+- `sh_recipe_sew_daypack.lua`
+- `sh_recipe_sew_devious_seal_plush.lua`
+- `sh_recipe_sew_document_folder.lua`
+- `sh_recipe_sew_eulr_plush.lua`
+- `sh_recipe_sew_field_grade_tourniquet.lua`
+- `sh_recipe_sew_misprinted_seal_plush.lua`
+- `sh_recipe_sew_officerhat.lua`
+- `sh_recipe_sew_photorealistic_seal_plush.lua`
+- `sh_recipe_sew_pilotka.lua`
+- `sh_recipe_sew_rucksack.lua`
+- `sh_recipe_sew_satchel.lua`
+- `sh_recipe_sew_seal_plush.lua`
+- `sh_recipe_sew_shark_plush.lua`
+- `sh_recipe_sew_stonch_plush.lua`
+- `sh_recipe_sew_waistbag.lua`
+- `sh_recipe_shape_mug.lua`
+- `sh_recipe_shape_water_filter.lua`
+- `sh_recipe_smelt_raw_bauxite.lua`
+- `sh_recipe_smelt_raw_galena.lua`
+- `sh_recipe_smelt_raw_malachite.lua`
+- `sh_recipe_smelt_raw_olivine.lua`
+- `sh_recipe_smelt_raw_rutile.lua`
+- `sh_recipe_smelt_raw_scheelite.lua`
+- `sh_recipe_smelt_raw_sphalerite.lua`
+- `sh_recipe_swage_loose_bullet_cannon.lua`
+- `sh_recipe_swage_loose_bullet_large.lua`
+- `sh_recipe_swage_loose_bullet_medium.lua`
+- `sh_recipe_swage_loose_bullet_small.lua`
+- `sh_recipe_synth_black_powder.lua`
+- `sh_recipe_synth_epinephrine.lua`
+- `sh_recipe_synth_ketamine.lua`
+- `sh_recipe_synth_ketamine_hydrochloride.lua`
+- `sh_recipe_synth_lsd.lua`
+- `sh_recipe_synth_morphine_sulfate.lua`
+- `sh_recipe_synth_nitrocellulose.lua`
+- `sh_recipe_synth_propofol.lua`
+- `sh_recipe_synth_saline.lua`
+- `sh_recipe_synth_smokeless_powder.lua`
+- `sh_recipe_synth_thermite.lua`
+- `sh_recipe_synth_trinitrotoluene.lua`
+- `sh_steel_recipe.lua`
+
+## Skipped (47)
+
+- `sh_recipe_assemble_cardboard_box_large.lua` — nothing to write
+- `sh_recipe_assemble_cardboard_box_medium.lua` — nothing to write
+- `sh_recipe_assemble_cardboard_box_small.lua` — nothing to write
+- `sh_recipe_assemble_folder.lua` — nothing to write
+- `sh_recipe_assemble_folder_confidential.lua` — nothing to write
+- `sh_recipe_assemble_folder_replika.lua` — nothing to write
+- `sh_recipe_boil_carrot.lua` — nothing to write
+- `sh_recipe_boil_pasta.lua` — nothing to write
+- `sh_recipe_boil_potato.lua` — nothing to write
+- `sh_recipe_boil_water.lua` — nothing to write
+- `sh_recipe_breakdown_cardboard_large.lua` — nothing to write
+- `sh_recipe_breakdown_cardboard_medium.lua` — nothing to write
+- `sh_recipe_breakdown_cardboard_small.lua` — nothing to write
+- `sh_recipe_build_wall_concrete_razorwire.lua` — nothing to write
+- `sh_recipe_cast_concrete_blocks.lua` — nothing to write
+- `sh_recipe_convert_baggie_to_water.lua` — nothing to write
+- `sh_recipe_convert_water_to_baggie.lua` — nothing to write
+- `sh_recipe_craft_deckofcards.lua` — nothing to write
+- `sh_recipe_creamy_pumpkin_soup.lua` — nothing to write
+- `sh_recipe_cut_sheetmetal_to_scrap.lua` — nothing to write
+- `sh_recipe_fabricate_document_box.lua` — nothing to write
+- `sh_recipe_fabricate_draw_reel_of_wire.lua` — nothing to write
+- `sh_recipe_fabricate_flask.lua` — nothing to write
+- `sh_recipe_fabricate_glass_from_silica.lua` — nothing to write
+- `sh_recipe_fabricate_module_flashlight.lua` — nothing to write
+- `sh_recipe_fabricate_pen.lua` — nothing to write
+- `sh_recipe_fabricate_screws.lua` — nothing to write
+- `sh_recipe_fabricate_tank_trap_kit_small.lua` — nothing to write
+- `sh_recipe_forge_stripmagnesium.lua` — nothing to write
+- `sh_recipe_grind_coffee.lua` — nothing to write
+- `sh_recipe_load_repair_spray.lua` — nothing to write
+- `sh_recipe_load_repair_spray_plus.lua` — nothing to write
+- `sh_recipe_make_coffee_filter.lua` — nothing to write
+- `sh_recipe_mashed_potatoes.lua` — nothing to write
+- `sh_recipe_press_cardboard_to_paper.lua` — nothing to write
+- `sh_recipe_press_wood_to_cardboard.lua` — nothing to write
+- `sh_recipe_purify_water.lua` — nothing to write
+- `sh_recipe_salvage_cablecoil_to_row.lua` — nothing to write
+- `sh_recipe_salvage_cablereel_to_row.lua` — nothing to write
+- `sh_recipe_salvage_charcoal_to_carbon.lua` — nothing to write
+- `sh_recipe_salvage_coal_to_carbon.lua` — nothing to write
+- `sh_recipe_scrap_flask.lua` — nothing to write
+- `sh_recipe_scrap_flour_bag.lua` — nothing to write
+- `sh_recipe_scrap_module_flashlight.lua` — nothing to write
+- `sh_recipe_scrap_rice_bag.lua` — nothing to write
+- `sh_recipe_scrap_salt_bag.lua` — nothing to write
+- `sh_recipe_serve_pasta.lua` — nothing to write

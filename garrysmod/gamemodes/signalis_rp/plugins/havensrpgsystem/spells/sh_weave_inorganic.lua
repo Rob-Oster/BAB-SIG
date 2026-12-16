@@ -1,0 +1,11 @@
+SPELL.name = "Weave Inorganic"
+SPELL.description = "Restore 2d8 + your spellcasting modifier Hit Points to any adjacent creature or object with the Inorganic ancestry. Triple the Hit Points value restored if targeting an object."
+SPELL.rank = 2
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 5
+SPELL.traits = {"bioresonance", "healing", "machine"}
+SPELL.healing = "2d8"
+SPELL.requiresSubclass = "machine"
+SPELL.requiresTargetAncestry = "inorganic"
+SPELL.tripleHealOnObject = true

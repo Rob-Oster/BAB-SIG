@@ -1,0 +1,10 @@
+SPELL.name = "Soothing Pulse, Machine"
+SPELL.description = "Restore 1d8 + your spellcasting modifier Hit Points to a willing creature of Inorganic ancestry within range."
+SPELL.rank = 1
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"bioresonance", "healing", "machine"}
+SPELL.healing = "1d8"
+SPELL.requiresSubclass = "machine"
+SPELL.requiresTargetAncestry = "inorganic"

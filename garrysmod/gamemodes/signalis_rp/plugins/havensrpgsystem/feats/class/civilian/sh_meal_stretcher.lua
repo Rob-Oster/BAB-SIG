@@ -1,0 +1,9 @@
+FEAT.name = "Meal Stretcher"
+FEAT.description = "Hunger and thirst deplete 15% slower, and Cooking checks to prepare meals gain a +1 circumstance bonus."
+FEAT.kind = "class"
+FEAT.level = 1
+FEAT.class = "civilian"
+FEAT.traits = {"class", "civilian"}
+FEAT.hungerMult = 0.85
+FEAT.thirstMult = 0.85
+FEAT.cookingBonus = 1

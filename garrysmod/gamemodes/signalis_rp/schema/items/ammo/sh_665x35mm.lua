@@ -1,0 +1,17 @@
+ITEM.name = "6.65x35mm"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/rifle cartridges box/rifle cartridges box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_bullet.mdl"
+ITEM.stackModel = "models/rifle cartridges box/rifle cartridges box.mdl"
+ITEM.ammo = "665x35mm"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "small"
+ITEM.ammoAmount = 30
+ITEM.description = "Loose 6.65x35mm intermediate cartridges."
+ITEM.price = 48
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

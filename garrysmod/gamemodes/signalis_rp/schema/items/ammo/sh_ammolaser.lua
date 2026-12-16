@@ -1,0 +1,17 @@
+ITEM.name = "Heavy Energy Cell"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/misc/signalis_misc_wep_energycell/signalis_misc_wep_energycell.mdl"
+ITEM.singleModel = "models/misc/signalis_misc_wep_energycell/signalis_misc_wep_energycell.mdl"
+ITEM.stackModel = "models/misc/signalis_misc_wep_energycell/signalis_misc_wep_energycell.mdl"
+ITEM.ammo = "ammolaser"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "largecannon"
+ITEM.ammoAmount = 1
+ITEM.description = "Energy cell. Ammo for the Mining Laser."
+ITEM.price = 10
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.spawnfullstack = true

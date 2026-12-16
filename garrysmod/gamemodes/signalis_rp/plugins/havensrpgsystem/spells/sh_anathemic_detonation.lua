@@ -1,0 +1,10 @@
+SPELL.name = "Anathemic Detonation"
+SPELL.description = "A ruinous blast of will. All enemies in a 30-foot burst take 8dT mental damage (Will save, basic), where T is your bioresonance tier, and are frightened 1 on a failure (frightened 2 on a critical failure). If damage dealt by this spell kills, the organic or inorganic flesh of the creature disintegrates."
+SPELL.rank = 5
+SPELL.tradition = "bioresonance"
+SPELL.cost = "3"
+SPELL.range = 40
+SPELL.traits = {"bioresonance", "mental", "fear", "area"}
+SPELL.damage = "8d6"
+SPELL.damageType = "mental"
+SPELL.save = "will"

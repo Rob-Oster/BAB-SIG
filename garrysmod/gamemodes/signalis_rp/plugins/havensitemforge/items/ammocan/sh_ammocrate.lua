@@ -1,0 +1,14 @@
+ITEM.name = "Ammo Crate"
+ITEM.description = "A heavy ammunition crate meant for long-term bulk storage.\nAmmo: %s\nStored: %s/%s"
+ITEM.model = "models/props_marines/ammocrate01.mdl"
+ITEM.category = "Storage"
+ITEM.width = 5
+ITEM.height = 3
+ITEM.weight = 20
+ITEM.base = "base_ammocan"
+ITEM.ammoCapacity = 10000
+ITEM.keepempty = true
+ITEM.bulletWeightMultiplier = 1
+ITEM.unbreakable = true
+ITEM.canrename = true
+ITEM.organizationenabled = true

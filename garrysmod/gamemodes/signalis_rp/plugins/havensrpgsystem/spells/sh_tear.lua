@@ -1,0 +1,11 @@
+SPELL.name = "Tear"
+SPELL.description = "Cantrip. You tear at the mind of a creature within 60 feet that you can see. Deal 1d4 mental damage (more as you gain ranks) to one creature within range. On a critical hit, the target is frightened 1."
+SPELL.rank = 0
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 60
+SPELL.traits = {"cantrip", "bioresonance", "mental", "fear"}
+SPELL.damage = "1d4"
+SPELL.damageType = "mental"
+SPELL.save = "will"
+SPELL.cantrip = true

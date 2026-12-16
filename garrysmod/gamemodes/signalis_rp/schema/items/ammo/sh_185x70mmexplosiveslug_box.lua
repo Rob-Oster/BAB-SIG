@@ -1,0 +1,16 @@
+ITEM.name = "18.5x70mm Explosive Slug, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/12g/12g_box.mdl"
+ITEM.ammo = "185x70mmexplosiveslug"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 40
+ITEM.description = "A sealed box of 18.5x70mm Explosive Slug."
+ITEM.price = 62
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

@@ -1,0 +1,45 @@
+AUTHORS — registering Handbook articles
+======================================
+
+Anywhere shared (schema lib, plugin lib, article file):
+
+	ix.handbook.Register({
+		id = "my_guide",                 -- unique string
+		category = "cooking",            -- lower-case id
+		categoryName = "Cooking",        -- display name
+		categorySort = 80,               -- category order in chips
+		sort = 10,                       -- order inside category
+		title = "My Guide",
+		icon = "models/props_junk/cardboard_box001a.mdl",
+		keywords = "search words here",
+		body = [[
+Paragraph one.
+
+Paragraph two. Blank lines become separate wrapped blocks.
+]],
+		tables = {                       -- optional taste-style tables
+			{
+				title = "Quick reference",
+				columns = {
+					{ id = "a", title = "Name", width = 0.4 },
+					{ id = "b", title = "Value", width = 0.6, accent = true },
+				},
+				rows = {
+					{ a = "Example", b = "42", color = Color(150, 120, 90) },
+				},
+			},
+		},
+	})
+
+Schema loads before plugins: the stub in schema/libs/sh_handbook_stub.lua
+queues Register calls until Haven's Handbook flushes them.
+
+Taste-style UI presets (client):
+
+	local UI = ix.handbook.ui
+	local section = UI.AddSection(parent, "Title")
+	UI.AddWrappedLabel(section, "Body text…")
+	UI.AddTable(section, { columns = {...}, rows = {...} })
+	UI.SizeSection(section)
+
+Help menu tab id: "handbook"

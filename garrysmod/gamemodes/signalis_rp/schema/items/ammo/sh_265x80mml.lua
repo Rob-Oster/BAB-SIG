@@ -1,0 +1,17 @@
+ITEM.name = "26.5x80mmL"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/flareshell/flareshell_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/flareshell/flareshell_bullet.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/flareshell/flareshell_box.mdl"
+ITEM.ammo = "265x80mml"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "lightcannon"
+ITEM.ammoAmount = 4
+ITEM.description = "Loose 26.5x80mmL flare shells."
+ITEM.price = 20
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

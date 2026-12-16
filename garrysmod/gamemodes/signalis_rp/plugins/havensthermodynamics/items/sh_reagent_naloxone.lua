@@ -1,0 +1,19 @@
+ITEM.base = "base_thermo_container"
+ITEM.name = "Naloxone Reagent Bottle"
+ITEM.model = Model("models/medical/signalis_med_sqbottle/signalis_med_sqbottle.mdl")
+ITEM.category = "Chemistry"
+ITEM.description = "A pressurized naloxone aerosol for opioid antagonism."
+ITEM.width = 1
+ITEM.height = 1
+
+ITEM.weight = 0.191
+ITEM.isPressurized = true
+ITEM.maxPressure = 5
+ITEM.fluidCapacity = 0.1
+ITEM.canStore = {"Gas", "naloxone"}
+ITEM.currentlyStored = "naloxone"
+ITEM.currentVolume = 0
+ITEM.canPourOut = true
+ITEM.canThermoConsume = false
+ITEM.thermoDefaultFullOnPrivilegedSpawn = true
+ITEM.thermoDefaultFullOnCraft = true

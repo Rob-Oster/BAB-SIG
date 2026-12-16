@@ -1,0 +1,16 @@
+ITEM.name = "26.5x80mmL, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/flareshell/flareshell_box.mdl"
+ITEM.ammo = "265x80mml"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "lightcannon"
+ITEM.ammoAmount = 100
+ITEM.description = "A sealed carton of 26.5x80mmL."
+ITEM.price = 20
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

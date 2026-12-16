@@ -1,0 +1,17 @@
+ITEM.name = "44x537mm HEAT, Box"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ein12_guncase.mdl"
+ITEM.skin = 1
+ITEM.ammo = "44x537mmheat"
+ITEM.ammoPack = "box"
+ITEM.ammoSize = "largecannon"
+ITEM.ammoAmount = 5
+ITEM.description = "A sealed box of 44x537mm HEAT."
+ITEM.price = 120
+ITEM.flag = "V"
+ITEM.width = 3
+ITEM.height = 3
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

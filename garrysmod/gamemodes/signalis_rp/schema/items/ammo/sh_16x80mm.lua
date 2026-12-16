@@ -1,0 +1,17 @@
+ITEM.name = "16x80mm"
+ITEM.base = "base_ammo"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_box.mdl"
+ITEM.singleModel = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_bullet.mdl"
+ITEM.stackModel = "models/eternalis/items/weapons/ammo/ammonitroexpress/ammonitroexpress_box.mdl"
+ITEM.ammo = "16x80mm"
+ITEM.ammoPack = "loose"
+ITEM.ammoSize = "large"
+ITEM.ammoAmount = 8
+ITEM.description = "Loose 16x80mm FMJ express rounds."
+ITEM.price = 60
+ITEM.flag = "V"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.weight = 0
+ITEM.spawnfullstack = true

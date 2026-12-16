@@ -1,0 +1,10 @@
+SPELL.name = "Dread"
+SPELL.description = "Focus spell. One creature within range attempts a Will save or becomes frightened 1 (frightened 2 on a critical failure)."
+SPELL.rank = 1
+SPELL.tradition = "bioresonance"
+SPELL.cost = "focus"
+SPELL.range = 30
+SPELL.traits = {"focus", "bioresonance", "emotion", "fear", "mental", "influence"}
+SPELL.focus = true
+SPELL.requiresSubclass = "influence"
+SPELL.save = "will"

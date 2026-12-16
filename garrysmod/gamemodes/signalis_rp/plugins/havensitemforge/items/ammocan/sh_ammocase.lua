@@ -1,0 +1,14 @@
+ITEM.name = "Ammo Case"
+ITEM.description = "A compact ammo case for lighter ammunition storage.\nAmmo: %s\nStored: %s/%s"
+ITEM.model = "models/kali/vehicles/cod4/technical_mg_m2_ammobox_closed.mdl"
+ITEM.category = "Storage"
+ITEM.width = 2
+ITEM.height = 1
+ITEM.weight = 5
+ITEM.base = "base_ammocan"
+ITEM.ammoCapacity = 1000
+ITEM.keepempty = true
+ITEM.bulletWeightMultiplier = 1
+ITEM.unbreakable = true
+ITEM.canrename = true
+ITEM.organizationenabled = true

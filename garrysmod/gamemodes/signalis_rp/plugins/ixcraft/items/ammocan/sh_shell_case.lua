@@ -1,0 +1,15 @@
+ITEM.name = "Shell Case"
+ITEM.description = "Shell case. Makes ammo easier to transport.\nAmmo: %s\nStored: %s/%s"
+ITEM.model = "models/yukon/cod/props/military/cod_crate_plastic.mdl"
+ITEM.category = "Storage"
+ITEM.width = 3
+ITEM.height = 3
+ITEM.weight = 5
+ITEM.base = "base_ammocan"
+ITEM.ammoCapacity = 25
+ITEM.keepempty = true
+ITEM.bulletWeightMultiplier = 0.1
+ITEM.spawnfullstack = false
+ITEM.unbreakable = true
+ITEM.canrename = true
+ITEM.organizationenabled = true

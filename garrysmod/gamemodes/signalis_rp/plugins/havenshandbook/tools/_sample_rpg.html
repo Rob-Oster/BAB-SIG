@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RFVLYNFZ9H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-RFVLYNFZ9H');
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="darkreader-lock" />
+    <title>Player Core - Rules - Archives of Nethys: Starfinder 2nd Edition Database</title>
+    <link rel="icon" href="/favicon.ico" />
+    
+    <script src="/lib/jquery/jquery.js?v=eKhayi8LEQwp4NKxN-CfCh-3qOVUtJn3QNZ0TciWLP4"> </script>
+    <link rel="search" type="application/opensearchdescription+xml" title="Search the Archives of Nethys" href="https://2e.aonsrd.com/opensearch.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/lib/rpg-awesome/css/rpg-awesome.css">
+    <link rel="stylesheet" href="/lib/fomantic-ui/semantic.min.css">
+    <link rel="stylesheet" href="/css/FomanticOverrides.css?v=JA6hKQpzr0gET15GCXuS5sgCcVld9v7TFCOxHb65phc" />
+    <link rel="stylesheet" href="/css/site.css?v=V1oF0ik7U524ypLOY7ortWH86HUnJR9G6DRrjrqYwqg" />
+    <link rel="stylesheet" href="/AoNSF2e.styles.css?v=N-LZFrhRfcNxlE88Zh-b1U39ccqczKn4UgeG4aMitjM" />
+    <link rel="stylesheet" href="/css/print.css?v=kl1d5SdYnkGfrZYyikeJhBVRi0RhJWMULSfRJezm1Fc" media="print" />
+    <script src="/lib/fomantic-ui/semantic.js"></script>
+
+
+        <script type="text/javascript">
+            window.elasticUrl = 'https://elasticsearch.aonprd.com/aonsf';
+        </script>
+
+    <script src="/js/nethys-search.js?v=HWlJnDtB8aevYANslLIrQ8cgP8huLTPEzUBNYR8bABo"></script>
+
+        <script src="https://elasticsearch.aonprd.com/js/nethys-search-1eafd58ae4fae35cb49f07a14139add3861a5c1b.js"></script>
+
+    
+</head>
+<body>
+    <header b-bhnj2wt1nk class="ui huge fixed menu">
+        <a b-bhnj2wt1nk class="item" id="sidebarToggle">
+            <i b-bhnj2wt1nk class="icon sidebar"></i>
+        </a>
+        <a id="title" class="item huge" href="/">
+            <span b-bhnj2wt1nk class="desktop">Archives of Nethys</span>
+            <span b-bhnj2wt1nk class="mobile">AON</span>
+        </a>
+        <div b-bhnj2wt1nk class="right menu">            
+            <div b-bhnj2wt1nk id="desktopSearch" class="ui fluid small search desktop">
+                <div b-bhnj2wt1nk class="ui action icon input" style="width:100%;height:100%">
+                    <input b-bhnj2wt1nk class="prompt" required="true" type="text" placeholder="Search..." />
+                    <button b-bhnj2wt1nk class="ui icon button" onclick="jumpToSearch('#desktopSearch')">
+                        <i b-bhnj2wt1nk class="search icon"></i>
+                    </button>
+                </div>
+                <div b-bhnj2wt1nk class="results"></div>
+            </div>
+            <div b-bhnj2wt1nk class="ui dropdown" id="edition-selector">
+                <div b-bhnj2wt1nk class="text ui image"></div>
+                <i b-bhnj2wt1nk class="dropdown icon"></i>
+            </div>
+            <a b-bhnj2wt1nk class="item mobile" id="openMobileSearch">
+                <i b-bhnj2wt1nk class="search icon"></i>
+            </a>
+            <a b-bhnj2wt1nk class="item" id="openSettings">
+                <i b-bhnj2wt1nk class="paint brush icon"></i>
+            </a>
+        </div>
+    </header>
+    <div b-bhnj2wt1nk id="midsection" class="ui grid pushable">
+        <div b-bhnj2wt1nk id="sidebar" class="ui left sidebar  ">
+            <div b-bhnj2wt1nk class="ui vertical menu accordion sticky">
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-player icon"></i> Character Creation                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/ancestries">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-hood icon"></i> Ancestries                                    </p>
+                                </a>
+                                <a class="item" href="/archetypes">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-nodular icon"></i> Archetypes                                    </p>
+                                </a>
+                                <a class="item" href="/backgrounds">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="home icon"></i> Backgrounds                                    </p>
+                                </a>
+                                <a class="item" href="/classes">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-player-lift icon"></i> Classes                                    </p>
+                                </a>
+                                <a class="item" href="/skills">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-hand icon"></i> Skills                                    </p>
+                                </a>
+                                <a class="item" href="/companions">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-bird-claw icon"></i> Companions                                    </p>
+                                </a>
+                                <a class="item" href="/familiars">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-raven icon"></i> Familiars                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-cog icon"></i> Equipment                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/treasure">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-cog icon"></i> All Equipment                                    </p>
+                                </a>
+                                <a class="item" href="/equipment/armor">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-vest icon"></i> Armor                                    </p>
+                                </a>
+                                <a class="item" href="/equipment/shields">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-heavy-shield icon"></i> Shields                                    </p>
+                                </a>
+                                <a class="item" href="/equipment/weapons">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-revolver icon"></i> Weapons                                    </p>
+                                </a>
+                                <a class="item" href="/equipment/treasure-upgrades">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-energise icon"></i> Upgrades                                    </p>
+                                </a>
+                                <a class="item" href="/equipment/treasure-augmentations">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-gear-heart icon"></i> Augmentations                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-muscle-up icon"></i> Feats                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/feats">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-muscle-up icon"></i> All Feats                                    </p>
+                                </a>
+                                <a class="item" href="/feats/general">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-aware icon"></i> General Feats                                    </p>
+                                </a>
+                                <a class="item" href="/feats/general?skill=false">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-player-teleport icon"></i> General Feats (No Skill)                                    </p>
+                                </a>
+                                <a class="item" href="/feats/skill">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-hand icon"></i> Skill Feats                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-perspective-dice-six  icon"></i> Game Mastery                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/afflictions">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-biohazard icon"></i> Afflictions                                    </p>
+                                </a>
+                                <a class="item" href="/creatures">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-tentacle icon"></i> Creatures                                    </p>
+                                </a>
+                                <a class="item" href="/hazards">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-robot-arm icon"></i> Hazards                                    </p>
+                                </a>
+                                <a class="item" href="/starship-scenes">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-fast-ship icon"></i> Starship Scenes                                    </p>
+                                </a>
+                                <a class="item" href="/computers">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-save icon"></i> Computers                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-book icon"></i> Rules                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/rules">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-book icon"></i> All Rules                                    </p>
+                                </a>
+                                <a class="item" href="/actions">
+                                    <p b-bhnj2wt1nk>
+<i><span class="action menu-action" title="One Action" role="img" aria-label="One Action">[one-action]</span></i>Actions/Activities                                    </p>
+                                </a>
+                                <a class="item" href="/conditions">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-player-pain icon"></i> Conditions                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/frames">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-fast-ship icon"></i> Starship Combat                                    </p>
+                                </a>
+                                <a class="item" href="/gm-screen">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-compass icon"></i> GM Screen                                    </p>
+                                </a>
+                                <a class="item" href="/players-guide">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-uncertainty icon"></i> Players Guide                                    </p>
+                                </a>
+                                <a class="item" href="/sources">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="tasks icon"></i> Sources                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-fast-ship icon"></i> Starship Combat                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/tactical-starship-combat/rules">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-repair icon"></i> Starship Combat Rules                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/battle-stations">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-gamepad-cross icon"></i> Battle Stations                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/weapons">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-targeted icon"></i> Weapons                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/drones">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-wireless-signal icon"></i> Drones                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/builder">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-cog icon"></i> Starship Builder                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/ships">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-laser-site icon"></i> NPC Starships                                    </p>
+                                </a>
+                                <a class="item" href="/tactical-starship-combat/hazards">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-burning-meteor icon"></i> Starship Hazards                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-sun icon"></i> Setting                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/adventures">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-fast-ship icon"></i> Adventures                                    </p>
+                                </a>
+                                <a class="item" href="/deities">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="place of worship icon"></i> Deities                                    </p>
+                                </a>
+                                <a class="item" href="/domains">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-kaleidoscope icon"></i> Domains                                    </p>
+                                </a>
+                                <a class="item" href="/factions">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="user friends icon"></i> Factions                                    </p>
+                                </a>
+                                <a class="item" href="/languages">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-speech-bubbles icon"></i> Languages                                    </p>
+                                </a>
+                                <a class="item" href="/planets">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="globe icon"></i> Planets                                    </p>
+                                </a>
+                                <a class="item" href="/planes">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-circle-of-circles icon"></i> Planes                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-crystal-wand icon"></i> Spells/Rituals                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/spells">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-crystal-wand icon"></i> All Spells                                    </p>
+                                </a>
+                                <a class="item" href="/spells/arcane">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-scroll-unfurled icon"></i> Arcane                                    </p>
+                                </a>
+                                <a class="item" href="/spells/divine">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-ankh icon"></i> Divine                                    </p>
+                                </a>
+                                <a class="item" href="/spells/occult">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-burning-eye icon"></i> Occult                                    </p>
+                                </a>
+                                <a class="item" href="/spells/primal">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-leaf icon"></i> Primal                                    </p>
+                                </a>
+                                <a class="item" href="/spells/focus">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-aura icon"></i> Focus                                    </p>
+                                </a>
+                                <a class="item" href="/rituals">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="users icon"></i> Rituals                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <div b-bhnj2wt1nk class="title">
+                                <div b-bhnj2wt1nk>
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-help icon"></i> About the Archives                                    </p>
+                                </div>
+                            <i b-bhnj2wt1nk class="right dropdown icon"></i>
+                        </div>
+                        <div b-bhnj2wt1nk class="content menu">
+                                <a class="item" href="/contributors">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-double-team icon"></i> Contributors                                    </p>
+                                </a>
+                                <a class="item" href="/contact-us">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-quill-ink icon"></i> Contact Us                                    </p>
+                                </a>
+                                <a class="item" href="/licenses">
+                                    <p b-bhnj2wt1nk>
+                                            <i b-bhnj2wt1nk class="ra ra-book icon"></i> Licenses                                    </p>
+                                </a>
+                        </div>
+                </div>
+                <div b-bhnj2wt1nk class="ui item ">
+                        <a class="item" href="/support-us">
+                            <p b-bhnj2wt1nk>
+                                    <i b-bhnj2wt1nk class="ra ra-diamond icon"></i> Support Us                            </p>
+                        </a>
+                </div>
+            </div>
+        </div>
+        <div b-bhnj2wt1nk id="page" class="ui content pusher sixteen wide column">
+            <main b-bhnj2wt1nk role="main" id="main">
+                <div b-bhnj2wt1nk class="ui  container">
+                    <div b-bhnj2wt1nk class="agreement-banner-wrapper hide-on-print">
+                        <div b-bhnj2wt1nk class="agreement-banner" id="agreement-banner">
+                            <a b-bhnj2wt1nk href="https://www.archivesofnethys.com/movingforward.html"><u b-bhnj2wt1nk>Paizo & Archives of Nethys—Moving Forward Together. Click here to read our partnership status update.</u></a>
+                        </div>
+                        <hr b-bhnj2wt1nk />
+                    </div>
+                        
+    <div class="page-navigation-wrapper">
+            <div class="page-navigation-group">
+                    <span class="page-navigation-item">
+                        <a href="/rules" class="link">Rules Index</a>
+                    </span>
+                    <span class="page-navigation-item">
+                        <a href="/gm-screen">GM Screen</a>
+                    </span>
+                    <span class="page-navigation-item">
+                        <a href="/players-guide">Players Guide</a>
+                    </span>
+
+            </div>
+    </div>
+    <hr>
+
+                    
+    <div class="rule-ancestors hide-on-print">
+        <span class="rule-ancestor">Player Core</span>
+
+            <span class="rule-ancestor">
+                <a class="link" href="/rules/1-chapter-1-introduction">Chapter 1: Introduction</a>
+            </span>
+    </div>
+
+<div class="sibling-navigation hide-on-print">
+    <div class="sibling-navigation-previous">
+    </div>
+    <div class="sibling-navigation-next">
+            <a class="link" href="/rules/8-basics-of-play">Basics of Play &gt;&gt;</a>
+    </div>
+</div>
+
+
+<div class="rule">
+    <h1 class="title">
+        <a href="/rules/2-what-is-a-roleplaying-game">What is a Roleplaying Game?</a> 
+    </h1>
+
+    <div class="sources"><strong>Source</strong> <a href="/sources/2-player-core" class="link link-source" target="_blank">Player Core pg. 5</a></div>
+    <div class="rule-body">
+        <div class="rule-body-description">
+            A roleplaying game is an interactive story where one player, the Game Master (GM), sets the scene and presents challenges, while other players take the roles of player characters (PCs) and attempt to overcome those challenges. Danger comes in the form of monsters, hostile tech, and alien environments, but Starfinder conflicts also involve political schemes, puzzles, interpersonal drama, and more.<br /><br />The game is typically played in a group of four to seven players, with one of those players serving as the group's GM. The GM prepares, presents, and presides over the game's setting and story, posing challenges and playing adversaries, allies, and bystanders alike. As each scene flows, every player contributes to the story, responding to situations according to the personality and abilities of their character. Combined with preassigned statistics, dice rolls add an element of chance to the game and determine whether characters succeed or fail at actions.
+        </div>
+        
+    </div>
+
+    <div class="sidebars">
+            
+
+    <div class="sidebar sidebar-nonfloating"><div class="sidebar-name">The First Rule</div><div class="sidebar-content">The first rule of Starfinder is that this game is yours. Use it to tell the stories you want to tell, be the character you want to be, and share exciting adventures with friends. If any other rule gets in the way of your fun, you can alter or ignore it to fit your story as long as your group agrees. The true goal of Starfinder is for everyone to enjoy themselves.</div></div></div>
+
+        
+<div class="rule">
+    <h2 class="title">
+        <a href="/rules/3-the-flow-of-the-game">The Flow of the Game</a> 
+    </h2>
+
+    <div class="sources"><strong>Source</strong> <a href="/sources/2-player-core" class="link link-source" target="_blank">Player Core pg. 5</a></div>
+    <div class="rule-body">
+        <div class="rule-body-description">
+            Starfinder is played in sessions during which players gather in person or online for a few hours to play the game. A complete story can be as short as a single session, often referred to as a “one-shot,” or it can stretch for multiple sessions, forming a campaign that might last for months or even years. If the GM enjoys telling the story and the players are entertained, the game can go on for as long as you like.<br /><br />A session can be mostly action, featuring battles with ferocious monsters, hacking computer terminals and magitech traps, and the completion of heroic missions. Alternatively, it could include unionizing miners on an asteroid teeming with megafauna, infiltrating a galactic empire's military, or bargaining with enigmatic spectras for a starship's speedy passage through the Drift. Ultimately, it's up to you and your group to determine what kind of game you're playing, from exploration of uncharted space to an intergalactic political drama, or anything in between.
+        </div>
+        
+    </div>
+
+    
+
+
+
+    
+
+</div>
+
+        
+<div class="rule">
+    <h2 class="title">
+        <a href="/rules/4-the-players">The Players</a> 
+    </h2>
+
+    <div class="sources"><strong>Source</strong> <a href="/sources/2-player-core" class="link link-source" target="_blank">Player Core pg. 5</a></div>
+    <div class="rule-body">
+        <div class="rule-body-description">
+            Everyone involved in a Starfinder game is a player, including the Game Master, but for the sake of simplicity, “player” usually refers to participants other than the GM. Before the game begins, players invent a history and personality for their characters, using the rules to determine their characters' statistics, abilities, strengths, and weaknesses. The GM might limit the options available to the players during character creation, but these restrictions should be discussed ahead of time so everyone can create interesting heroes. In general, the only limits to character concepts are the players' imaginations and the GM's guidelines.<br /><br />During the game, players describe the actions their characters take and roll dice, using their characters' abilities. The GM resolves the outcome of these actions. Some players enjoy acting out (or roleplaying) what they do as if they were their characters, while others describe their characters' actions as if they were telling a story. Do whatever feels best!<br /><br />If this is your first experience with a roleplaying game, it's recommended that you take on the role of a player to familiarize yourself with the rules and the galaxy.
+        </div>
+        
+    </div>
+
+    
+
+
+
+    
+
+</div>
+
+        
+<div class="rule">
+    <h2 class="title">
+        <a href="/rules/5-the-game-master">The Game Master</a> 
+    </h2>
+
+    <div class="sources"><strong>Source</strong> <a href="/sources/2-player-core" class="link link-source" target="_blank">Player Core pg. 6</a></div>
+    <div class="rule-body">
+        <div class="rule-body-description">
+            While the other players create and control their characters, the Game Master (or GM) is in charge of the story and setting. <br /><br />The GM describes all the situations the player characters experience in an adventure, considers how the actions of player characters affect the story, and interprets the rules along the way. The Game Master uses the rules and advice found in <i>Starfinder GM Core</i>.<br /><br />The GM can create a new adventure—crafting a narrative, selecting monsters, and assigning rewards on their own— or they can instead rely on a published adventure, using it as a basis for the session and modifying it as needed to accommodate their individual players and the group's style of play. Some GMs run games that combine original and published content, mixing both together to form a new story.<br /><br />Being the GM is a challenge, requiring you to adjudicate the rules, narrate the story, and juggle other responsibilities. But it can also be very rewarding and worth all the work required to run a good game. If it's your first time running a game, remember that the only thing that matters is that everyone, including you, has a fun time. Everything else will come naturally with practice and patience.
+        </div>
+        
+    </div>
+
+    
+
+
+
+    
+
+</div>
+
+        
+<div class="rule">
+    <h2 class="title">
+        <a href="/rules/6-gaming-is-for-all">Gaming is for All</a> 
+    </h2>
+
+    <div class="sources"><strong>Source</strong> <a href="/sources/2-player-core" class="link link-source" target="_blank">Player Core pg. 6</a></div>
+    <div class="rule-body">
+        <div class="rule-body-description">
+            Whether you're the GM or a player, participating in a tabletop roleplaying game includes a social contract: everyone's gathered together to have fun. For many, roleplaying is a way to escape the troubles of everyday life. Be mindful of everyone at the table and what they want out of the game; when a group gathers for the first time, they should talk about what they hope to experience at the table, as well as any topics they'd like to avoid. Everyone should understand that elements might come up that make some players feel uncomfortable or even unwelcome, and everyone should agree to respect those boundaries during play. That way, everyone can enjoy the game together.<br /><br />Starfinder is a game for everyone, regardless of their age, gender, race or ethnicity, religion, sexual orientation, or any other identities and life experiences. It's the responsibility of all of the players, not just the GM, to make sure the game is fun and welcoming for everyone.
+        </div>
+        
+    </div>
+
+    
+
+
+
+    
+
+</div>
+
+        
+<div class="rule">
+    <h2 class="title">
+        <a href="/rules/7-tools-of-play">Tools of Play</a> 
+    </h2>
+
+    <div class="sources"><strong>Source</strong> <a href="/sources/2-player-core" class="link link-source" target="_blank">Player Core pg. 6</a></div>
+    <div class="rule-body">
+        <div class="rule-body-description">
+            In addition to this book, there are a few things you will need to play Starfinder. These supplies can be found at your local hobby shop or online at <b>paizo.com</b>.<br /><br /> <b>Character Sheet:</b> Each player needs a character sheet to create their character and to record what happens to them during play. You can find a character sheet in the back of this book and online as a free PDF.<br /><br /> <b>Dice:</b> The players and GM need at least one set of polyhedral dice, although most participants bring their own. Six-sided dice are quite common, but all the dice in the set can be found at hobby game stores or online. See the Dice sidebar for an overview of the different kinds of dice and how they are discussed in the text.<br /><br /> <b>Adventure:</b> Every group needs an adventure to play, whether it's designed by the GM or found in a published resource. You can find a variety of exciting adventures and even entire Adventure Path campaigns at <b>paizo.com</b>. <i><b>Starfinder Alien Core:</b></i> From the vanguard components of the Swarm to immensely powerful starmetal dragons, monsters are a common threat that the PCs might face, and each type has its own statistics and abilities. These can be found in <i>Starfinder Alien Core</i>, an invaluable book for GMs. Monster statistics can also be found online for free at <b>paizo.com/prd</b>.<br /><br /> <b>Maps and Miniatures:</b> The chaos of combat can be difficult to imagine, so many groups use maps to represent the battlefield. These maps are marked with a 1-inch grid, and each square usually represents 5 feet in the game. Miniatures and illustrated tokens called pawns are used to represent the characters and the adversaries they face.
+        </div>
+        
+    </div>
+
+    <div class="sidebars">
+            
+
+    <div class="sidebar sidebar-nonfloating"><div class="sidebar-name">Dice</div><div class="sidebar-content">Starfinder requires a set of polyhedral dice. Each die has a different number of sides—four, six, eight, or more. When these dice are mentioned in the text, they're indicated by a “d” followed by the number of sides on the die. Starfinder uses 4-sided dice (or d4), 6-sided dice (d6), 8-sided dice (d8), 10-sided dice (d10), 12-sided dice (d12), and 20-sided dice (d20). If you need to roll multiple dice, a number before the “d” tells you how many. For example, “4d6” means you should roll four dice, all 6-sided. If a rule asks for d%, you generate a number from 1 to 100 by rolling two 10-sided dice, treating one as the tens place and the other as the ones place.</div></div></div>
+
+
+
+    
+
+</div>
+
+
+
+    
+
+</div>
+
+
+<div class="sibling-navigation hide-on-print">
+    <div class="sibling-navigation-previous">
+    </div>
+    <div class="sibling-navigation-next">
+            <a class="link" href="/rules/8-basics-of-play">Basics of Play &gt;&gt;</a>
+    </div>
+</div>
+                </div>
+            </main>
+            <nethys-search b-bhnj2wt1nk no-ui="true"></nethys-search>
+        </div>
+    </div>
+
+    <footer b-bhnj2wt1nk class="ui footer segment menu">
+        <div b-bhnj2wt1nk class="item huge" style="max-width: 30vw;">
+            &copy; 2025 - Archives of Nethys: Starfinder 2nd Edition Database
+        </div>
+        <div b-bhnj2wt1nk style="text-align:center" class="item">
+            <script type="text/javascript" async="true" src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+            <!-- Main Archives Page -->
+            <ins b-bhnj2wt1nk class="adsbygoogle"
+                 style="display:inline-block;width:728px;height:90px"
+                 data-ad-client="ca-pub-4953734518316037"
+                 data-ad-slot="7738185508"></ins>
+            <script type="text/javascript">
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+        </div>
+    </footer>
+    <div b-bhnj2wt1nk class="ui modal" id="searchModal">
+        <div b-bhnj2wt1nk class="content">
+            <div b-bhnj2wt1nk id="mobileSearch" class="ui fluid search">
+                <div b-bhnj2wt1nk class="ui transparent large action icon input" style="width:100%;height:100%">
+                    <input b-bhnj2wt1nk class="prompt" required="true" type="text" placeholder="Search..." />
+                    <i b-bhnj2wt1nk class="ui search icon" onclick="jumpToSearch('#mobileSearch')"></i>
+                </div>
+                <div b-bhnj2wt1nk class="results"></div>
+            </div>
+        </div>
+    </div>
+    <div b-bhnj2wt1nk class="ui modal" id="settingsModal">
+        <div b-bhnj2wt1nk class="ui top attached tabular menu wrapping" id="settingsTabs">
+            <span b-bhnj2wt1nk class="item header">Settings</span>
+            <a b-bhnj2wt1nk class="item active" data-tab="settings">Settings</a>
+        </div>
+        <div b-bhnj2wt1nk class="ui tab bottom attached segment" data-tab="settings">
+            <form class="ui form">
+            <div b-bhnj2wt1nk class="field">
+                <div b-bhnj2wt1nk class="ui labeled input">
+                    <div b-bhnj2wt1nk class="ui label">Theme</div>
+                    <select b-bhnj2wt1nk class="ui selection dropdown" name="theme" id="themeSelect">
+                        <option value="light">Light</option>
+                        <option value="dark">Dark</option>
+                        <option value="default">System Default</option>
+                    </select>
+                </div>
+            </div>
+            <div b-bhnj2wt1nk class="field desktop">
+                <div b-bhnj2wt1nk class="ui labeled input">
+                    <div b-bhnj2wt1nk class="ui label">Content Width</div>
+                    <select b-bhnj2wt1nk class="ui selection dropdown" name="theme" id="contentWidth">
+                        <option value="narrow">Narrow</option>
+                        <option value="wide">Wide</option>
+                        <option value="full">Full</option>
+                    </select>
+                </div>
+            </div>
+            <div b-bhnj2wt1nk class="field desktop">
+                <div b-bhnj2wt1nk class="ui labeled input">
+                    <div b-bhnj2wt1nk class="ui label">Sidebar Behaviour</div>
+                    <select b-bhnj2wt1nk class="ui selection dropdown" name="theme" id="sidebarMode">
+                        <option value="hide">Hide & Reveal</option>
+                        <option value="always">Always Visible</option>
+                    </select>
+                </div>
+            </div>
+
+                <div b-bhnj2wt1nk class="field">
+                    <div b-bhnj2wt1nk class="ui labeled input">
+                        <div b-bhnj2wt1nk class="ui label">Sidebar Sections </div>
+                        <select b-bhnj2wt1nk class="ui selection dropdown" name="theme" id="accordionMode">
+                            <option value="exclusive">Open one at a time </option>
+                            <option value="non">Can Open at the same time</option>
+                        </select>
+                    </div>
+                </div>
+                <div b-bhnj2wt1nk class="field">
+                    <div b-bhnj2wt1nk class="ui labeled input">
+                        <div b-bhnj2wt1nk class="ui label">Show Previews on Hover?</div>
+                        <select b-bhnj2wt1nk class="ui selection dropdown" name="theme" id="link-previews-enabled">
+                            <option value="1">Yes</option>
+                            <option value="0">No</option>
+                        </select>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="/js/template-builder.js?v=4QbtqRBJoz4JG7EsWH2i9t2EdBaiDr0Jx08mjm_P3CY"></script>
+    <script src="/js/layout.js?v=FyYjiVnqPpB6B0fmVnNaQYfK7bYqjtVuI0RsUZRcjbU"></script>
+    <script src="/js/site.js?v=mgPfvt5qwTVlkdWPfGVCtWVhVdjNic7bKA0DOBOYW4M"></script>
+    
+</body>
+</html>

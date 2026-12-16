@@ -1,0 +1,10 @@
+SPELL.name = "Dinblast"
+SPELL.description = "An overlapping cacophany slams forth from beyond in a 15-foot burst. Creatures in the area take 4d6 mental damage (Will save, basic)."
+SPELL.rank = 3
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 0
+SPELL.traits = {"bioresonance", "mental", "area"}
+SPELL.damage = "4d6"
+SPELL.damageType = "mental"
+SPELL.save = "will"

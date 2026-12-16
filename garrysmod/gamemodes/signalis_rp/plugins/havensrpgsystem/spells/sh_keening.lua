@@ -1,0 +1,9 @@
+SPELL.name = "Keening"
+SPELL.description = "Deal 2d8 mental damage and 1d8 sonic damage to a target creature you can see; on a failed Will save the target is stupefied 1 for 1 round."
+SPELL.rank = 2
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 60
+SPELL.traits = {"bioresonance", "mental", "sonic", "attack"}
+SPELL.damage = "2d8"
+SPELL.damageType = "mental"

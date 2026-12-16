@@ -1,0 +1,9 @@
+FEAT.name = "Stand With Me"
+FEAT.description = "Spend 2 actions; allies within 30 feet reduce frightened by 1 and gain temporary HP equal to your Charisma modifier (minimum 1)."
+FEAT.kind = "class"
+FEAT.level = 6
+FEAT.class = "envoy"
+FEAT.traits = {"class", "envoy", "auditory", "emotion"}
+FEAT.grantsAction = "stand_with_me"
+FEAT.rallyReduceFrightened = 1
+FEAT.rallyTempHpCha = true

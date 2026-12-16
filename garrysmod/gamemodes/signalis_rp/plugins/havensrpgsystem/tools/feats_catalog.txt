@@ -1,0 +1,2448 @@
+Feat Catalog
+Total feats: 328
+Just the descriptions, names, and organization took many days to complete. Some mechanics aren't fully done, but that's fine. Most mechanics here are simple. Most.
+
+========================================================================
+ANCESTRY
+========================================================================
+
+Name: Adaptive
+Description: You adapt under pressure. Gain a +1 circumstance bonus to one skill of your choice, chosen when you take this feat.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 1
+----------------------------------------
+
+Name: Built to Last
+Description: You have always noticed that you are more durable than your peers. You gain 2 additional Hit Points per level.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 1
+----------------------------------------
+
+Name: By Design
+Description: You are unwavering in purpose. You gain a +1 circumstance bonus to saves and contested rolls against effects that would cause you to directly oppose your replika design documents. The motives to obtain this bonus must be more substantial than simply 'afraid to lose' or 'designed to win'.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 1
+----------------------------------------
+
+Name: Cat Eyes
+Description: You're better than your peers at seeing in the dark. You treat dim light as bright light for Perception specifically, and you gain a +1 circumstance bonus to Seek in darkness or dim light.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 1
+----------------------------------------
+
+Name: Fleet Footed
+Description: Your agility is infallible. Your first Stride each turn disregards difficult terrain, and you treat a fall of 10 feet or less as a drop you can catch.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 1
+----------------------------------------
+
+Name: Koschei Manifest
+Description: It takes a special kind of person to be competently intimidating. You are trained in Intimidation if untrained, or gain a +1 circumstance bonus to Intimidation if already trained.
+Kind: ancestry
+Traits: ancestry
+Level: 1
+----------------------------------------
+
+Name: Kratzfest
+Description: You're naturally hard to damage with simple weapons. You gain resistance 2 to bludgeoning, slashing, and piercing damage from unarmed and simple weapon Strikes.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 1
+----------------------------------------
+
+Name: Rotfront Trash
+Description: You survive urbia like you've never known luxury. You gain a +1 circumstance bonus to Thievery checks to palm small objects and to Society checks when dealing with mundane interactions or bureaucracy.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 1
+----------------------------------------
+
+Name: Sixth Sense
+Description: A quiet composition is more comparable to an ensemble for you. Gain a +1 circumstance bonus to Occultism checks to Sense Bioresonance, and treat Perception checks against bioresonant effects as one step better on a tie.
+Kind: ancestry
+Traits: ancestry, bioresonance
+Level: 1
+----------------------------------------
+
+Name: Autorepair
+Description: For one reason or another, you can repair yourself more effectively than most. Thrice per day, spend 1 minute to regain Hit Points equal to your level and reduce clumsy or enfeebled 1 by 1.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 5
+----------------------------------------
+
+Name: Cooperative Personhood
+Description: You gain a +1 circumstance bonus to Medicine and Diplomacy checks targeting any ancestry other than your own, and you can Treat Wounds on any ancestry without penalty.
+Kind: ancestry
+Traits: ancestry
+Level: 5
+----------------------------------------
+
+Name: Cornerwise
+Description: You have good instincts in tight spaces. Thrice per day, if your turn starts next to an obstacle, you can Take Cover as a free action at any point during your turn. As with any use of Take Cover, the Gamemaster reserves the right to individually determine whether or not a given obstacle is valid cover.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 5
+----------------------------------------
+
+Name: Mortal Resolve
+Description: Your body is mortal, but your mind is steel. You gain a +1 status bonus to Will saves against emotion and fear effects, and you reduce frightened by 1 extra at the start of your turn.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 5
+----------------------------------------
+
+Name: Trained to Talk
+Description: You are trained in Society if untrained, and you gain a +1 circumstance bonus to Deception and Diplomacy when attempting to interrogate or manipulate those from a heritage other than your own.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 5
+----------------------------------------
+
+Name: Uncanny Focus
+Description: When you would become confused or stupefied, reduce the value by 1 (minimum 0). If this would reduce it to 0, you ignore the condition.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 5
+----------------------------------------
+
+Name: Aberrant
+Description: The fabric of your being has been marked by the weave of the cosmos. You gain a +1 status bonus to Perception against bioresonant creatures and objects and a +1 circumstance bonus to Occultism to identify bioresonant effects.
+Kind: ancestry
+Traits: ancestry
+Level: 9
+----------------------------------------
+
+Name: Duty-Bound
+Description: Your comrades are the wind in your sails. You gain a +2 circumstance bonus to Athletics and Intimidation while your direct superior or a Protektor is conscious and approving of your actions within 30 feet.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 9
+----------------------------------------
+
+Name: National Savant
+Description: You have paid keen attention to the places within the Nation that you've been to. +2 circumstance to Recall Knowledge about National facilities, the Protektorate, and about National cities. You can attempt those checks untrained.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 9
+----------------------------------------
+
+Name: Reassuring Empath
+Description: When an ally within 15 feet would become frightened, you can spend a reaction to let them attempt a Will save against the same DC. On a success they are unaffected.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 9
+----------------------------------------
+
+Name: Trained Psyche
+Description: Your psyche is conditioned to avoid panic, one way or another. Once per day as a reaction when you would take mental damage or gain frightened, you take no mental damage from that effect and are frightened 0.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 9
+----------------------------------------
+
+Name: Comrade Protektor
+Description: You are an inspiring presence to fight alongside in defense of your comrades. Allies within 15 feet gain a +1 status bonus to Will saves, and you can Take Cover to cover an adjacent ally as well as yourself.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 13
+----------------------------------------
+
+Name: Forgettable Face
+Description: You clearly aren't worth remembering. +2 circumstance to Stealth and Deception when you are being specifically and personally followed or otherwise tracked.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 13
+----------------------------------------
+
+Name: Overclocked
+Description: You're quite the hothead, aren't you? Once per combat you can spend 1 action to become quickened 1 until the start of your next turn, then clumsy 1 for 1 minute.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 13
+----------------------------------------
+
+Name: Stalwart
+Description: You can weather this storm. Gain 8 Hit Points and a +1 status bonus to Fortitude against disease, poison, and radiation.
+Kind: ancestry
+Traits: ancestry
+Level: 13
+----------------------------------------
+
+Name: Unstoppable
+Description: When you would drop to 0 Hit Points, you remain at 1 Hit Point until the end of your next turn, once per day. You are slowed 1 during that borrowed time, and after the end of your next turn, you will drop to 0 Hit Points as intended. Being reduced to 0 Hit Points during your borrowed time will still reduce you to 0 Hit Points.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 13
+----------------------------------------
+
+Name: Resilient Rebuke
+Description: A cacophany of censure seems to cloud your would-be mental manipulators. You gain a +2 status bonus to saves against bioresonance effects, and when you critically succeed at such a save the caster is stupefied 1 until the start of their next turn.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 17
+----------------------------------------
+
+Name: Resurfaced
+Description: Something within you seems to awaken at times, something that is and isn't you. Once per day you can reroll a failed skill check; you must use the second result.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 17
+----------------------------------------
+
+Name: Selfless Embrace
+Description: You will never feel that kind of loss again. You will never again watch the people you love die in vain. Once per day, when an ally within 30 feet would die, you may use a reaction to cause them to instead restore 1 Hit Point and you become wounded 1.
+Kind: ancestry
+Traits: ancestry
+Level: 17
+----------------------------------------
+
+Name: Survivor
+Description: A soul that has been to hell and back learns to breathe within the flames. You gain 1 additional Hit Point per level and resistance 5 to mental damage. Once per day you can ignore a doomed increase.
+Kind: ancestry
+Traits: ancestry, gestalt
+Level: 17
+----------------------------------------
+
+Name: Titanium Willpower
+Description: You're durable, and fortune seems to favor you. Once per week, when you would die, you instead stabilize at dying 1. You also gain 10 additional Hit Points.
+Kind: ancestry
+Traits: ancestry, replika
+Level: 17
+----------------------------------------
+
+========================================================================
+ARCHETYPE
+========================================================================
+
+Name: Civilian Dedication
+Description: You learned in the ways of the mundane. Train in Crafting or Society (your choice at apply); gain Specialty Crafting at basic for one specialty.
+Kind: archetype
+Traits: archetype, dedication, civilian
+Level: 2
+----------------------------------------
+
+Name: Envoy Dedication
+Description: You are learned in the way of the Envoy. Train in Diplomacy if untrained; once per day you can use Advisor.
+Kind: archetype
+Traits: archetype, dedication, envoy
+Level: 2
+----------------------------------------
+
+Name: Mechanic Dedication
+Description: You are a learned mechanic. Train in Crafting if untrained; gain Quick Repair's time reduction at half strength.
+Kind: archetype
+Traits: archetype, dedication, mechanic
+Level: 2
+----------------------------------------
+
+Name: Medic Dedication
+Description: You are learned in the ways of emergency care. Train in Medicine if untrained; gain Battle Medicine.
+Kind: archetype
+Traits: archetype, dedication, medic
+Level: 2
+----------------------------------------
+
+Name: Operative Dedication
+Description: You are learned in the ways of the Operative. Train in Stealth if untrained; gain a +1 circumstance bonus to initiative while hidden.
+Kind: archetype
+Traits: archetype, dedication, operative
+Level: 2
+----------------------------------------
+
+Name: Protektor Dedication
+Description: You are learned in the ways of the Protektorate. Train in Intimidation and medium armor if untrained; gain Shield Block if you lack it.
+Kind: archetype
+Traits: archetype, dedication, protektor
+Level: 2
+----------------------------------------
+
+Name: Resonant Dedication
+Description: You have opened yourself to the song of everything. Gain 1 Focus Point and the cantrip Song Pulse if you can cast; require bioresonance tier 1+.
+Kind: archetype
+Traits: archetype, dedication, resonant
+Level: 2
+----------------------------------------
+
+Name: Soldier Dedication
+Description: You are learned in the ways of the Soldier. Train in Athletics if untrained; gain proficiency in martial weapons at trained if lower.
+Kind: archetype
+Traits: archetype, dedication, soldier
+Level: 2
+----------------------------------------
+
+Name: Earworm
+Description: You learn an additional bioresonance cantrip. Your cantrips deal an extra 1 damage of an existing type.
+Kind: archetype
+Traits: archetype, resonant
+Level: 4
+----------------------------------------
+
+Name: Field Surgery
+Description: You Treat Wounds in 1 minute instead of ten, and success restores additional Hit Points equal to your Medicine rank bonus.
+Kind: archetype
+Traits: archetype, medic
+Level: 4
+----------------------------------------
+
+Name: First Blood
+Description: You gain the soldier's Primary Target feature: the first time each combat you Strike a creature, you deal an extra 1d6 precision damage.
+Kind: archetype
+Traits: archetype, soldier
+Level: 4
+----------------------------------------
+
+Name: Fleet
+Description: You can Step into difficult terrain, and your first Stride each turn does not trigger reactions if you were hidden at the start of it.
+Kind: archetype
+Traits: archetype, operative
+Level: 4
+----------------------------------------
+
+Name: Inspire
+Description: Your words swell confidence. Spend 1 action to grant an ally within 30 feet a +1 status bonus to their next attack roll or save this round.
+Kind: archetype
+Traits: archetype, envoy
+Level: 4
+----------------------------------------
+
+Name: Jury Rig
+Description: You repair a broken item in 1 minute with a Crafting check. Success restores it for only one day, but other repairs are also done twice as fast.
+Kind: archetype
+Traits: archetype, mechanic
+Level: 4
+----------------------------------------
+
+Name: Make Do
+Description: Once per day you can craft a recipe that requries a simple tool without that tool.
+Kind: archetype
+Traits: archetype, civilian
+Level: 4
+----------------------------------------
+
+Name: Shield Wall
+Description: While your shield is raised, allies within 5 feet also gain a +1 circumstance bonus to AC against Strikes.
+Kind: archetype
+Traits: archetype, protektor
+Level: 4
+----------------------------------------
+
+Name: A Thing Or Two
+Description: While you are in a specific place, ship, or facility that you have spent a cumulative month within, you gain a +2 circumstance bonus to Crafting and Society checks about it, plus any Lore that covers the place.
+Kind: archetype
+Traits: archetype, civilian
+Level: 6
+----------------------------------------
+
+Name: Air of Authority
+Description: Your voice is boisterous and resolute. When you Demoralize or Request, you can affect an additional target within range. Allies who can hear you at scream range ignore the first frightened 1 they would gain this encounter.
+Kind: archetype
+Traits: archetype, envoy
+Level: 6
+----------------------------------------
+
+Name: Attuned
+Description: Your ability to hear the universe is most clear. Your focus pool increases by 1 (max 3). When you Refocus, you also reduce stupefied 1.
+Kind: archetype
+Traits: archetype, resonant
+Level: 6
+----------------------------------------
+
+Name: Backscratcher
+Description: The first time each round you hit a creature you have Sought or that is off-guard, add 1d6 precision damage.
+Kind: archetype
+Traits: archetype, operative
+Level: 6
+----------------------------------------
+
+Name: Combat Medic
+Description: You can use Battle Medicine twice per target per day, and a critical success also reduces wounded by 1.
+Kind: archetype
+Traits: archetype, medic
+Level: 6
+----------------------------------------
+
+Name: Crowd Control
+Description: When you Demoralize, you select one additional target within 15 feet of the first. You still apply frightened to only those who fail.
+Kind: archetype
+Traits: archetype, protektor
+Level: 6
+----------------------------------------
+
+Name: Graze
+Description: When you miss a Strike, the target is still off-guard against the next ally Strike before the start of your next turn.
+Kind: archetype
+Traits: archetype, soldier
+Level: 6
+----------------------------------------
+
+Name: Quick Fix
+Description: Once per day, during a period of downtime, you can grant one ally's armor a +1 circumstance bonus to AC until the next day, or restore 1d8 Hit Points to a replika or machine servant.
+Kind: archetype
+Traits: archetype, mechanic
+Level: 6
+----------------------------------------
+
+Name: Bulkhead
+Description: Your proficiency tier with martial weapons is raised by one. Adjacent allies gain a +1 circumstance bonus to AC while you have not moved this turn.
+Kind: archetype
+Traits: archetype, soldier
+Level: 10
+----------------------------------------
+
+Name: Emergency Repairs
+Description: Once per day, you can spend 3 actions to return a large or smaller destroyed technical object or Replika limb within 5 feet to working order at 1 Hit Point or the lowest level of functionality.
+Kind: archetype
+Traits: archetype, mechanic
+Level: 10
+----------------------------------------
+
+Name: Mentor
+Description: Once per day, when a willing creature within 30 feet that can hear you is about to fail a Crafting check, a Medicine check, or a Society check, you can force a reroll. Keep the higher result.
+Kind: archetype
+Traits: archetype, civilian
+Level: 10
+----------------------------------------
+
+Name: Mindguard
+Description: Once per combat you can spend 1 Focus Point as a reaction when a creature within 30 feet is targeted by a Will save; they roll that save with advantage and your Will modifier instead of their own.
+Kind: archetype
+Traits: archetype, resonant
+Level: 10
+----------------------------------------
+
+Name: National Titanium
+Description: Once per combat, spend 1 action to grant all allies within 20 feet a +1 status bonus to AC and Fortitude until the start of your next turn.
+Kind: archetype
+Traits: archetype, protektor
+Level: 10
+----------------------------------------
+
+Name: Not On My Watch
+Description: Once per day, spend 2 actions to restore 4d8 Hit Points to a creature you can touch and reduce dying and wounded to 0.
+Kind: archetype
+Traits: archetype, medic
+Level: 10
+----------------------------------------
+
+Name: Suffocating Strike
+Description: When you hit a Strike while hidden from the target, the target is also enfeebled 1 and cannot speak above a whisper until the end of its next turn.
+Kind: archetype
+Traits: archetype, operative
+Level: 10
+----------------------------------------
+
+Name: Tactical Maneuver
+Description: Your warnings are well-timed. Once per combat, spend 2 actions to let every ally within 30 feet Stride 10 feet or Step as a reaction.
+Kind: archetype
+Traits: archetype, envoy
+Level: 10
+----------------------------------------
+
+========================================================================
+CLASS/CIVILIAN
+========================================================================
+
+Name: Benchmade
+Description: Gain a +2 circumstance bonus to Crafting checks when you work with no one else around.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 1
+----------------------------------------
+
+Name: Meal Stretcher
+Description: Hunger and thirst deplete 15% slower, and Cooking checks to prepare meals gain a +1 circumstance bonus.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 1
+----------------------------------------
+
+Name: Jury Rig
+Description: Once per hour you can Repair something in 1 minute instead of 10 and for reduced cost. It only holds until the next day unless you do it properly.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 2
+----------------------------------------
+
+Name: Paper Trail
+Description: Gain a +2 circumstance bonus to Society checks to Recall Knowledge about regulations, and to Diplomacy when presenting or requesting approval for official documents.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 2
+----------------------------------------
+
+Name: Double Shift
+Description: Gain a +1 status bonus to Fortitude saves against fatigue, and treat Fatigued as one value lower for skill check penalties.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 4
+----------------------------------------
+
+Name: Under Pressure
+Description: Repair checks in combat do not provoke reactions, and you gain a +1 circumstance bonus to Crafting to Repair. If you also have Jury Rig, repairs done in combat require a total of 4 actions spent to complete rather than 10 minutes, but this will consume a use of Jury Rig.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 4
+----------------------------------------
+
+Name: Great Memory
+Description: Gain a +2 circumstance bonus to Lore and Society Recall Knowledge, and you can Attempt to Recall Knowledge as a free action once per round.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 6
+----------------------------------------
+
+Name: Scrounger
+Description: Once per hour, you may spend an extra minute looting to recover one extra common item appropriate to that location. +2 circumstance bonus when scavenging.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 6
+----------------------------------------
+
+Name: Blue Collar
+Description: Your carrying capacity increases by 10kg, and you ignore the first 2 points of penalties from encumbrance.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 8
+----------------------------------------
+
+Name: My Thing
+Description: Choose one craft specialty and treat your Crafting rank as 1 higher for it (max 3).
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 8
+----------------------------------------
+
+Name: Spare The Dying
+Description: Treat Wounds restores an extra 2d8 Hit Points and takes half your usual time, and you can stabilize a dying creature with a single action.
+Kind: class
+Class: civilian
+Traits: class, civilian, healing
+Level: 10
+----------------------------------------
+
+Name: The Stamp
+Description: Once per day, freely requisition a common item worth 2 Rationmarks or less from automated vendors.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 10
+----------------------------------------
+
+Name: Extended Service Life
+Description: When you Repair an item it also gains a +1 item bonus to its function for 1 hour, and you can Repair a broken item without the usual penalty.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 12
+----------------------------------------
+
+Name: Student's Constitution
+Description: Immune to fatigued from lack of rest. Need only 4 hours of sleep for a full night's rest. Hunger and thirst deplete 25% slower.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 12
+----------------------------------------
+
+Name: Expert Logistician
+Description: Allies who rest in your camp recover 1 additional Hit Point per level, and water other than purified stored in their inventory in any container less than 10 liters in capacity becomes purified, even if it was raw sewage or toxic sludge.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 14
+----------------------------------------
+
+Name: Freedom Bomb
+Description: Build an improvised explosive from scavenged parts in 1 minute using a special crafting recipe. It deals 6d6 fire in a 15-foot burst; basic Reflex against your Crafting DC.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 14
+----------------------------------------
+
+Name: Erudite
+Description: Automatic success on Recall Knowledge when the DC is 25 or lower. Critical failures on Recall Knowledge become ordinary failures.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 16
+----------------------------------------
+
+Name: Master Technician
+Description: Treat your craft rank as 1 higher (max 4) for every craft specialty you have. You can service advanced hardware without its specialist tooling.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 16
+----------------------------------------
+
+Name: Indispensable
+Description: You gain 1 additional Hit Point per level, and once per day when you would be reduced to 0 Hit Points you instead remain at 1 Hit Point.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 18
+----------------------------------------
+
+Name: Rebuild From Scratch
+Description: You can restore a destroyed item to full function over 8 hours with a Crafting check, and items you Repair recover all of their Hit Points instead of a portion.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 18
+----------------------------------------
+
+Name: True Survivor
+Description: Hunger and thirst deplete at half rate. You become immune to fatigued, drained, doomed, sickened, and stupified. Each time you rest, you and every ally who rested with you each remove one negative condition of your choice.
+Kind: class
+Class: civilian
+Traits: class, civilian
+Level: 20
+----------------------------------------
+
+========================================================================
+CLASS/ENVOY
+========================================================================
+
+Name: Advisor
+Description: Once per hour, as an action, allies who hear you gain a +1 status bonus to their next skill check within 1 minute.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 1
+----------------------------------------
+
+Name: Faster!
+Description: Spend 1 action; one ally within 30 feet can Step or Stride as a reaction.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 1
+----------------------------------------
+
+Name: Respect of Office
+Description: Gain a +1 circumstance bonus to Diplomacy and Intimidation against creatures that could be considered lawful, or otherwise have some sort of respect for authority.
+Kind: class
+Class: envoy
+Traits: class, envoy
+Level: 2
+----------------------------------------
+
+Name: Stand Down
+Description: Attempt a Diplomacy check to Request a hostile creature cease hostilities; on success they become indifferent for 1 round (once per creature per day). Hesitation is a powerful tool.
+Kind: class
+Class: envoy
+Traits: class, envoy
+Level: 2
+----------------------------------------
+
+Name: Like A Book
+Description: Spend 1 action studying a creature you can see. Learn its highest and lowest save, then take +2 circumstance on your next Deception, Diplomacy, or Intimidation check against it.
+Kind: class
+Class: envoy
+Traits: class, envoy, concentrate
+Level: 4
+----------------------------------------
+
+Name: Reassuring Leadership
+Description: Once per day when an ally fails a check, you can grant them a +2 circumstance bonus as a reaction, potentially changing the degree of success.
+Kind: class
+Class: envoy
+Traits: class, envoy
+Level: 4
+----------------------------------------
+
+Name: Coordination
+Description: Spend 1 action; two allies within 30 feet who can hear you gain a +1 circumstance bonus to attack rolls against any creature both of them can see, until the end of your next turn.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 6
+----------------------------------------
+
+Name: Stand With Me
+Description: Spend 2 actions; allies within 30 feet reduce frightened by 1 and gain temporary HP equal to your Charisma modifier (minimum 1).
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory, emotion
+Level: 6
+----------------------------------------
+
+Name: Baleful Presence
+Description: Spend 2 actions to Demoralize every enemy within 30 feet that can hear you at scream distance, rolling a single Intimidation check against each of their Will DCs.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory, fear
+Level: 8
+----------------------------------------
+
+Name: Deepest and Darkest
+Description: For 1 hour after a successful Recall Knowledge on a creature, take +2 circumstance to Deception, Diplomacy, and Intimidation against them.
+Kind: class
+Class: envoy
+Traits: class, envoy
+Level: 8
+----------------------------------------
+
+Name: Chain of Command
+Description: Each round you can issue one order as a free action. An ally within 30 feet who acts on it gets a +1 status bonus to the attack, save, or skill check that order asks for.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 10
+----------------------------------------
+
+Name: Know No Fear
+Description: Allies within 15 feet can ignore the flat check to perform actions while frightened 1, and you gain a +1 status bonus to Will saves. This effect ceases to function if you are frightened or unconscious.
+Kind: class
+Class: envoy
+Traits: class, envoy, aura
+Level: 10
+----------------------------------------
+
+Name: By The Short Hairs
+Description: Against a creature you hold leverage on, attempt a Deception or Diplomacy check to compel one truthful answer. On a critical success it also becomes fascinated by you for 1 minute.
+Kind: class
+Class: envoy
+Traits: class, envoy, mental, linguistic
+Level: 12
+----------------------------------------
+
+Name: Squad Leader
+Description: At the start of combat, each ally who can hear you gains one extra reaction for the encounter, usable only to Step, Raise a Shield, or Aid.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 12
+----------------------------------------
+
+Name: Impossible Order
+Description: Once per combat, spend 1 action; one ally within 30 feet is immediately granted 2 actions to be used as a reaction, then is slowed 1 on its next turn.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 14
+----------------------------------------
+
+Name: Phalanx Commander
+Description: Allies within 30 feet who can hear you treat any creature within 5 feet to two or more of them as flat-footed, and once per round when such an ally hits that creature, another ally within 30 feet may Step as a free action.
+Kind: class
+Class: envoy
+Traits: class, envoy, aura, auditory
+Level: 14
+----------------------------------------
+
+Name: Frontline Leadership
+Description: At the start of each of your turns, one ally within 60 feet gains an additional action on its next turn. Allies within 60 feet gain +2 status to initiative and to saves against fear or confusion.
+Kind: class
+Class: envoy
+Traits: class, envoy, aura
+Level: 16
+----------------------------------------
+
+Name: Phobia Lacrimosa
+Description: Spend 2 actions; enemies within 60 feet that can hear you must succeed at a Will save against your Intimidation DC or become frightened 2, and those that critically fail also flee for 1 round.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory, fear, mental
+Level: 16
+----------------------------------------
+
+Name: Mission Planner
+Description: After a 10-minute briefing, each ally who attended gains +2 status to their first attack roll of the next day, plus their first save and first skill check. They may also reroll one failed check during that day.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory
+Level: 18
+----------------------------------------
+
+Name: Ananke Kairos
+Description: Once per week, spend 3 actions. Every ally within 60 feet below half HP is restored to half. They lose dying and frightened. They gain +2 status to saving throws for 1 minute.
+Kind: class
+Class: envoy
+Traits: class, envoy, auditory, emotion
+Level: 20
+----------------------------------------
+
+Name: Hegemon
+Description: While you can speak, allies within 60 feet gain +2 status to attack rolls and damage rolls. Same bonus on saving throws. Enemies within 60 feet take -2 status to all of those.
+Kind: class
+Class: envoy
+Traits: class, envoy, aura, auditory
+Level: 20
+----------------------------------------
+
+========================================================================
+CLASS/OPERATIVE
+========================================================================
+
+Name: Deft Dash
+Description: When you Sneak, you can move at your full Speed without the usual penalty once per round.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 1
+----------------------------------------
+
+Name: Paint Them
+Description: Spend 1 action to mark a creature you can see; you gain a +1 circumstance bonus to attack rolls against it until the end of your next turn.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 1
+----------------------------------------
+
+Name: Opening Shot
+Description: If you have not moved this turn, your first ranged Strike gains a +1 circumstance bonus and deals an extra precision damage die (1d6, increasing at higher levels).
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 2
+----------------------------------------
+
+Name: Quiet Hands
+Description: Gain a +2 circumstance bonus to Thievery to Pick a Lock or Disable a Device when unobserved.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 2
+----------------------------------------
+
+Name: Ace Up Your Sleeve
+Description: Once per day you can retrieve a stashed light item as an Interact, ignoring Bulk for that retrieval.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 4
+----------------------------------------
+
+Name: Spoof
+Description: Creatures relying on electronic sensors treat you as concealed for 1 round after you Interact with a terminal or PDA.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 4
+----------------------------------------
+
+Name: Into Nothing
+Description: You Hide as a free action when you critically succeed at a Stealth check to Sneak, and you can Hide even without cover against observers who are flat-footed to you.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 6
+----------------------------------------
+
+Name: Spiderlike
+Description: Gain Climb Speed equal to half your Speed, rounded up. Squeeze at full Speed. Your normal movement speed additionally increases by 5 feet.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 6
+----------------------------------------
+
+Name: Log Disruption
+Description: For 1 minute after you Interact with a terminal, cameras and motion sensors connected to it do not observe you. Creatures relying on electronic senses to locate you take a -4 circumstance penalty to Perception during this time.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 8
+----------------------------------------
+
+Name: Weakspot
+Description: Against marked or flat-footed targets, your precision damage increases by one die. Critical hits apply wounded 1 if the valid target is below half HP.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 8
+----------------------------------------
+
+Name: Bullseye
+Description: Spend 2 actions to Aim: your next ranged Strike this turn deals an extra 2d6 precision damage. The target must succeed at a Fortitude save against your class DC or be clumsy 1 for 1 minute.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 10
+----------------------------------------
+
+Name: Slip Away
+Description: After a successful Strike against a flat-footed creature, you can Step as a free action once per round.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 10
+----------------------------------------
+
+Name: Careful Entry
+Description: Picking a Lock or Disabling a Device takes 1 action instead of 2, and on a critical success you automatically remain undetected by every creature beyond that door until you act against them or fail to hide.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 12
+----------------------------------------
+
+Name: Clean Infil
+Description: You treat critical failures on Stealth and Thievery as failures, and you gain a +2 status bonus to initiative when combat begins while you are hidden or undetected.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 12
+----------------------------------------
+
+Name: Arterial Strike
+Description: When you deal precision damage to a creature, it also takes 2d6 persistent bleed damage and a -5-foot penalty to its Speed until that bleed ends.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 14
+----------------------------------------
+
+Name: False Visage
+Description: Once per combat, spend 1 action to leave a convincing decoy in your place and move 5 feet. The first creature to Strike that decoy wastes the attack, and it becomes clear that you were never there (the decoy dissipates). Your actual position is undetected unless you move or are Seeked successfully. Strikes only reveal you if your decoy is already gone.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 14
+----------------------------------------
+
+Name: Kill Box
+Description: Spend 1 action to designate a 20-foot area you can see; until the end of your next turn all of your own and allied Strikes against creatures inside it ignore cover and deal an extra 1d8 precision damage.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 16
+----------------------------------------
+
+Name: Nowhere Operative
+Description: You can Hide and Sneak with no cover or concealment at all, and a creature that loses track of you cannot attempt to Seek you again until the end of its next turn.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 16
+----------------------------------------
+
+Name: Executioner
+Description: When your Strike reduces a creature that is flat-footed to you below half its Hit Points, it must succeed at a Fortitude save against your class DC or take an additional 6d6 precision damage and become slowed 1 for 1 minute.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 18
+----------------------------------------
+
+Name: Trickster
+Description: Terminals and automated defenses treat you as an ally unless another ally attacks you, or they use an action to win a contested roll with their Perception versus your Deception. Non-sentient automated physical sensors like cameras and motion detectors cannot detect you while you Hide, Sneak, Interact, or Stride normally, but taking other actions will reveal you.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 18
+----------------------------------------
+
+Name: Death Knell
+Description: Once per day, spend 3 actions to make a Strike against a creature you have observed for at least 1 full round. A successful attack roll is automatically a critical hit. On that critical hit, after damage is dealt, the target must succeed at a Fortitude save against your class DC or drop to 0 Hit Points.
+Kind: class
+Class: operative
+Traits: class, operative, flourish
+Level: 20
+----------------------------------------
+
+Name: Infamous Kommando
+Description: Once per day, spend 1 action to become undetected by all creatures for 1 minute unless they successfully Seek you, even while you Strike. Strikes you make during that minute deal an extra 4d6 precision damage.
+Kind: class
+Class: operative
+Traits: class, operative
+Level: 20
+----------------------------------------
+
+========================================================================
+CLASS/RESONANT
+========================================================================
+
+Name: Flesh Whisperer
+Description: Living and synthetic tissue answers you when you ask it nicely. Healing bioresonance spells restore an additional 1d4 Hit Points, and you gain a +1 status bonus to Medicine checks on willing creatures.
+Kind: class
+Class: resonant
+Traits: class, resonant, healing
+Level: 1
+----------------------------------------
+
+Name: Open Mind
+Description: Gain 1 additional Focus Point, and cantrips with the bioresonance trait gain a +1 status bonus to attack rolls and DCs.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 1
+----------------------------------------
+
+Name: Circuits Listen
+Description: Circuits hum when you pay attention. Gain a +2 circumstance bonus to Computers and Crafting checks on Replika frames and electronic devices, and machine-targeting spells ignore resistance 2.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 2
+----------------------------------------
+
+Name: Unease
+Description: Once per combat, as a free action when you cast a bioresonance spell, one target also becomes frightened 1 on a failed Will save.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental, fear
+Level: 2
+----------------------------------------
+
+Name: Extrasensory Sight
+Description: Gain darkvision 30 feet if you lack it, or increase existing darkvision by 30 feet. Also +2 status to Perception to Seek individuals who are bioresonant, have bioresonance technology on their person, or possess an artifact of bioresonance.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 4
+----------------------------------------
+
+Name: Happy Hour
+Description: When you Refocus, regain 2 Focus Points instead of 1 if you haven't been in combat for the last hour.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 4
+----------------------------------------
+
+Name: Mental Ward
+Description: You may spend an action to cause you and allies within 15 feet gain a +2 status bonus to saves against mental and bioresonance effects while you Sustain a ward.
+Kind: class
+Class: resonant
+Traits: class, resonant, aura
+Level: 4
+----------------------------------------
+
+Name: Broken Chord
+Description: You break a chord against them. Spend 2 actions to deal 4d6 mental damage in a 15-foot cone with a basic Will save against your spell DC; creatures that critically fail are also deafened for 1 round.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental, sonic
+Level: 6
+----------------------------------------
+
+Name: Synaptic Overcharge
+Description: Once per day, you may heighten a rank 1-3 bioresonance spell by 1 without spending a higher slot; you become drained 1 afterward.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 8
+----------------------------------------
+
+Name: Synthetic Symphony
+Description: Spend 2 actions to command a Machine or Replika within 60 feet; on a failed Will save against your spell DC it spends its next action as you direct, and on a critical failure it is stunned 1 instead.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental
+Level: 8
+----------------------------------------
+
+Name: Mental Bulwark
+Description: Mental Ward grants +4 status instead of +2 and reaches 30 feet. Warded allies and yourself gain resistance 3 to mental damage. You also gain 1 additional Focus Point.
+Kind: class
+Class: resonant
+Traits: class, resonant, aura
+Level: 10
+----------------------------------------
+
+Name: Overwhelm
+Description: When a creature fails a save against your mental bioresonance spell, you may will it to take 1d6 persistent mental damage and a -1 circumstance penalty to Will saves against you until that damage ends or you cease it as a free action.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental
+Level: 10
+----------------------------------------
+
+Name: Flesh Weaver
+Description: Healing bioresonance spells also clear one clumsy, enfeebled, or sickened condition. Once per day, spend 1 minute to permanently regrow a maimed synthetic limb, or cause an ephemeral limb to regrow on an organic person that only lasts until this ability recharges.
+Kind: class
+Class: resonant
+Traits: class, resonant, healing
+Level: 12
+----------------------------------------
+
+Name: Focus Bond
+Description: Spend 1 action to link with a willing creature within 30 feet for 1 minute; you share Focus Points, and each of you gains a +1 status bonus to spell attack rolls and spell DCs while linked. The link is instantly broken if your link partner exceeds 30 feet from you. You may both freely communicate with one another telepathically while linked. Damage sustained by one of you is also dealt to the other after being converted to mental damage.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental
+Level: 12
+----------------------------------------
+
+Name: Baleful Glare
+Description: Once per day for each tier of your bioresonance, you may use an action to perceive every creature within 120 feet for 1 minute; this effect ignores cover, concealment, and invisibility. Each creature observed must succeed at a Will save against your spell DC or become stupefied 1.
+Kind: class
+Class: resonant
+Traits: class, resonant, divination, mental
+Level: 14
+----------------------------------------
+
+Name: Borrowed Frame
+Description: You borrow a body that is not using itself anymore. Spend 3 actions to dominate a construct or Replika frame within 60 feet for 1 minute on a failed Will save against your spell DC. You must Sustain the control each round, and you can hold only one frame at a time.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental, incapacitation
+Level: 14
+----------------------------------------
+
+Name: Aegis of the Archon
+Description: Allies and yourself inside your Mental Ward are immune to the frightened and confused conditions from mental effects, and once per round when a hostile bioresonance effect would affect or damage a warded ally you may attempt a counteract check as a reaction. The range of your Mental Ward increases to 60 feet, and the resistance granted to those inside increases to mental resistance 6. If your bioresonance tier is higher than that of the source, the reaction costs a free action instead, and your counteract check is instead made with advantage.
+Kind: class
+Class: resonant
+Traits: class, resonant, aura
+Level: 16
+----------------------------------------
+
+Name: Discordant Pulse
+Description: Spend 3 actions to deal Xd6 mental damage in a 30-foot emanation with a basic Will save against your spell DC, where X is your tier of bioresonance; creatures hit by this ability are also confused for 1 round. Succeeding the save halves the damage, rounded down, and prevents confusion. When making the Will save, those affected that have a lesser tier of bioresonance to you make the save with disadvantage.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental, sonic
+Level: 16
+----------------------------------------
+
+Name: Empty Shell
+Description: You empty a mind and leave the shell standing where it was. Spend 3 actions against a creature within 60 feet; on a failed Will save against your spell DC it takes 12d6 mental damage and is stunned 2, and on a critical failure it drops to 0 Hit Points with no memory of the encounter.
+Kind: class
+Class: resonant
+Traits: class, resonant, mental, incapacitation
+Level: 18
+----------------------------------------
+
+Name: Resonant Ascension
+Description: You gain 1 additional Focus Point and resistance to mental damage equal to your Bioresonance Tier (T). Your bioresonance spells ignore resistance to mental damage. If you have immunity to mental damage, it becomes resistance to mental damage instead, evaluated as 20 - T. If an effect would bypass or reduce your resistance or immunity to mental damage, your mental resistance cannot fall below T, unless you explicitly consent to the harm.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 18
+----------------------------------------
+
+Name: Cosmic Call
+Description: The universe answers you. Once per day, spend 3 actions to cast any bioresonance spell of rank 9 or lower without expending a slot; you become drained 2 afterward until you rest. You also gain 1 additional Focus Point.
+Kind: class
+Class: resonant
+Traits: class, resonant
+Level: 20
+----------------------------------------
+
+Name: Synaptic Singularity
+Description: As an action, you may toggle on or off Synaptic Singularity. Continually pulse at every mind within 120 feet, including those you cannot see or are behind total cover. Yourself and allies within range gain +2 status to saves against mental or bioresonance effects. Enemies that start their turn within range take 4d6 mental damage on a failed Will save and take no damage on a successful one.
+Kind: class
+Class: resonant
+Traits: class, resonant, aura, mental
+Level: 20
+----------------------------------------
+
+========================================================================
+CLASS/SOLDIER
+========================================================================
+
+Name: Chokepoint
+Description: While adjacent to cover or a wall, you gain a +1 circumstance bonus to AC against ranged Strikes.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 1
+----------------------------------------
+
+Name: Rush
+Description: As two actions, Stride up to your Speed and make a melee Strike with a +1 circumstance bonus if you moved at least 10 feet.
+Kind: class
+Class: soldier
+Traits: class, soldier, flourish
+Level: 1
+----------------------------------------
+
+Name: Covering Fire
+Description: Spend 1 action to create a 15-foot by 5 foot wide Covering Fire line; enemies in that line take a -2 circumstance penalty to attack rolls until your next turn.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 2
+----------------------------------------
+
+Name: Sentinel
+Description: While your shield is raised, allies within 5 feet gain a +1 circumstance bonus to their AC.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 2
+----------------------------------------
+
+Name: Ironclad
+Description: Heavy armor is almost like a second skin to you. Reduce the Speed penalty of heavy armor you wear by 5 feet, and you are not clumsy from that armor.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 4
+----------------------------------------
+
+Name: Stiletto Strike
+Description: Your Strikes ignore 2 points of an enemy's hardness and damage resistance from armor.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 4
+----------------------------------------
+
+Name: Doorkicker
+Description: Gain a +2 circumstance bonus to Athletics to Force Open doors and hatches, and deal +1d6 damage to objects.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 6
+----------------------------------------
+
+Name: Recalcitrance
+Description: When reduced below half HP, you gain temporary Hit Points equal to your level and a +1 status bonus to Fortitude saves for 1 minute (once per hour).
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 6
+----------------------------------------
+
+Name: Got Your Back
+Description: You Ready a Strike that triggers when an ally is targeted. The Ready action costs 1 action instead of 2 when used this way, once per round.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 8
+----------------------------------------
+
+Name: Immovable Object
+Description: While wearing medium or heavy armor and you have not moved this turn, you gain resistance 3 to physical damage and cannot be moved by forced movement of 10 feet or less.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 8
+----------------------------------------
+
+Name: Crew-Served
+Description: Brace a heavy weapon on a rail, crate, or other reasonable obstacle. Heavy and automatic weapons fired from that brace lose their kickback penalty, and their lane or area DCs gain +2 circumstance.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 10
+----------------------------------------
+
+Name: Reactive Bursts
+Description: When you use Covering Fire, allies in your Covering Fire lane gain a +2 circumstance bonus to their AC.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 10
+----------------------------------------
+
+Name: Earned Fame
+Description: Allies within 15 feet gain a +1 status bonus to saves against fear, and you gain resistance 2 to mental damage.
+Kind: class
+Class: soldier
+Traits: class, soldier, aura
+Level: 12
+----------------------------------------
+
+Name: Shield Forward
+Description: Spend 2 actions to Stride up to your Speed without lowering your raised shield, then make one melee Strike. Allies who end their turn in the space you left gain your shield's circumstance bonus to AC until your next turn.
+Kind: class
+Class: soldier
+Traits: class, soldier, flourish
+Level: 12
+----------------------------------------
+
+Name: Blood of Martyrs
+Description: When an ally within 60 feet is reduced to 0 Hit Points, you and every other ally within 60 feet of yourself gain temporary Hit Points equal to your level and a +1 status bonus to attack rolls until the end of your next turn.
+Kind: class
+Class: soldier
+Traits: class, soldier, aura
+Level: 14
+----------------------------------------
+
+Name: Hailstorm
+Description: When you use Covering Fire, the width of your 15-foot lane is doubled. Any creature that ends its turn in the lane takes 2d6 damage of your weapon's type.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 14
+----------------------------------------
+
+Name: Interdictor
+Description: Melee Strikes you make against creatures that enter your reach treat those creatures as flat-footed, and if such a Strike is a critical hit the creature must succeed at a Fortitude save against your class DC or be slowed 1 for 1 round.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 16
+----------------------------------------
+
+Name: Walk It Off
+Description: You gain resistance to physical damage equal to half your level (rounded down).
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 16
+----------------------------------------
+
+Name: Earned Infamy
+Description: You gain a +1 circumstance bonus to AC, resistance 5 to physical damage, resistance 5 to precision damage, and enemies that begin their turn within 15 feet of you must succeed at a Will save against your class DC or become frightened 1.
+Kind: class
+Class: soldier
+Traits: class, soldier, aura, fear
+Level: 18
+----------------------------------------
+
+Name: Overwhelming Fire
+Description: Creatures in an area you suppress with Covering Fire must spend 2 actions instead of 1 to Stride in it, and any creature attempting a Strike from inside your suppression takes a -3 circumstance penalty to the attack roll.
+Kind: class
+Class: soldier
+Traits: class, soldier
+Level: 18
+----------------------------------------
+
+Name: Paragon of Ataraxia
+Description: While your shield is raised, allies within 15 feet gain resistance 10 to physical damage. Once per round you can Shield Block for an ally within 15 feet as a reaction without your shield taking damage.
+Kind: class
+Class: soldier
+Traits: class, soldier, aura
+Level: 20
+----------------------------------------
+
+========================================================================
+GENERAL
+========================================================================
+
+Name: Bunkerborn
+Description: You were practically born inside some kind of fortification; you don't budge easy. You gain one-time additional Hit Points.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Diehard
+Description: You cling to life much too hard. Your dying value maximum increases by 1.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Fast
+Description: You're exceptionally fast on your feet. Your Speed increases by 5 feet.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Fast Recovery
+Description: You're quick on the rebound. You provide a +2 circumstance bonus when Treat Wounds is used on you.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Hardcore Rationing
+Description: You eat and drink on schedule, in measured amounts, always; even when you don't need to. You need 10% less food and water than others.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Hobby Linguist
+Description: You seem more interested in languages and linguistics than others. You gain 150 more language points to spend.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Low Thirst
+Description: You conserve fluids efficiently. Thirst depletes 25% slower.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Pack Mule
+Description: What the hell are you carrying, a sack of rocks? Your carrying capacity is increased by a further 100% (doubled on top of Strong Back).
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Savage Attacker
+Description: You tend to commit more savagely to your power attacks. When you Power Attack, you deal additional weapon damage dice based on your level:
+
+• Levels 1–9: +1 weapon damage die
+• Levels 10–17: +2 weapon damage dice
+• Levels 18–20: +3 weapon damage dice
+
+These dice use your weapon’s normal damage die size.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Shield Block
+Description: You may smash your shield into the path of a blow. You gain the Shield Block reaction.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Slow Metabolism
+Description: Your body is more fuel efficient. Hunger depletes 25% slower.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Strong Back
+Description: You're better than your average bear at hauling things. Your Bulk limit increases by 2, and you can carry 25% more weight.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Toughness
+Description: You're a tough cookie. You gain extra Hit Points equal to your level.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Unarmed Proficiency
+Description: Your proficiency with unarmed attacks improves by one tier.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Unarmored Proficiency
+Description: Your proficiency with unarmored defense improves by one tier.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Vigilant
+Description: You react fast when threatened. You gain a +2 circumstance bonus to initiative rolls.
+Kind: general
+Traits: general
+Level: 1
+----------------------------------------
+
+Name: Hypervigilant
+Description: Something in your life has taught you that you must act quickly and decisively to survive. You've probably seen people die from learning this lesson too late. You gain a further +3 circumstance bonus to initiative rolls.
+Kind: general
+Traits: general
+Level: 3
+----------------------------------------
+
+Name: Light Armor Proficiency
+Description: Your proficiency with light armor improves by one tier.
+Kind: general
+Traits: general
+Level: 3
+----------------------------------------
+
+Name: Nerves of Steel
+Description: Hard to quicken your heart, isn't it? You gain a +1 status bonus to Will saves, and a critical failure against a mental effect becomes an ordinary failure.
+Kind: general
+Traits: general
+Level: 3
+----------------------------------------
+
+Name: Simple Weapon Proficiency
+Description: Your proficiency with simple weapons improves by one tier.
+Kind: general
+Traits: general
+Level: 3
+----------------------------------------
+
+Name: Martial Weapon Proficiency
+Description: Your proficiency with martial weapons improves by one tier. Requires at least Trained in simple weapons.
+Kind: general
+Traits: general
+Level: 5
+----------------------------------------
+
+Name: Medium Armor Proficiency
+Description: Your proficiency with medium armor improves by one tier. Requires at least Trained in light armor.
+Kind: general
+Traits: general
+Level: 5
+----------------------------------------
+
+Name: Advanced Weapon Proficiency
+Description: Your proficiency with advanced weapons improves by one tier. Requires at least Trained in martial weapons.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Braced for Impact
+Description: It takes more than a distant grenade to knock you off your feet. You gain a +1 status bonus to Reflex saves, and you are not knocked prone by area effects you succeed against.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Fearless
+Description: Whatever the world may throw your way, you will face it with valor. You gain resistance to fear effects and reduce the severity of any frightened condition placed on you by one step.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Hardy Constitution
+Description: You gain a +1 status bonus to Fortitude saves. A critical failure against disease or poison becomes an ordinary failure.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Heavy Armor Proficiency
+Description: Your proficiency with heavy armor improves by one tier. Requires at least Trained in medium armor.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Professional Linguist
+Description: Linguistics makes sense to you in ways that it simply doesn't for others. You are granted 150 more language points to spend, and speech in any tongue you know imperfectly is easier to decipher when written down.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Route Marcher
+Description: Your pace and stamina when traveling long distances is unparalleled. You can travel for extended periods without penalty and recover from exhaustion after a single rest.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Vulture of Necessity
+Description: Moldy bread, dirty water... you'll do whatever you must to survive. People like you know what it means to starve. You may safely eat food that is partially spoiled and drink normal dirty water as though cleaned, and you can survive on a further 30% less food and water than others.
+Kind: general
+Traits: general
+Level: 7
+----------------------------------------
+
+Name: Greater Toughness
+Description: You're something of a walking tank, aren't you? You gain more 1 more Hit Point per level.
+Kind: general
+Traits: general
+Level: 11
+----------------------------------------
+
+Name: Sprinter
+Description: You seem to cover ground like you were an athletic gold medalist in another life. Your Speed increases by a further 5 feet.
+Kind: general
+Traits: general
+Level: 11
+----------------------------------------
+
+Name: Resolute Bastion
+Description: You have resigned yourself to die when deemed necessary without hesitation. You are immune to the lowest degree of the frightened condition and cannot be made to flee against your will.
+Kind: general
+Traits: general
+Level: 15
+----------------------------------------
+
+Name: Tough As Nails
+Description: You gain a large pool of additional Hit Points and make recovery checks while dying with advantage.
+Kind: general
+Traits: general
+Level: 19
+----------------------------------------
+
+========================================================================
+SKILL
+========================================================================
+
+Name: Agriculture (Basic)
+Description: Basic agriculture.
+Kind: skill
+Traits: skill, nature
+Level: 1
+----------------------------------------
+
+Name: All-Terrain Driver
+Description: Vehicles you operate ignore their first difficult-terrain penalty each turn. You never lose control from a single failed check.
+Kind: skill
+Traits: skill, piloting
+Level: 1
+----------------------------------------
+
+Name: Ammunition Manufacturing (Basic)
+Description: Basic ammunition manufacturing.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Animal Handling (Basic)
+Description: Basic animal handling.
+Kind: skill
+Traits: skill, nature
+Level: 1
+----------------------------------------
+
+Name: Battle Medicine
+Description: You can Treat Wounds as a 1-action Battle Medicine check once per target per day.
+Kind: skill
+Traits: skill, medicine, healing
+Level: 1
+----------------------------------------
+
+Name: Biomechanics (Basic)
+Description: Basic biomechanics.
+Kind: skill
+Traits: skill, medicine
+Level: 1
+----------------------------------------
+
+Name: Blacksmithing (Basic)
+Description: Basic blacksmithing. Forge, heat, and hammer metal stock into tools, hardware, and wrought pieces.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Careful Scavenger
+Description: Searching debris that can harm you with bludgeoning, piercing, or slashing damage on failure or critical failure will no longer harm you.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Chemistry (Basic)
+Description: Basic chemistry.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Communications (Basic)
+Description: Basic communications. Radios, terminals, and computer networks.
+Kind: skill
+Traits: skill, computers
+Level: 1
+----------------------------------------
+
+Name: Cooking (Basic)
+Description: Basic cooking.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Electronics (Basic)
+Description: Basic electronics. Hardware, wiring, boards, and devices. Not software type stuff.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Engraving (Basic)
+Description: Basic engraving.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Experienced Tracker
+Description: You can Track while moving at full Speed, and you can track a target on surfaces that cannot even hold prints such as bare metal.
+Kind: skill
+Traits: skill, survival
+Level: 1
+----------------------------------------
+
+Name: Extrasensory Perception
+Description: You are in tune with the cosmos. You can sense the active effects of bioresonance, though you can only tell that they are present; not where.
+Kind: skill
+Traits: skill, occultism
+Level: 1
+----------------------------------------
+
+Name: Glassworking (Basic)
+Description: Basic glassworking.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Group Impression
+Description: When you Make an Impression you affect several listeners with a single check instead of one at a time.
+Kind: skill
+Traits: skill, diplomacy
+Level: 1
+----------------------------------------
+
+Name: Gunsmithing (Basic)
+Description: Basic gunsmithing. Firearms and firearm parts, not ammo.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Hacking (Basic)
+Description: Basic hacking.
+Kind: skill
+Traits: skill, computers
+Level: 1
+----------------------------------------
+
+Name: Hauler
+Description: Your carryweight increases by 15kg.
+Kind: skill
+Traits: skill, athletics
+Level: 1
+----------------------------------------
+
+Name: Illustration (Basic)
+Description: Basic illustration.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Impressive Performance
+Description: You can use Performance in place of Diplomacy to Make an Impression on an audience.
+Kind: skill
+Traits: skill, performance
+Level: 1
+----------------------------------------
+
+Name: Intimidating Glare
+Description: Demoralize gains a +1 circumstance bonus and does not require speech to succeed.
+Kind: skill
+Traits: skill, intimidation
+Level: 1
+----------------------------------------
+
+Name: Kommando Tactics
+Description: When your group moves together in stealth, everyone may use your Stealth result instead of rolling separately.
+Kind: skill
+Traits: skill, stealth
+Level: 1
+----------------------------------------
+
+Name: Lie to Me
+Description: You can use Deception in place of Perception to notice when a speaker is concealing something.
+Kind: skill
+Traits: skill, deception
+Level: 1
+----------------------------------------
+
+Name: Mechanics (Basic)
+Description: Basic mechanics.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Metalworking (Basic)
+Description: Basic metalworking. Cut, weld, plate, and assemble sheet and structural metal. Not forging.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Multilingual
+Description: You gain 150 extra language points to spend.
+Kind: skill
+Traits: skill, society
+Level: 1
+----------------------------------------
+
+Name: Music (Basic)
+Description: Basic music.
+Kind: skill
+Traits: skill, performance
+Level: 1
+----------------------------------------
+
+Name: Natural Savant
+Description: You may successfully identify naturally contaminated or tainted water and forage without a check to do so.
+Kind: skill
+Traits: skill, nature
+Level: 1
+----------------------------------------
+
+Name: Oddity Identification
+Description: You gain a +1 circumstance bonus when identifying items touched by bioresonance, and you can tell whether handling one is dangerous before you pick it up.
+Kind: skill
+Traits: skill, occultism
+Level: 1
+----------------------------------------
+
+Name: Paramedicine (Basic)
+Description: Basic paramedicine. Nursing and specialized care.
+Kind: skill
+Traits: skill, medicine
+Level: 1
+----------------------------------------
+
+Name: Photography (Basic)
+Description: Basic photography.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Pickpocket
+Description: You may use thievery to steal a stowed object as a single action, even from someone who is paying attention. For every 250 grams the item weighs, the person being stolen from recieves a +1 bonus to their Perception to detect you, double that if they're paying attention.
+Kind: skill
+Traits: skill, thievery
+Level: 1
+----------------------------------------
+
+Name: Programming (Basic)
+Description: Basic programming.
+Kind: skill
+Traits: skill, computers
+Level: 1
+----------------------------------------
+
+Name: SAPR Wrestler
+Description: Grapple, Trip, Shove, or Disarm creatures up to two sizes larger than you.
+Kind: skill
+Traits: skill, athletics
+Level: 1
+----------------------------------------
+
+Name: Sculpting (Basic)
+Description: Basic sculpting.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Specialty Crafting
+Description: Choose a craft specialty and treat related Crafting checks as specialized.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Steady Balance
+Description: Critical failures on Balance become ordinary failures.
+Kind: skill
+Traits: skill, acrobatics
+Level: 1
+----------------------------------------
+
+Name: Stoneworking (Basic)
+Description: Basic stoneworking. Masonry, knapping, and stone construction.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Student of the Cosmos
+Description: Critical failures on Occultism never feed you a false answer.
+Kind: skill
+Traits: skill, occultism
+Level: 1
+----------------------------------------
+
+Name: Tailoring (Basic)
+Description: Basic tailoring.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Ukemi
+Description: Treat falls as 10 feet shorter when calculating damage.
+Kind: skill
+Traits: skill, acrobatics
+Level: 1
+----------------------------------------
+
+Name: Woodworking (Basic)
+Description: Basic woodworking.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Writing (Basic)
+Description: Basic writing.
+Kind: skill
+Traits: skill, crafting
+Level: 1
+----------------------------------------
+
+Name: Agriculture (Advanced)
+Description: Advanced agriculture.
+Kind: skill
+Traits: skill, nature
+Level: 2
+----------------------------------------
+
+Name: Ammunition Manufacturing (Advanced)
+Description: Advanced ammunition manufacturing.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Animal Handling (Advanced)
+Description: Advanced animal handling.
+Kind: skill
+Traits: skill, nature
+Level: 2
+----------------------------------------
+
+Name: Armorcrafting (Basic)
+Description: Basic armorcrafting.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Biomechanics (Advanced)
+Description: Advanced biomechanics.
+Kind: skill
+Traits: skill, medicine
+Level: 2
+----------------------------------------
+
+Name: Blacksmithing (Advanced)
+Description: Advanced blacksmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Chemistry (Advanced)
+Description: Advanced chemistry.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Communications (Advanced)
+Description: Advanced communications.
+Kind: skill
+Traits: skill, computers
+Level: 2
+----------------------------------------
+
+Name: Confabulator
+Description: Others take a -1 penalty for each training level you have in Deception to see through lies that you tell unless they are bioresonant.
+Kind: skill
+Traits: skill, deception
+Level: 2
+----------------------------------------
+
+Name: Cooking (Advanced)
+Description: Advanced cooking.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Data Scavenger
+Description: Attempting to access data from a damaged or corrupted sources takes half the usual time, and failure never wipes the source, even if as a security measure.
+Kind: skill
+Traits: skill, computers
+Level: 2
+----------------------------------------
+
+Name: Electronics (Advanced)
+Description: Advanced electronics.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Engraving (Advanced)
+Description: Advanced engraving.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Glassworking (Advanced)
+Description: Advanced glassworking.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Gunsmithing (Advanced)
+Description: Advanced gunsmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Hacking (Advanced)
+Description: Advanced hacking.
+Kind: skill
+Traits: skill, computers
+Level: 2
+----------------------------------------
+
+Name: Illustration (Advanced)
+Description: Advanced illustration.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Mechanics (Advanced)
+Description: Advanced mechanics.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Medical Multitasker
+Description: When you Treat Wounds you can tend an additional patient at once, or three more once you reach Master in Medicine.
+Kind: skill
+Traits: skill, medicine, healing
+Level: 2
+----------------------------------------
+
+Name: Metalworking (Advanced)
+Description: Advanced metalworking.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Music (Advanced)
+Description: Advanced music.
+Kind: skill
+Traits: skill, performance
+Level: 2
+----------------------------------------
+
+Name: Paramedicine (Advanced)
+Description: Advanced paramedicine.
+Kind: skill
+Traits: skill, medicine
+Level: 2
+----------------------------------------
+
+Name: Perfectionist
+Description: You craft everything at half speed, but everything you craft is one quality level higher than normal.
+Kind: skill
+Traits: skill, downtime
+Level: 2
+----------------------------------------
+
+Name: Photography (Advanced)
+Description: Advanced photography.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Programming (Advanced)
+Description: Advanced programming.
+Kind: skill
+Traits: skill, computers
+Level: 2
+----------------------------------------
+
+Name: Quick Repair
+Description: Repair attempts take half the usual time, and you may reroll the first failure once per day.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Sculpting (Advanced)
+Description: Advanced sculpting.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Shaft Runner
+Description: You Balance and Squeeze at full Speed and ignore the first uneven-ground penalty you encounter each round.
+Kind: skill
+Traits: skill, acrobatics
+Level: 2
+----------------------------------------
+
+Name: Stoneworking (Advanced)
+Description: Advanced stoneworking.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Surgery (Basic)
+Description: Basic surgery.
+Kind: skill
+Traits: skill, medicine
+Level: 2
+----------------------------------------
+
+Name: Tailoring (Advanced)
+Description: Advanced tailoring.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Weaponsmithing (Basic)
+Description: Basic weaponsmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Woodworking (Advanced)
+Description: Advanced woodworking.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Writing (Advanced)
+Description: Advanced writing.
+Kind: skill
+Traits: skill, crafting
+Level: 2
+----------------------------------------
+
+Name: Armorcrafting (Advanced)
+Description: Advanced armorcrafting.
+Kind: skill
+Traits: skill, crafting
+Level: 4
+----------------------------------------
+
+Name: Surgery (Advanced)
+Description: Advanced surgery.
+Kind: skill
+Traits: skill, medicine
+Level: 4
+----------------------------------------
+
+Name: Weaponsmithing (Advanced)
+Description: Advanced weaponsmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 4
+----------------------------------------
+
+Name: Talented Scav
+Description: Rolling a failure while scavenging still has a chance to give you something useful, though far less than a success, and still not on critical failure. Critical success will grant you an extra item from the loot table of the debris.
+Kind: skill
+Traits: skill, crafting
+Level: 5
+----------------------------------------
+
+Name: Agriculture (Master)
+Description: Master agriculture.
+Kind: skill
+Traits: skill, nature
+Level: 7
+----------------------------------------
+
+Name: Ammunition Manufacturing (Master)
+Description: Master ammunition manufacturing.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Animal Handling (Master)
+Description: Master animal handling.
+Kind: skill
+Traits: skill, nature
+Level: 7
+----------------------------------------
+
+Name: Armorcrafting (Master)
+Description: Master armorcrafting.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Battle Cry
+Description: When combat begins you may Demoralize one enemy for free, and a critical success doubles the level of frightened you would otherwise give them with your free Demoralize.
+Kind: skill
+Traits: skill, intimidation
+Level: 7
+----------------------------------------
+
+Name: Biomechanics (Master)
+Description: Master biomechanics.
+Kind: skill
+Traits: skill, medicine
+Level: 7
+----------------------------------------
+
+Name: Blacksmithing (Master)
+Description: Master blacksmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Chemistry (Master)
+Description: Master chemistry.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Communications (Master)
+Description: Master communications.
+Kind: skill
+Traits: skill, computers
+Level: 7
+----------------------------------------
+
+Name: Cooking (Master)
+Description: Master cooking.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Electronics (Master)
+Description: Master electronics.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Engraving (Master)
+Description: Master engraving.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Evasive Maneuvers
+Description: As a reaction you can attempt to break a lock or dodge an incoming attack against your vehicle once per round. The attempt is represented by a contested Piloting check versus the attacker's to hit roll.
+Kind: skill
+Traits: skill, piloting
+Level: 7
+----------------------------------------
+
+Name: Field Theorist
+Description: Identify a specific bioresonant effect, its location, and its effects as a single action instead of an extended activity. No failure can lead you to false conclusions.
+Kind: skill
+Traits: skill, occultism
+Level: 7
+----------------------------------------
+
+Name: Glassworking (Master)
+Description: Master glassworking.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Gunsmithing (Master)
+Description: Master gunsmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Hacking (Master)
+Description: Master hacking.
+Kind: skill
+Traits: skill, computers
+Level: 7
+----------------------------------------
+
+Name: Illustration (Master)
+Description: Master illustration.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Infamous Forgery
+Description: You may create forgeries, and they hold up flawlessly to routine inspection. The only way to discover forged documents created by you is to compare those documents to existing records and administrative logs and find that they do not exist at all, or were not logged correctly.
+Kind: skill
+Traits: skill, deception
+Level: 7
+----------------------------------------
+
+Name: Intimidating Song
+Description: Creatures created by bioresonance become frightened 2 when entering combat with you.
+Kind: skill
+Traits: skill, nature
+Level: 7
+----------------------------------------
+
+Name: Kip Up
+Description: You stand from prone without spending an action and without triggering reactions.
+Kind: skill
+Traits: skill, acrobatics
+Level: 7
+----------------------------------------
+
+Name: Lorekeeper
+Description: You can use Occultism for Recall Knowledge for details related to bioresonant phenomena as a free action, and you can attempt to name a manifestation's likely origin from a single encounter with it.
+Kind: skill
+Traits: skill, occultism
+Level: 7
+----------------------------------------
+
+Name: Mechanics (Master)
+Description: Master mechanics.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Metalworking (Master)
+Description: Master metalworking.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Music (Master)
+Description: Master music.
+Kind: skill
+Traits: skill, performance
+Level: 7
+----------------------------------------
+
+Name: Night Watch
+Description: You can stand watch for an entire rest period and still gain its benefit, and nothing can approach your camp without some sort of sign, even if minor, from a gamemaster.
+Kind: skill
+Traits: skill, survival
+Level: 7
+----------------------------------------
+
+Name: Paramedicine (Master)
+Description: Master paramedicine.
+Kind: skill
+Traits: skill, medicine
+Level: 7
+----------------------------------------
+
+Name: Photography (Master)
+Description: Master photography.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Programming (Master)
+Description: Master programming.
+Kind: skill
+Traits: skill, computers
+Level: 7
+----------------------------------------
+
+Name: Quick Climber
+Description: On a successful Climb you move your full Speed. On a critical success, twice that.
+Kind: skill
+Traits: skill, athletics
+Level: 7
+----------------------------------------
+
+Name: Sculpting (Master)
+Description: Master sculpting.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Stoneworking (Master)
+Description: Master stoneworking.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Surgery (Master)
+Description: Master surgery.
+Kind: skill
+Traits: skill, medicine
+Level: 7
+----------------------------------------
+
+Name: Tailoring (Master)
+Description: Master tailoring.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Weaponsmithing (Master)
+Description: Master weaponsmithing.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Woodworking (Master)
+Description: Master woodworking.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Writing (Master)
+Description: Master writing.
+Kind: skill
+Traits: skill, crafting
+Level: 7
+----------------------------------------
+
+Name: Eyes of the Scavenger
+Description: Rolling a critical success while scavenging will roll the loot table twice, potentially doubling gains, and trigger the Talented Scav extra item effect on a normal success instead of a critical success.
+Kind: skill
+Traits: skill, crafting
+Level: 10
+----------------------------------------
+
+Name: Tunnel Rat
+Description: Allows you to traverse tight maintenance shafts aboard ships and dug tunnel networks unguided safely and guide others safely through them as though trained. Unlike specialized lores for specific locations, this provides a baseline for you across any similar space, though not expertise or mastery.
+Kind: skill
+Traits: skill, acrobatics
+Level: 12
+----------------------------------------
+
+Name: Field Surgeon
+Description: You can perform surgery without a full theatre, and your Treat Wounds critical failures never inflict additional harm.
+Kind: skill
+Traits: skill, medicine, healing
+Level: 15
+----------------------------------------
+
+Name: Jailbreaker
+Description: You can Pick a Lock or Disable a Device with a single action, and critical failures never jam the mechanism or break your tools.
+Kind: skill
+Traits: skill, thievery
+Level: 15
+----------------------------------------
+
+Name: Swift Sneak
+Description: You Sneak at your full Speed and take no penalty for moving quickly while hidden.
+Kind: skill
+Traits: skill, stealth
+Level: 15
+----------------------------------------

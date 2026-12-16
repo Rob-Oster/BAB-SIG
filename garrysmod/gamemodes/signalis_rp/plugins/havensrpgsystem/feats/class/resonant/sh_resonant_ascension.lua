@@ -1,0 +1,9 @@
+FEAT.name = "Resonant Ascension"
+FEAT.description = "You gain 1 additional Focus Point and resistance to mental damage equal to your Bioresonance Tier (T). Your bioresonance spells ignore resistance to mental damage. If you have immunity to mental damage, it becomes resistance to mental damage instead, evaluated as 20 - T. If an effect would bypass or reduce your resistance or immunity to mental damage, your mental resistance cannot fall below T, unless you explicitly consent to the harm."
+FEAT.kind = "class"
+FEAT.class = "resonant"
+FEAT.level = 18
+FEAT.traits = {"class", "resonant"}
+FEAT.prereqs = {"synaptic_overcharge"}
+FEAT.actionCost = 0
+FEAT.focusPoints = 1

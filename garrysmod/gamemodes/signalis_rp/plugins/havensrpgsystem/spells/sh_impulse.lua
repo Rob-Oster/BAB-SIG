@@ -1,0 +1,9 @@
+SPELL.name = "Impulse"
+SPELL.description = "The target attempts a Will save. Failure: on its next turn it must spend its first action to Strike a creature you choose or Stride away from you. Critical failure: controlled until the end of its next turn."
+SPELL.rank = 4
+SPELL.tradition = "bioresonance"
+SPELL.cost = "2"
+SPELL.range = 30
+SPELL.traits = {"bioresonance", "mental", "incapacitation", "influence"}
+SPELL.save = "will"
+SPELL.requiresSubclass = "influence"

@@ -1,0 +1,9 @@
+FEAT.name = "Mental Bulwark"
+FEAT.description = "Mental Ward grants +4 status instead of +2 and reaches 30 feet. Warded allies and yourself gain resistance 3 to mental damage. You also gain 1 additional Focus Point."
+FEAT.kind = "class"
+FEAT.class = "resonant"
+FEAT.level = 10
+FEAT.traits = {"class", "resonant", "aura"}
+FEAT.prereqs = {"mental_ward"}
+FEAT.actionCost = 0
+FEAT.focusPoints = 1

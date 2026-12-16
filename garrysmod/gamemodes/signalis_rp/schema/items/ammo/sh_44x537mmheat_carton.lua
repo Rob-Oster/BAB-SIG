@@ -1,0 +1,16 @@
+ITEM.name = "44x537mm HEAT, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/yukon/cod/props/military/cod_crate_plastic.mdl"
+ITEM.ammo = "44x537mmheat"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "largecannon"
+ITEM.ammoAmount = 25
+ITEM.description = "A sealed carton of 44x537mm HEAT."
+ITEM.price = 120
+ITEM.flag = "V"
+ITEM.width = 5
+ITEM.height = 5
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

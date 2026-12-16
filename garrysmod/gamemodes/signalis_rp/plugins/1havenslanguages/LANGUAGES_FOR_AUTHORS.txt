@@ -1,0 +1,322 @@
+================================================================================
+  HAVEN'S LANGUAGES PLUGIN — GUIDE FOR AUTHORS & SERVER OWNERS
+================================================================================
+
+This file explains how spoken languages are listed in your game, how to add
+new ones, and how to reuse "preset" bundles (fluency labels, special messages,
+etc!) without editing the core plugin code.
+
+Where things live (you only need to know the folder name):
+  plugins/1havenslanguages/
+
+  • sh_languages.lua          — Your list of languages (and categories!)
+  • libs/sh_langtables.lua    — Default wordings + named PRESETS you can reuse
+  • libs/sh_languages.lua     — Core engine (usually leave alone)
+
+
+--------------------------------------------------------------------------------
+1. WHAT "REGISTERING" A LANGUAGE MEANS
+--------------------------------------------------------------------------------
+
+Each language is one line in a list. That line tells the game:
+  • The pretty name players see (e.g. "Russian")
+  • An internal ID the game uses (e.g. "language_ru")
+  • A category for sorting (e.g. "Earth")
+  • A short name used inside default sentences (e.g. "Russian" in
+    "Alice speaks in Russian \"hello\"")
+
+The game fills in default chat lines for you. You only add extra details if
+you want something special (see presets, below).
+
+
+--------------------------------------------------------------------------------
+2. THE SIMPLEST CASE! ONE LINE, NO EXTRAS
+--------------------------------------------------------------------------------
+
+Open:  plugins/1havenslanguages/sh_languages.lua
+
+Find a block that looks like:
+
+    RegisterMany({
+        {"Russian", "language_ru", "Earth", "Russian"},
+        {"German", "language_ger", "Earth", "German"},
+        ...
+    })
+
+Each row has FOUR parts, in order:
+
+    { "Display name", "internal_id", "Category", "name in sentences" }
+
+  • Display name — What shows in menus / help.
+  • internal_id — Must stay unique; usually starts with "language_".
+  • Category — Used to group languages (Earth, Halo, Star Wars, …).
+  • name in sentences — Inserted into the default "speaks in …" text.
+
+Optional fifth part (advanced):
+  • You can pass a table of overrides as the fifth part.
+  • Example:
+      {"Universal Sign Language", "language_usl", "Earth", "sign language", { isSignLanguage = true }},
+  • `isSignLanguage = true` marks a language as visual-sign based.
+  • `isHidden = true` hides the language from the Help > Languages menu
+    unless the player is an admin OR their character speaks/recognizes it.
+    Useful for secret, plot, or unlockable languages.
+  • Example:
+      {"Ancient Cipher", "language_cipher", "Esoteric", "cipher-tongue", { isHidden = true }},
+
+You can copy an existing line, change the four values, and save. Restart the
+server (or change map) so the game reloads the script.
+
+
+--------------------------------------------------------------------------------
+3. OPTIONAL FIFTH PART, LEGACY: ONE CUSTOM "DON'T UNDERSTAND"
+--------------------------------------------------------------------------------
+
+If you add a FIFTH part and it is a normal sentence in quotes, the game treats
+it as ONE special line for listeners who do not know the language at all.
+
+Example (fifth part is the whole string after "Cantonese"):
+
+    {"Cantonese Chinese", "language_czh", "Earth", "Cantonese", "%s speaks in a tongue you cannot place."},
+
+Rules for that string:
+  • Use exactly one placeholder: %s - the game replaces it with the speaker's
+    name.
+  • Example: "%s chatters in clicks you do not understand."
+
+If you do NOT add a fifth part, the game uses its normal default lines for
+"you don't understand this language."
+
+
+--------------------------------------------------------------------------------
+4. PRESETS!
+--------------------------------------------------------------------------------
+
+Sometimes you want several languages to share the SAME extra settings:
+  • Custom fluency labels (for menus / help)
+  • Custom "whisper when you don't understand" lines
+  • etc.
+
+Instead of pasting the same big block on every language, you define a PRESET
+once in:
+
+    plugins/1havenslanguages/libs/sh_langtables.lua
+
+Look for:
+
+    ix.langtables.presets = ix.langtables.presets or {
+        binary_decode = { ... },
+    }
+
+Inside the { ... } for each preset name (the word BEFORE the = sign), you can
+put keys like:
+
+  • fluencyLabelUnknown     — Short label when someone has zero grasp.
+  • fluencyBands            — A small table of ranges and labels (0%, partial,
+                              100%, etc.).
+  • formatUnrecognizedWhisper — Special line when they don't understand a
+                                  whisper (again use %s for the speaker name).
+
+There is an example preset called:  binary_decode
+
+Another example preset is:  random_unknown_flavor
+  • It shows how to use LISTS of lines for "you don't know this language" and
+    for "you recognize the language at 0%% but don't get the words."
+  • Each time someone hears that situation, the game picks ONE line at random
+    from each list (like flavor text in a tabletop RPG).
+  • Simlish is wired to use it so you can hear it in-game without editing more
+    rows — copy the same fifth part onto any language you like:
+        , "@random_unknown_flavor"
+
+USE A PRESET IN THE BIG LANGUAGE LIST (one line):
+
+    {"Binary", "language_binary", "Earth", "Binary", "@binary_decode"},
+
+The important bit is the FIFTH part:  @binary_decode
+
+  • The @ sign means "this is a preset NAME, not a plain sentence."
+  • The name after @ must match a name in ix.langtables.presets (here:
+    binary_decode).
+
+You can copy that pattern:
+
+    { "Display name", "internal_id", "Category", "name in sentences", "@my_preset" },
+
+…after you added "my_preset" in sh_langtables.lua next to binary_decode.
+
+
+--------------------------------------------------------------------------------
+5. ADDING YOUR OWN PRESET (COPY / PASTE / RENAME)
+--------------------------------------------------------------------------------
+
+In libs/sh_langtables.lua, duplicate the binary_decode block and rename it:
+
+    my_preset = {
+        fluencyLabelUnknown = "Your short label here",
+        fluencyBands = {
+            { min = 0, max = 0, label = "Heard as noise" },
+            { min = 1, max = 99, label = "Almost clear" },
+            { min = 100, max = 100, label = "Crystal clear" },
+        },
+        formatUnrecognizedWhisper = "%s whispers something you cannot parse.",
+    },
+
+Notes:
+  • fluencyBands uses "min" and "max" as numbers (percent). "label" is text.
+  • format strings still use %s once for the speaker's name unless you use
+    the game's hook system for more advanced behavior.
+
+RANDOM LISTS (optional):
+  • Instead of one string, you can use a short LIST in curly braces, each entry
+    in quotes, each containing exactly one %s for the speaker's name.
+  • Example inside a preset:
+
+        formatUnrecognized = {
+            "%s speaks in a cadence you do not recognize.",
+            "%s sounds as if they are talking — yet you grasp none of it.",
+        },
+
+  • You can do the same for: formatUnrecognizedWhisper, formatUnrecognizedYell,
+    formatUnrecognizedScream, formatUnknown, formatWhisperingUnknown,
+    formatYellingUnknown, formatScreamingUnknown.
+
+Then in sh_languages.lua use:
+
+    { "My Lang", "language_my_lang", "My Category", "My Lang", "@my_preset" },
+
+Sign language behavior:
+  • Set `isSignLanguage = true` in a per-language extras table OR in a preset.
+  • Action text changes to gesture verbs (e.g. gestures / discreetly gestures / broadly gestures / wildly gestures).
+  • Hearing checks for sign language require:
+      1) normal distance check,
+      2) listener line-of-sight to speaker,
+      3) extra range multiplier from config `languagesSignLanguageRangeMultiplier` (default 0.5).
+  • You do NOT need to set format / formatWhispering / etc. for sign languages — the
+    gesture wording in libs/sh_languages.lua takes over automatically.
+
+Sign language preset example (`@fremen_battle_sign` in sh_langtables.lua):
+  • Demonstrates `isSignLanguage = true` inside a preset so the registration row stays short:
+        {"Fremen Battle Sign", "language_dune_fremen", "Dune", "battle sign", "@fremen_battle_sign"},
+  • The preset adds custom fluencyBands, a fluencyLabelUnknown, and thematic
+    formatUnrecognized / formatUnrecognizedWhisper / Yell / Scream lines.
+  • For a minimal sign language you only need `{ isSignLanguage = true }` inline:
+        {"Universal Sign Language", "language_usl", "Earth", "sign language", { isSignLanguage = true }},
+
+
+--------------------------------------------------------------------------------
+6. ADDING A PRESET FROM ANOTHER PLUGIN (SCHEMA)
+--------------------------------------------------------------------------------
+
+If your server has a separate schema plugin that loads BEFORE the language
+list hook runs, you can register a preset in code:
+
+    ix.langtables.RegisterPreset("my_preset", {
+        fluencyLabelUnknown = "...",
+        ...
+    })
+
+Only use this if someone already set that up for you; otherwise editing
+sh_langtables.lua is easier.
+
+
+--------------------------------------------------------------------------------
+7. REGISTERING A SINGLE LANGUAGE
+--------------------------------------------------------------------------------
+
+Same file (sh_languages.lua) may contain lines like:
+
+    RegisterLanguage("Na'vi", "language_avatar_navi", "Avatar", nil, "Na'vi")
+
+Meaning: display name, ID, category, icon (nil or omit = no chat icon), "name in
+sentences". You can add a sixth argument for extras — ask whoever maintains
+your codebase, or copy a RegisterMany row style into RegisterLanguage using
+the same ideas as above (string, @preset, or table).
+
+
+--------------------------------------------------------------------------------
+8. PLAYER OPTION — SHORT "[LANGUAGE] NAME SAYS …" CHAT LINES
+--------------------------------------------------------------------------------
+
+Players can turn this on or off in the in-game OPTIONS menu, under the
+Languages category:
+
+  "Use short language monikers?"
+
+When ON (default), chat lines look like:
+
+  [Russian] Ivan says "Hello there."
+
+When OFF, the game uses each language's longer / themed format strings instead.
+
+This is client-side only — each player picks what they prefer to read.
+
+
+--------------------------------------------------------------------------------
+9. QUICK TROUBLESHOOTING
+--------------------------------------------------------------------------------
+
+READABILITY FORMULA (SPEAKER + LISTENER FLUENCY)
+--------------------------------------------------------------------------------
+
+For partial fluency (1-99%), readable words are calculated with this formula:
+
+  R = min(1.0, M * S^ks * L^kl)
+
+Where:
+  • R  = readable ratio (0.0 to 1.0), converted to percent in chat masking.
+  • M  = languagesFluencyMultiplierRatio
+  • S  = speaker fluency for this language, normalized to 0.0-1.0
+  • L  = listener fluency for this language, normalized to 0.0-1.0
+  • ks = languagesSpeakerFluencyRatio (speaker exponent)
+  • kl = languagesListenerFluencyRatio (listener exponent)
+
+Default values used by this plugin:
+  • languagesFluencyMultiplierRatio = 1.5
+  • languagesSpeakerFluencyRatio    = 1.2
+  • languagesListenerFluencyRatio   = 0.5
+
+How the ratios "feel":
+  • Higher speaker ratio (ks) punishes weak speakers more.
+  • Lower listener ratio (kl) helps weak listeners infer more from context.
+  • Higher multiplier (M) raises overall readability across the board.
+
+Special rule:
+  • Speakers always read 100% of their own line when they see it in chat.
+
+Examples with defaults (M=1.5, ks=1.2, kl=0.5):
+  • Speaker 100%, listener 25% -> about 75% readable
+  • Speaker 25%, listener 100% -> about 28% readable
+  • Speaker 50%, listener 50%  -> about 46% readable
+  • Speaker 90%, listener 40%  -> about 84% readable
+
+These settings are server configs under the "Languages" category.
+
+--------------------------------------------------------------------------------
+
+  • Language does not appear:
+      — Typo in internal_id, or duplicate ID, or script error. Check server
+        console for red error text.
+
+  • @something does nothing / errors:
+      — Preset name after @ must match EXACTLY a name under presets in
+        sh_langtables.lua (same spelling, same underscores).
+
+  • You used @ but wanted a normal sentence starting with @:
+      — Don't start a plain fifth-string with @. Use the full table form or
+        change the wording.
+
+  • Still stuck:
+      — Ask your server's developer to read the same folder's .lua files;
+        this TXT file is only the human overview.
+
+
+--------------------------------------------------------------------------------
+10. WHO TO CREDIT / VERSION
+--------------------------------------------------------------------------------
+
+This plugin is "Languages Extended" (Haven's fork). Original concept by
+Bilwin. This guide is meant for staff and owners who aren't coders or suck
+at reading other people's code! :D
+
+================================================================================
+  END OF GUIDE
+================================================================================

@@ -1,0 +1,15 @@
+ITEM.name = "Light Ammo Box"
+ITEM.description = "Light ammo box.\nAmmo: %s\nStored: %s/%s"
+ITEM.model = "models/yukon/cod/props/military/ammocan_mtm_50cal.mdl"
+ITEM.category = "Storage"
+ITEM.width = 1
+ITEM.height = 2
+ITEM.weight = 1
+ITEM.base = "base_ammocan"
+ITEM.ammoCapacity = 200
+ITEM.keepempty = true
+ITEM.bulletWeightMultiplier = 1
+ITEM.spawnfullstack = false
+ITEM.unbreakable = true
+ITEM.canrename = true
+ITEM.organizationenabled = true

@@ -1,0 +1,16 @@
+ITEM.name = "8x22mm, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/eternalis/items/weapons/ammo/8mm/8mm_box.mdl"
+ITEM.ammo = "8x22mm"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "small"
+ITEM.ammoAmount = 750
+ITEM.description = "A sealed carton of 8x22mm."
+ITEM.price = 35
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

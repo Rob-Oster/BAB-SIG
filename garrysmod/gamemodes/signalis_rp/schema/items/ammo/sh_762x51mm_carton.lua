@@ -1,0 +1,16 @@
+ITEM.name = "7.62x51mm, Carton"
+ITEM.base = "base_ammo_pack"
+ITEM.category = "Ammunition"
+ITEM.model = "models/ammopmo/762by51/762enpa.mdl"
+ITEM.ammo = "762x51mm"
+ITEM.ammoPack = "carton"
+ITEM.ammoSize = "medium"
+ITEM.ammoAmount = 500
+ITEM.description = "A sealed carton of 7.62x51mm."
+ITEM.price = 50
+ITEM.flag = "V"
+ITEM.width = 2
+ITEM.height = 2
+ITEM.weight = 0
+ITEM.stackable = false
+ITEM.spawnfullstack = true

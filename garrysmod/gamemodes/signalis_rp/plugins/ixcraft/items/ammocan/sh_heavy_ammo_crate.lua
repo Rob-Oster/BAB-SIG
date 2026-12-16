@@ -1,0 +1,15 @@
+ITEM.name = "Heavy Ammo Crate"
+ITEM.description = "Heavy crate. Makes ammo easier to transport.\nAmmo: %s\nStored: %s/%s"
+ITEM.model = "models/strncrate/strncrate.mdl"
+ITEM.category = "Storage"
+ITEM.width = 4
+ITEM.height = 2
+ITEM.weight = 5
+ITEM.base = "base_ammocan"
+ITEM.ammoCapacity = 250
+ITEM.keepempty = true
+ITEM.bulletWeightMultiplier = 0.3
+ITEM.spawnfullstack = false
+ITEM.unbreakable = true
+ITEM.canrename = true
+ITEM.organizationenabled = true
